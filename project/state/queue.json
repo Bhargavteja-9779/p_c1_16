@@ -19112,11 +19112,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand2__lgbm__all__full__A_R0__s1__val.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v5.yaml",
       "added": "2026-11-25T07:59:56+00:00",
-      "started": "2026-11-28T16:54:14+00:00"
+      "started": "2026-11-28T16:54:14+00:00",
+      "finished": "2026-11-28T16:54:59+00:00"
     },
     {
       "id": "E12_dosex__rand2__lgbm__all__full__A_R1__s1__val",
@@ -19146,11 +19147,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand2__lgbm__all__full__A_R1__s1__val.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v5.yaml",
       "added": "2026-11-25T07:59:56+00:00",
-      "started": "2026-11-28T16:54:14+00:00"
+      "started": "2026-11-28T16:54:14+00:00",
+      "finished": "2026-11-28T16:54:59+00:00"
     },
     {
       "id": "E12_dosex__rand2__lgbm__all__full__B_R0__s1__val",
@@ -19180,10 +19182,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand2__lgbm__all__full__B_R0__s1__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:54:59+00:00",
+      "finished": "2026-11-28T16:55:39+00:00"
     },
     {
       "id": "E12_dosex__rand2__lgbm__all__full__B_R1__s1__val",
@@ -19213,10 +19217,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand2__lgbm__all__full__B_R1__s1__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:54:59+00:00",
+      "finished": "2026-11-28T16:55:39+00:00"
     },
     {
       "id": "E12_dosex__rand3__lgbm__all__full__A_R0__s1__val",
@@ -19246,10 +19252,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand3__lgbm__all__full__A_R0__s1__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:55:39+00:00",
+      "finished": "2026-11-28T16:56:24+00:00"
     },
     {
       "id": "E12_dosex__rand3__lgbm__all__full__A_R1__s1__val",
@@ -19279,10 +19287,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand3__lgbm__all__full__A_R1__s1__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:55:39+00:00",
+      "finished": "2026-11-28T16:56:29+00:00"
     },
     {
       "id": "E12_dosex__rand3__lgbm__all__full__B_R0__s1__val",
@@ -19312,10 +19322,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand3__lgbm__all__full__B_R0__s1__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:56:24+00:00",
+      "finished": "2026-11-28T16:57:04+00:00"
     },
     {
       "id": "E12_dosex__rand3__lgbm__all__full__B_R1__s1__val",
@@ -19345,10 +19357,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand3__lgbm__all__full__B_R1__s1__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:56:29+00:00",
+      "finished": "2026-11-28T16:57:09+00:00"
     },
     {
       "id": "E12_dosex__sex__lgbm__all__full__A_F__s2__val",
@@ -19378,10 +19392,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__sex__lgbm__all__full__A_F__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:57:04+00:00",
+      "finished": "2026-11-28T16:57:44+00:00"
     },
     {
       "id": "E12_dosex__sex__lgbm__all__full__A_M__s2__val",
@@ -19411,10 +19427,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__sex__lgbm__all__full__A_M__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:57:09+00:00",
+      "finished": "2026-11-28T16:58:04+00:00"
     },
     {
       "id": "E12_dosex__sex__lgbm__all__full__B_F__s2__val",
@@ -19444,10 +19462,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__sex__lgbm__all__full__B_F__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:57:44+00:00",
+      "finished": "2026-11-28T16:58:19+00:00"
     },
     {
       "id": "E12_dosex__sex__lgbm__all__full__B_M__s2__val",
@@ -19477,10 +19497,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__sex__lgbm__all__full__B_M__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:58:04+00:00",
+      "finished": "2026-11-28T16:58:44+00:00"
     },
     {
       "id": "E12_dosex__age50__lgbm__all__full__A_Y__s2__val",
@@ -19510,10 +19532,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__age50__lgbm__all__full__A_Y__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:58:19+00:00",
+      "finished": "2026-11-28T16:58:44+00:00"
     },
     {
       "id": "E12_dosex__age50__lgbm__all__full__A_O__s2__val",
@@ -19543,10 +19567,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__age50__lgbm__all__full__A_O__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:58:44+00:00",
+      "finished": "2026-11-28T16:59:45+00:00"
     },
     {
       "id": "E12_dosex__age50__lgbm__all__full__B_Y__s2__val",
@@ -19576,10 +19602,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__age50__lgbm__all__full__B_Y__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:58:44+00:00",
+      "finished": "2026-11-28T16:59:05+00:00"
     },
     {
       "id": "E12_dosex__age50__lgbm__all__full__B_O__s2__val",
@@ -19609,10 +19637,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__age50__lgbm__all__full__B_O__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:59:05+00:00",
+      "finished": "2026-11-28T17:00:00+00:00"
     },
     {
       "id": "E12_dosex__age75__lgbm__all__full__A_Y__s2__val",
@@ -19642,10 +19672,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__age75__lgbm__all__full__A_Y__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T16:59:45+00:00",
+      "finished": "2026-11-28T17:00:40+00:00"
     },
     {
       "id": "E12_dosex__age75__lgbm__all__full__A_O__s2__val",
@@ -19675,10 +19707,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__age75__lgbm__all__full__A_O__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:00:00+00:00",
+      "finished": "2026-11-28T17:00:25+00:00"
     },
     {
       "id": "E12_dosex__age75__lgbm__all__full__B_Y__s2__val",
@@ -19708,10 +19742,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__age75__lgbm__all__full__B_Y__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:00:25+00:00",
+      "finished": "2026-11-28T17:01:10+00:00"
     },
     {
       "id": "E12_dosex__age75__lgbm__all__full__B_O__s2__val",
@@ -19741,10 +19777,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__age75__lgbm__all__full__B_O__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:00:40+00:00",
+      "finished": "2026-11-28T17:01:00+00:00"
     },
     {
       "id": "E12_dosex__route6__lgbm__all__full__A_D__s2__val",
@@ -19774,10 +19812,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__route6__lgbm__all__full__A_D__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:01:00+00:00",
+      "finished": "2026-11-28T17:01:50+00:00"
     },
     {
       "id": "E12_dosex__route6__lgbm__all__full__A_L__s2__val",
@@ -19807,10 +19847,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__route6__lgbm__all__full__A_L__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:01:10+00:00",
+      "finished": "2026-11-28T17:01:45+00:00"
     },
     {
       "id": "E12_dosex__route6__lgbm__all__full__B_D__s2__val",
@@ -19840,10 +19882,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__route6__lgbm__all__full__B_D__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:01:45+00:00",
+      "finished": "2026-11-28T17:02:15+00:00"
     },
     {
       "id": "E12_dosex__route6__lgbm__all__full__B_L__s2__val",
@@ -19873,10 +19917,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__route6__lgbm__all__full__B_L__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:01:50+00:00",
+      "finished": "2026-11-28T17:02:30+00:00"
     },
     {
       "id": "E12_dosex__los__lgbm__all__full__A_S__s2__val",
@@ -19906,10 +19952,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__los__lgbm__all__full__A_S__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:02:15+00:00",
+      "finished": "2026-11-28T17:02:55+00:00"
     },
     {
       "id": "E12_dosex__los__lgbm__all__full__A_G__s2__val",
@@ -19939,10 +19987,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__los__lgbm__all__full__A_G__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:02:30+00:00",
+      "finished": "2026-11-28T17:03:00+00:00"
     },
     {
       "id": "E12_dosex__los__lgbm__all__full__B_S__s2__val",
@@ -19972,10 +20022,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__los__lgbm__all__full__B_S__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:02:55+00:00",
+      "finished": "2026-11-28T17:03:30+00:00"
     },
     {
       "id": "E12_dosex__los__lgbm__all__full__B_G__s2__val",
@@ -20005,10 +20057,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__los__lgbm__all__full__B_G__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:03:00+00:00",
+      "finished": "2026-11-28T17:03:25+00:00"
     },
     {
       "id": "E12_dosex__rand1__lgbm__all__full__A_R0__s2__val",
@@ -20038,10 +20092,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand1__lgbm__all__full__A_R0__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:03:25+00:00",
+      "finished": "2026-11-28T17:04:05+00:00"
     },
     {
       "id": "E12_dosex__rand1__lgbm__all__full__A_R1__s2__val",
@@ -20071,10 +20127,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand1__lgbm__all__full__A_R1__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:03:30+00:00",
+      "finished": "2026-11-28T17:04:15+00:00"
     },
     {
       "id": "E12_dosex__rand1__lgbm__all__full__B_R0__s2__val",
@@ -20104,10 +20162,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand1__lgbm__all__full__B_R0__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:04:05+00:00",
+      "finished": "2026-11-28T17:04:45+00:00"
     },
     {
       "id": "E12_dosex__rand1__lgbm__all__full__B_R1__s2__val",
@@ -20137,10 +20197,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand1__lgbm__all__full__B_R1__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:04:15+00:00",
+      "finished": "2026-11-28T17:04:55+00:00"
     },
     {
       "id": "E12_dosex__rand2__lgbm__all__full__A_R0__s2__val",
@@ -20170,10 +20232,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand2__lgbm__all__full__A_R0__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:04:45+00:00",
+      "finished": "2026-11-28T17:05:35+00:00"
     },
     {
       "id": "E12_dosex__rand2__lgbm__all__full__A_R1__s2__val",
@@ -20203,10 +20267,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand2__lgbm__all__full__A_R1__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:04:55+00:00",
+      "finished": "2026-11-28T17:05:45+00:00"
     },
     {
       "id": "E12_dosex__rand2__lgbm__all__full__B_R0__s2__val",
@@ -20236,10 +20302,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand2__lgbm__all__full__B_R0__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:05:35+00:00",
+      "finished": "2026-11-28T17:06:15+00:00"
     },
     {
       "id": "E12_dosex__rand2__lgbm__all__full__B_R1__s2__val",
@@ -20269,10 +20337,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand2__lgbm__all__full__B_R1__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:05:45+00:00",
+      "finished": "2026-11-28T17:06:25+00:00"
     },
     {
       "id": "E12_dosex__rand3__lgbm__all__full__A_R0__s2__val",
@@ -20302,10 +20372,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand3__lgbm__all__full__A_R0__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:06:15+00:00",
+      "finished": "2026-11-28T17:06:56+00:00"
     },
     {
       "id": "E12_dosex__rand3__lgbm__all__full__A_R1__s2__val",
@@ -20335,10 +20407,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand3__lgbm__all__full__A_R1__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:06:26+00:00",
+      "finished": "2026-11-28T17:07:16+00:00"
     },
     {
       "id": "E12_dosex__rand3__lgbm__all__full__B_R0__s2__val",
@@ -20368,10 +20442,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand3__lgbm__all__full__B_R0__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:06:56+00:00",
+      "finished": "2026-11-28T17:07:36+00:00"
     },
     {
       "id": "E12_dosex__rand3__lgbm__all__full__B_R1__s2__val",
@@ -20401,10 +20477,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosex__rand3__lgbm__all__full__B_R1__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v5.yaml",
-      "added": "2026-11-25T07:59:56+00:00"
+      "added": "2026-11-25T07:59:56+00:00",
+      "started": "2026-11-28T17:07:16+00:00",
+      "finished": "2026-11-28T17:07:51+00:00"
     },
     {
       "id": "E13_T2x__lgbm__all__A_MICU__s0__val",
@@ -20430,10 +20508,12 @@
       ],
       "threads": 2,
       "result": "results/v6/E13_T2x__lgbm__all__A_MICU__s0__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v6.yaml",
-      "added": "2026-11-25T10:30:00+00:00"
+      "added": "2026-11-25T10:30:00+00:00",
+      "started": "2026-11-28T17:07:36+00:00",
+      "finished": "2026-11-28T17:07:46+00:00"
     },
     {
       "id": "E13_T2x__lgbm__all__A_SICU__s0__val",
@@ -20459,10 +20539,12 @@
       ],
       "threads": 2,
       "result": "results/v6/E13_T2x__lgbm__all__A_SICU__s0__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v6.yaml",
-      "added": "2026-11-25T10:30:00+00:00"
+      "added": "2026-11-25T10:30:00+00:00",
+      "started": "2026-11-28T17:07:46+00:00",
+      "finished": "2026-11-28T17:07:56+00:00"
     },
     {
       "id": "E13_T2x__lgbm__all__B_MICU__s0__val",
@@ -20488,10 +20570,12 @@
       ],
       "threads": 2,
       "result": "results/v6/E13_T2x__lgbm__all__B_MICU__s0__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v6.yaml",
-      "added": "2026-11-25T10:30:00+00:00"
+      "added": "2026-11-25T10:30:00+00:00",
+      "started": "2026-11-28T17:07:51+00:00",
+      "finished": "2026-11-28T17:08:01+00:00"
     },
     {
       "id": "E13_T2x__lgbm__all__B_SICU__s0__val",
@@ -20517,10 +20601,12 @@
       ],
       "threads": 2,
       "result": "results/v6/E13_T2x__lgbm__all__B_SICU__s0__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v6.yaml",
-      "added": "2026-11-25T10:30:00+00:00"
+      "added": "2026-11-25T10:30:00+00:00",
+      "started": "2026-11-28T17:07:56+00:00",
+      "finished": "2026-11-28T17:08:06+00:00"
     },
     {
       "id": "E13_T2x__lgbm__all__M_MICU__s0__val",
@@ -20546,10 +20632,11 @@
       ],
       "threads": 2,
       "result": "results/v6/E13_T2x__lgbm__all__M_MICU__s0__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v6.yaml",
-      "added": "2026-11-25T10:30:00+00:00"
+      "added": "2026-11-25T10:30:00+00:00",
+      "started": "2026-11-28T17:08:01+00:00"
     },
     {
       "id": "E13_T2x__lgbm__all__M_SICU__s0__val",
@@ -20575,10 +20662,11 @@
       ],
       "threads": 2,
       "result": "results/v6/E13_T2x__lgbm__all__M_SICU__s0__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v6.yaml",
-      "added": "2026-11-25T10:30:00+00:00"
+      "added": "2026-11-25T10:30:00+00:00",
+      "started": "2026-11-28T17:08:06+00:00"
     },
     {
       "id": "E13_T2x__lgbm__all__A_MICU__s1__val",
