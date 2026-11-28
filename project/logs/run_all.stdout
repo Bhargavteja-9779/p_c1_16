@@ -1273,3 +1273,9 @@ See HANDOFF.md (gate table) and state/novelty_ledger.json (scores); limitations 
 [2026-11-28T23:35:54+00:00] mode=full plan=plan_v9.yaml jobs_total=1296 added=210
 [2026-11-28T23:35:54+00:00] started v7c__T1__A_MICU__A_SICU__s100__test (pid 3988, attempt 1)
 [2026-11-28T23:35:55+00:00] started v7c__T1__A_MICU__B_MICU__s100__test (pid 3989, attempt 1)
+[2026-11-28T23:39:25+00:00] done v7c__T1__A_MICU__A_SICU__s100__test
+[2026-11-28T23:39:25+00:00] started v7c__T1__A_MICU__B_SICU__s100__test (pid 4220, attempt 1)
+[2026-11-28T23:40:05+00:00] done v7c__T1__A_MICU__B_MICU__s100__test
+[2026-11-28T23:40:05+00:00] started v7c__T1__A_SICU__A_MICU__s100__test (pid 4238, attempt 1)
+[2026-11-28T23:42:30+00:00] done v7c__T1__A_MICU__B_SICU__s100__test
+[2026-11-28T23:42:30+00:00] started v7c__T1__A_SICU__B_MICU__s100__test (pid 4310, attempt 1)

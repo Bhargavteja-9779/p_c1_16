@@ -35331,11 +35331,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__A_SICU__s100__test.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v9.yaml",
       "added": "2026-11-28T23:35:54+00:00",
-      "started": "2026-11-28T23:35:54+00:00"
+      "started": "2026-11-28T23:35:54+00:00",
+      "finished": "2026-11-28T23:39:25+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_MICU__s100__test",
@@ -35356,11 +35357,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_MICU__s100__test.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v9.yaml",
       "added": "2026-11-28T23:35:54+00:00",
-      "started": "2026-11-28T23:35:55+00:00"
+      "started": "2026-11-28T23:35:55+00:00",
+      "finished": "2026-11-28T23:40:05+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_SICU__s100__test",
@@ -35381,10 +35383,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:39:25+00:00",
+      "finished": "2026-11-28T23:42:30+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__A_MICU__s100__test",
@@ -35405,10 +35409,11 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__A_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:40:05+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_MICU__s100__test",
@@ -35429,10 +35434,11 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:42:30+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_SICU__s100__test",
