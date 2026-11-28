@@ -669,3 +669,5 @@ See HANDOFF.md (gate table) and state/novelty_ledger.json (scores); limitations 
 [2026-11-28T22:34:35+00:00] started E12_dosec__los__lgbm__all__full__B_G__s100__test (pid 351, attempt 1)
 [2026-11-28T22:34:50+00:00] done E12_dosec__los__lgbm__all__full__B_S__s100__test
 [2026-11-28T22:34:50+00:00] started E12_dosec__rand1__lgbm__all__full__A_R0__s100__test (pid 364, attempt 1)
+[2026-11-28T22:35:10+00:00] done E12_dosec__los__lgbm__all__full__B_G__s100__test
+[2026-11-28T22:35:10+00:00] started E12_dosec__rand1__lgbm__all__full__A_R1__s100__test (pid 475, attempt 1)

@@ -1867,3 +1867,7 @@ E12_dosec__los__lgbm__all__full__B_S__s100__test,E12_dosec,los,lgbm,all,full,100
 E12_dosec__los__lgbm__all__full__B_S__s100__test,E12_dosec,los,lgbm,all,full,100,test,B_S,A_G,0.70806,0.06080,0.74223
 E12_dosec__los__lgbm__all__full__B_S__s100__test,E12_dosec,los,lgbm,all,full,100,test,B_S,B_S,0.86378,0.09778,0.83528
 E12_dosec__los__lgbm__all__full__B_S__s100__test,E12_dosec,los,lgbm,all,full,100,test,B_S,B_G,0.79973,0.06504,0.83397
+E12_dosec__los__lgbm__all__full__B_G__s100__test,E12_dosec,los,lgbm,all,full,100,test,B_G,A_S,0.56455,0.02465,0.40805
+E12_dosec__los__lgbm__all__full__B_G__s100__test,E12_dosec,los,lgbm,all,full,100,test,B_G,A_G,0.91989,0.19249,0.93252
+E12_dosec__los__lgbm__all__full__B_G__s100__test,E12_dosec,los,lgbm,all,full,100,test,B_G,B_S,0.61416,0.02299,0.47341
+E12_dosec__los__lgbm__all__full__B_G__s100__test,E12_dosec,los,lgbm,all,full,100,test,B_G,B_G,0.92964,0.13785,0.95983
