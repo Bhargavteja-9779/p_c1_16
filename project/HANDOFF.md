@@ -57,7 +57,7 @@ _Last updated: 2026-11-28 (cycle 3, session 6 — jobs running)_
 | G6 Ablation | PASS-partial: fix ablation + feature-group ablation (process features carry the site excess descriptively; H5 contrast Holm 0.064) | tables/E6_confirm_test_transport.md |
 | G7 Generalization | PASS on ≥ 2 shift conditions (unit, route, age controls; 2 model classes); single dataset stated as limitation; eICU demo infeasible (journal 013) | results/analysis/v3_confirm.json |
 | G8 Leakage | PASS: 0 patients in >1 split/cell, 0 duplicate series, 0/200 look-ahead mismatches, no forbidden features, fit scope asserted | results/leakage_check.json, scripts/leakage_check.py |
-| G9 Reproducibility | unknown | — |
+| G9 Reproducibility | PASS (2026-11-28): fresh clone → split md5 OK, E6 table+JSON byte-identical, re-trained E6 LGBM A_MICU s100 max abs Δpred 0.0 | results/repro_check.json, scripts/repro_check.sh, README.md |
 | G10 Review | unknown | — |
 | G11 Integrity audit | unknown | — |
 
