@@ -1,6 +1,6 @@
 # HANDOFF — read this first
 
-_Last updated: 2026-11-25 (cycle 3, session 5 — jobs running)_
+_Last updated: 2026-11-28 (cycle 3, session 6 — jobs running)_
 
 ## Where we are
 - **Cycle:** 3 **Phase:** CYCLE3_RUN — session 5 (branch `claude/serene-newton-bylqpn`, fast-forwarded from `claude/lucid-bell-7mlvge`, D31).
@@ -40,7 +40,7 @@ _Last updated: 2026-11-25 (cycle 3, session 5 — jobs running)_
   - See journal 010.
 
 ## Running right now
-- Nothing (512/512 jobs done).
+- Session 6 (2026-11-28, branch `claude/great-hopper-ge5xdc`): tmux session `research`, run_all.py --workers 2; queue 806 jobs (E12 rest, E13/E14, v7 explore 126). Data re-downloaded (bad=0), split md5 verified.
 
 ## Compute
 - Machine: cloud container, 4 CPU cores, 15 GB RAM, **no GPU**. Budget hours = machine-occupied hours (D1, D6).
