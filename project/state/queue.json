@@ -22813,11 +22813,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7x__T1__A_SICU__A_MICU__s0__val.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v7.yaml",
       "added": "2026-11-28T16:53:34+00:00",
-      "started": "2026-11-28T17:30:06+00:00"
+      "started": "2026-11-28T17:30:06+00:00",
+      "finished": "2026-11-28T17:40:51+00:00"
     },
     {
       "id": "v7x__T1__A_SICU__B_MICU__s0__val",
@@ -22838,11 +22839,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7x__T1__A_SICU__B_MICU__s0__val.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v7.yaml",
       "added": "2026-11-28T16:53:34+00:00",
-      "started": "2026-11-28T17:32:36+00:00"
+      "started": "2026-11-28T17:32:36+00:00",
+      "finished": "2026-11-28T17:40:11+00:00"
     },
     {
       "id": "v7x__T1__A_SICU__B_SICU__s0__val",
@@ -22863,10 +22865,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7x__T1__A_SICU__B_SICU__s0__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v7.yaml",
-      "added": "2026-11-28T16:53:34+00:00"
+      "added": "2026-11-28T16:53:34+00:00",
+      "started": "2026-11-28T17:40:11+00:00",
+      "finished": "2026-11-28T17:47:32+00:00"
     },
     {
       "id": "v7x__T1__B_MICU__A_MICU__s0__val",
@@ -22887,10 +22891,11 @@
       ],
       "threads": 2,
       "result": "results/v7/v7x__T1__B_MICU__A_MICU__s0__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v7.yaml",
-      "added": "2026-11-28T16:53:34+00:00"
+      "added": "2026-11-28T16:53:34+00:00",
+      "started": "2026-11-28T17:40:51+00:00"
     },
     {
       "id": "v7x__T1__B_MICU__A_SICU__s0__val",
@@ -22911,10 +22916,11 @@
       ],
       "threads": 2,
       "result": "results/v7/v7x__T1__B_MICU__A_SICU__s0__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v7.yaml",
-      "added": "2026-11-28T16:53:34+00:00"
+      "added": "2026-11-28T16:53:34+00:00",
+      "started": "2026-11-28T17:47:32+00:00"
     },
     {
       "id": "v7x__T1__B_MICU__B_SICU__s0__val",
