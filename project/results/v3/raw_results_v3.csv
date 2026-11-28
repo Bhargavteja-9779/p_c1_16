@@ -1903,3 +1903,7 @@ E12_dosec__rand2__lgbm__all__full__B_R1__s100__test,E12_dosec,rand2,lgbm,all,ful
 E12_dosec__rand2__lgbm__all__full__B_R1__s100__test,E12_dosec,rand2,lgbm,all,full,100,test,B_R1,A_R1,0.76073,0.07683,0.78180
 E12_dosec__rand2__lgbm__all__full__B_R1__s100__test,E12_dosec,rand2,lgbm,all,full,100,test,B_R1,B_R0,0.85260,0.09113,0.84840
 E12_dosec__rand2__lgbm__all__full__B_R1__s100__test,E12_dosec,rand2,lgbm,all,full,100,test,B_R1,B_R1,0.86265,0.08161,0.87063
+E12_dosec__rand3__lgbm__all__full__A_R0__s100__test,E12_dosec,rand3,lgbm,all,full,100,test,A_R0,A_R0,0.85653,0.14885,0.88489
+E12_dosec__rand3__lgbm__all__full__A_R0__s100__test,E12_dosec,rand3,lgbm,all,full,100,test,A_R0,A_R1,0.80925,0.11161,0.82626
+E12_dosec__rand3__lgbm__all__full__A_R0__s100__test,E12_dosec,rand3,lgbm,all,full,100,test,A_R0,B_R0,0.80389,0.06269,0.79591
+E12_dosec__rand3__lgbm__all__full__A_R0__s100__test,E12_dosec,rand3,lgbm,all,full,100,test,A_R0,B_R1,0.79517,0.07601,0.79554

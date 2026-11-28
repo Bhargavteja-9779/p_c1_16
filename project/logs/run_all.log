@@ -1726,3 +1726,5 @@
 [2026-11-28T22:37:41+00:00] started E12_dosec__rand3__lgbm__all__full__A_R0__s100__test (pid 781, attempt 1)
 [2026-11-28T22:38:01+00:00] done E12_dosec__rand2__lgbm__all__full__B_R1__s100__test
 [2026-11-28T22:38:01+00:00] started E12_dosec__rand3__lgbm__all__full__A_R1__s100__test (pid 819, attempt 1)
+[2026-11-28T22:38:21+00:00] done E12_dosec__rand3__lgbm__all__full__A_R0__s100__test
+[2026-11-28T22:38:21+00:00] started E12_dosec__rand3__lgbm__all__full__B_R0__s100__test (pid 897, attempt 1)
