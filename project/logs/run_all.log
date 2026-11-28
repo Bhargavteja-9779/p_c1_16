@@ -1728,3 +1728,507 @@
 [2026-11-28T22:38:01+00:00] started E12_dosec__rand3__lgbm__all__full__A_R1__s100__test (pid 819, attempt 1)
 [2026-11-28T22:38:21+00:00] done E12_dosec__rand3__lgbm__all__full__A_R0__s100__test
 [2026-11-28T22:38:21+00:00] started E12_dosec__rand3__lgbm__all__full__B_R0__s100__test (pid 897, attempt 1)
+[2026-11-28T22:38:46+00:00] done E12_dosec__rand3__lgbm__all__full__A_R1__s100__test
+[2026-11-28T22:38:46+00:00] started E12_dosec__rand3__lgbm__all__full__B_R1__s100__test (pid 1010, attempt 1)
+[2026-11-28T22:39:01+00:00] done E12_dosec__rand3__lgbm__all__full__B_R0__s100__test
+[2026-11-28T22:39:01+00:00] started E12_dosec__sex__lgbm__all__full__A_F__s101__test (pid 1024, attempt 1)
+[2026-11-28T22:39:21+00:00] done E12_dosec__rand3__lgbm__all__full__B_R1__s100__test
+[2026-11-28T22:39:21+00:00] started E12_dosec__sex__lgbm__all__full__A_M__s101__test (pid 1039, attempt 1)
+[2026-11-28T22:39:41+00:00] done E12_dosec__sex__lgbm__all__full__A_F__s101__test
+[2026-11-28T22:39:41+00:00] started E12_dosec__sex__lgbm__all__full__B_F__s101__test (pid 1053, attempt 1)
+[2026-11-28T22:40:06+00:00] done E12_dosec__sex__lgbm__all__full__A_M__s101__test
+[2026-11-28T22:40:06+00:00] started E12_dosec__sex__lgbm__all__full__B_M__s101__test (pid 1068, attempt 1)
+[2026-11-28T22:40:11+00:00] done E12_dosec__sex__lgbm__all__full__B_F__s101__test
+[2026-11-28T22:40:11+00:00] started E12_dosec__age50__lgbm__all__full__A_Y__s101__test (pid 1081, attempt 1)
+[2026-11-28T22:40:36+00:00] done E12_dosec__age50__lgbm__all__full__A_Y__s101__test
+[2026-11-28T22:40:36+00:00] started E12_dosec__age50__lgbm__all__full__A_O__s101__test (pid 1092, attempt 1)
+[2026-11-28T22:40:46+00:00] done E12_dosec__sex__lgbm__all__full__B_M__s101__test
+[2026-11-28T22:40:46+00:00] started E12_dosec__age50__lgbm__all__full__B_Y__s101__test (pid 1106, attempt 1)
+[2026-11-28T22:41:06+00:00] done E12_dosec__age50__lgbm__all__full__B_Y__s101__test
+[2026-11-28T22:41:06+00:00] started E12_dosec__age50__lgbm__all__full__B_O__s101__test (pid 1121, attempt 1)
+[2026-11-28T22:41:31+00:00] done E12_dosec__age50__lgbm__all__full__A_O__s101__test
+[2026-11-28T22:41:31+00:00] started E12_dosec__age75__lgbm__all__full__A_Y__s101__test (pid 1137, attempt 1)
+[2026-11-28T22:41:56+00:00] done E12_dosec__age50__lgbm__all__full__B_O__s101__test
+[2026-11-28T22:41:56+00:00] started E12_dosec__age75__lgbm__all__full__A_O__s101__test (pid 1153, attempt 1)
+[2026-11-28T22:42:21+00:00] done E12_dosec__age75__lgbm__all__full__A_O__s101__test
+[2026-11-28T22:42:21+00:00] started E12_dosec__age75__lgbm__all__full__B_Y__s101__test (pid 1172, attempt 1)
+[2026-11-28T22:42:31+00:00] done E12_dosec__age75__lgbm__all__full__A_Y__s101__test
+[2026-11-28T22:42:31+00:00] started E12_dosec__age75__lgbm__all__full__B_O__s101__test (pid 1182, attempt 1)
+[2026-11-28T22:42:51+00:00] done E12_dosec__age75__lgbm__all__full__B_O__s101__test
+[2026-11-28T22:42:51+00:00] started E12_dosec__route6__lgbm__all__full__A_D__s101__test (pid 1197, attempt 1)
+[2026-11-28T22:43:12+00:00] done E12_dosec__age75__lgbm__all__full__B_Y__s101__test
+[2026-11-28T22:43:12+00:00] started E12_dosec__route6__lgbm__all__full__A_L__s101__test (pid 1214, attempt 1)
+[2026-11-28T22:43:42+00:00] done E12_dosec__route6__lgbm__all__full__A_D__s101__test
+[2026-11-28T22:43:42+00:00] started E12_dosec__route6__lgbm__all__full__B_D__s101__test (pid 1228, attempt 1)
+[2026-11-28T22:43:47+00:00] done E12_dosec__route6__lgbm__all__full__A_L__s101__test
+[2026-11-28T22:43:47+00:00] started E12_dosec__route6__lgbm__all__full__B_L__s101__test (pid 1238, attempt 1)
+[2026-11-28T22:44:12+00:00] done E12_dosec__route6__lgbm__all__full__B_D__s101__test
+[2026-11-28T22:44:12+00:00] started E12_dosec__los__lgbm__all__full__A_S__s101__test (pid 1257, attempt 1)
+[2026-11-28T22:44:27+00:00] done E12_dosec__route6__lgbm__all__full__B_L__s101__test
+[2026-11-28T22:44:27+00:00] started E12_dosec__los__lgbm__all__full__A_G__s101__test (pid 1267, attempt 1)
+[2026-11-28T22:44:57+00:00] done E12_dosec__los__lgbm__all__full__A_S__s101__test
+[2026-11-28T22:44:57+00:00] started E12_dosec__los__lgbm__all__full__B_S__s101__test (pid 1283, attempt 1)
+[2026-11-28T22:45:02+00:00] done E12_dosec__los__lgbm__all__full__A_G__s101__test
+[2026-11-28T22:45:02+00:00] started E12_dosec__los__lgbm__all__full__B_G__s101__test (pid 1294, attempt 1)
+[2026-11-28T22:45:32+00:00] done E12_dosec__los__lgbm__all__full__B_G__s101__test
+[2026-11-28T22:45:32+00:00] started E12_dosec__rand1__lgbm__all__full__A_R0__s101__test (pid 1311, attempt 1)
+[2026-11-28T22:45:37+00:00] done E12_dosec__los__lgbm__all__full__B_S__s101__test
+[2026-11-28T22:45:37+00:00] started E12_dosec__rand1__lgbm__all__full__A_R1__s101__test (pid 1322, attempt 1)
+[2026-11-28T22:46:17+00:00] done E12_dosec__rand1__lgbm__all__full__A_R0__s101__test
+[2026-11-28T22:46:17+00:00] started E12_dosec__rand1__lgbm__all__full__B_R0__s101__test (pid 1344, attempt 1)
+[2026-11-28T22:46:22+00:00] done E12_dosec__rand1__lgbm__all__full__A_R1__s101__test
+[2026-11-28T22:46:22+00:00] started E12_dosec__rand1__lgbm__all__full__B_R1__s101__test (pid 1354, attempt 1)
+[2026-11-28T22:46:52+00:00] done E12_dosec__rand1__lgbm__all__full__B_R0__s101__test
+[2026-11-28T22:46:52+00:00] started E12_dosec__rand2__lgbm__all__full__A_R0__s101__test (pid 1368, attempt 1)
+[2026-11-28T22:47:02+00:00] done E12_dosec__rand1__lgbm__all__full__B_R1__s101__test
+[2026-11-28T22:47:02+00:00] started E12_dosec__rand2__lgbm__all__full__A_R1__s101__test (pid 1381, attempt 1)
+[2026-11-28T22:47:32+00:00] done E12_dosec__rand2__lgbm__all__full__A_R0__s101__test
+[2026-11-28T22:47:32+00:00] started E12_dosec__rand2__lgbm__all__full__B_R0__s101__test (pid 1398, attempt 1)
+[2026-11-28T22:47:47+00:00] done E12_dosec__rand2__lgbm__all__full__A_R1__s101__test
+[2026-11-28T22:47:47+00:00] started E12_dosec__rand2__lgbm__all__full__B_R1__s101__test (pid 1411, attempt 1)
+[2026-11-28T22:48:12+00:00] done E12_dosec__rand2__lgbm__all__full__B_R0__s101__test
+[2026-11-28T22:48:12+00:00] started E12_dosec__rand3__lgbm__all__full__A_R0__s101__test (pid 1430, attempt 1)
+[2026-11-28T22:48:27+00:00] done E12_dosec__rand2__lgbm__all__full__B_R1__s101__test
+[2026-11-28T22:48:27+00:00] started E12_dosec__rand3__lgbm__all__full__A_R1__s101__test (pid 1442, attempt 1)
+[2026-11-28T22:48:52+00:00] done E12_dosec__rand3__lgbm__all__full__A_R0__s101__test
+[2026-11-28T22:48:52+00:00] started E12_dosec__rand3__lgbm__all__full__B_R0__s101__test (pid 1455, attempt 1)
+[2026-11-28T22:49:17+00:00] done E12_dosec__rand3__lgbm__all__full__A_R1__s101__test
+[2026-11-28T22:49:17+00:00] started E12_dosec__rand3__lgbm__all__full__B_R1__s101__test (pid 1474, attempt 1)
+[2026-11-28T22:49:33+00:00] done E12_dosec__rand3__lgbm__all__full__B_R0__s101__test
+[2026-11-28T22:49:33+00:00] started E12_dosec__sex__lgbm__all__full__A_F__s102__test (pid 1485, attempt 1)
+[2026-11-28T22:49:53+00:00] done E12_dosec__rand3__lgbm__all__full__B_R1__s101__test
+[2026-11-28T22:49:53+00:00] started E12_dosec__sex__lgbm__all__full__A_M__s102__test (pid 1498, attempt 1)
+[2026-11-28T22:50:13+00:00] done E12_dosec__sex__lgbm__all__full__A_F__s102__test
+[2026-11-28T22:50:13+00:00] started E12_dosec__sex__lgbm__all__full__B_F__s102__test (pid 1516, attempt 1)
+[2026-11-28T22:50:43+00:00] done E12_dosec__sex__lgbm__all__full__A_M__s102__test
+[2026-11-28T22:50:43+00:00] started E12_dosec__sex__lgbm__all__full__B_M__s102__test (pid 1530, attempt 1)
+[2026-11-28T22:50:48+00:00] done E12_dosec__sex__lgbm__all__full__B_F__s102__test
+[2026-11-28T22:50:48+00:00] started E12_dosec__age50__lgbm__all__full__A_Y__s102__test (pid 1540, attempt 1)
+[2026-11-28T22:51:13+00:00] done E12_dosec__age50__lgbm__all__full__A_Y__s102__test
+[2026-11-28T22:51:13+00:00] started E12_dosec__age50__lgbm__all__full__A_O__s102__test (pid 1558, attempt 1)
+[2026-11-28T22:51:23+00:00] done E12_dosec__sex__lgbm__all__full__B_M__s102__test
+[2026-11-28T22:51:23+00:00] started E12_dosec__age50__lgbm__all__full__B_Y__s102__test (pid 1568, attempt 1)
+[2026-11-28T22:51:48+00:00] done E12_dosec__age50__lgbm__all__full__B_Y__s102__test
+[2026-11-28T22:51:48+00:00] started E12_dosec__age50__lgbm__all__full__B_O__s102__test (pid 1581, attempt 1)
+[2026-11-28T22:52:18+00:00] done E12_dosec__age50__lgbm__all__full__A_O__s102__test
+[2026-11-28T22:52:18+00:00] started E12_dosec__age75__lgbm__all__full__A_Y__s102__test (pid 1601, attempt 1)
+[2026-11-28T22:52:43+00:00] done E12_dosec__age50__lgbm__all__full__B_O__s102__test
+[2026-11-28T22:52:43+00:00] started E12_dosec__age75__lgbm__all__full__A_O__s102__test (pid 1615, attempt 1)
+[2026-11-28T22:53:13+00:00] done E12_dosec__age75__lgbm__all__full__A_O__s102__test
+[2026-11-28T22:53:13+00:00] started E12_dosec__age75__lgbm__all__full__B_Y__s102__test (pid 1633, attempt 1)
+[2026-11-28T22:53:18+00:00] done E12_dosec__age75__lgbm__all__full__A_Y__s102__test
+[2026-11-28T22:53:18+00:00] started E12_dosec__age75__lgbm__all__full__B_O__s102__test (pid 1643, attempt 1)
+[2026-11-28T22:53:38+00:00] done E12_dosec__age75__lgbm__all__full__B_O__s102__test
+[2026-11-28T22:53:38+00:00] started E12_dosec__route6__lgbm__all__full__A_D__s102__test (pid 1653, attempt 1)
+[2026-11-28T22:54:03+00:00] done E12_dosec__age75__lgbm__all__full__B_Y__s102__test
+[2026-11-28T22:54:03+00:00] started E12_dosec__route6__lgbm__all__full__A_L__s102__test (pid 1669, attempt 1)
+[2026-11-28T22:54:28+00:00] done E12_dosec__route6__lgbm__all__full__A_D__s102__test
+[2026-11-28T22:54:28+00:00] started E12_dosec__route6__lgbm__all__full__B_D__s102__test (pid 1684, attempt 1)
+[2026-11-28T22:54:43+00:00] done E12_dosec__route6__lgbm__all__full__A_L__s102__test
+[2026-11-28T22:54:43+00:00] started E12_dosec__route6__lgbm__all__full__B_L__s102__test (pid 1698, attempt 1)
+[2026-11-28T22:54:58+00:00] done E12_dosec__route6__lgbm__all__full__B_D__s102__test
+[2026-11-28T22:54:59+00:00] started E12_dosec__los__lgbm__all__full__A_S__s102__test (pid 1710, attempt 1)
+[2026-11-28T22:55:29+00:00] done E12_dosec__route6__lgbm__all__full__B_L__s102__test
+[2026-11-28T22:55:29+00:00] started E12_dosec__los__lgbm__all__full__A_G__s102__test (pid 1726, attempt 1)
+[2026-11-28T22:55:44+00:00] done E12_dosec__los__lgbm__all__full__A_S__s102__test
+[2026-11-28T22:55:44+00:00] started E12_dosec__los__lgbm__all__full__B_S__s102__test (pid 1740, attempt 1)
+[2026-11-28T22:56:04+00:00] done E12_dosec__los__lgbm__all__full__A_G__s102__test
+[2026-11-28T22:56:04+00:00] started E12_dosec__los__lgbm__all__full__B_G__s102__test (pid 1753, attempt 1)
+[2026-11-28T22:56:24+00:00] done E12_dosec__los__lgbm__all__full__B_S__s102__test
+[2026-11-28T22:56:24+00:00] started E12_dosec__rand1__lgbm__all__full__A_R0__s102__test (pid 1769, attempt 1)
+[2026-11-28T22:56:34+00:00] done E12_dosec__los__lgbm__all__full__B_G__s102__test
+[2026-11-28T22:56:34+00:00] started E12_dosec__rand1__lgbm__all__full__A_R1__s102__test (pid 1780, attempt 1)
+[2026-11-28T22:57:09+00:00] done E12_dosec__rand1__lgbm__all__full__A_R0__s102__test
+[2026-11-28T22:57:09+00:00] started E12_dosec__rand1__lgbm__all__full__B_R0__s102__test (pid 1797, attempt 1)
+[2026-11-28T22:57:14+00:00] done E12_dosec__rand1__lgbm__all__full__A_R1__s102__test
+[2026-11-28T22:57:14+00:00] started E12_dosec__rand1__lgbm__all__full__B_R1__s102__test (pid 1810, attempt 1)
+[2026-11-28T22:57:44+00:00] done E12_dosec__rand1__lgbm__all__full__B_R0__s102__test
+[2026-11-28T22:57:44+00:00] started E12_dosec__rand2__lgbm__all__full__A_R0__s102__test (pid 1824, attempt 1)
+[2026-11-28T22:57:54+00:00] done E12_dosec__rand1__lgbm__all__full__B_R1__s102__test
+[2026-11-28T22:57:54+00:00] started E12_dosec__rand2__lgbm__all__full__A_R1__s102__test (pid 1837, attempt 1)
+[2026-11-28T22:58:29+00:00] done E12_dosec__rand2__lgbm__all__full__A_R0__s102__test
+[2026-11-28T22:58:29+00:00] started E12_dosec__rand2__lgbm__all__full__B_R0__s102__test (pid 1854, attempt 1)
+[2026-11-28T22:58:39+00:00] done E12_dosec__rand2__lgbm__all__full__A_R1__s102__test
+[2026-11-28T22:58:39+00:00] started E12_dosec__rand2__lgbm__all__full__B_R1__s102__test (pid 1864, attempt 1)
+[2026-11-28T22:59:04+00:00] done E12_dosec__rand2__lgbm__all__full__B_R0__s102__test
+[2026-11-28T22:59:04+00:00] started E12_dosec__rand3__lgbm__all__full__A_R0__s102__test (pid 1880, attempt 1)
+[2026-11-28T22:59:19+00:00] done E12_dosec__rand2__lgbm__all__full__B_R1__s102__test
+[2026-11-28T22:59:19+00:00] started E12_dosec__rand3__lgbm__all__full__A_R1__s102__test (pid 1895, attempt 1)
+[2026-11-28T22:59:49+00:00] done E12_dosec__rand3__lgbm__all__full__A_R0__s102__test
+[2026-11-28T22:59:49+00:00] started E12_dosec__rand3__lgbm__all__full__B_R0__s102__test (pid 1911, attempt 1)
+[2026-11-28T23:00:09+00:00] done E12_dosec__rand3__lgbm__all__full__A_R1__s102__test
+[2026-11-28T23:00:09+00:00] started E12_dosec__rand3__lgbm__all__full__B_R1__s102__test (pid 1925, attempt 1)
+[2026-11-28T23:00:29+00:00] done E12_dosec__rand3__lgbm__all__full__B_R0__s102__test
+[2026-11-28T23:00:29+00:00] started E12_dosec__sex__lgbm__all__full__A_F__s103__test (pid 1939, attempt 1)
+[2026-11-28T23:00:49+00:00] done E12_dosec__rand3__lgbm__all__full__B_R1__s102__test
+[2026-11-28T23:00:49+00:00] started E12_dosec__sex__lgbm__all__full__A_M__s103__test (pid 1953, attempt 1)
+[2026-11-28T23:01:09+00:00] done E12_dosec__sex__lgbm__all__full__A_F__s103__test
+[2026-11-28T23:01:09+00:00] started E12_dosec__sex__lgbm__all__full__B_F__s103__test (pid 1968, attempt 1)
+[2026-11-28T23:01:44+00:00] done E12_dosec__sex__lgbm__all__full__A_M__s103__test
+[2026-11-28T23:01:45+00:00] started E12_dosec__sex__lgbm__all__full__B_M__s103__test (pid 1984, attempt 1)
+[2026-11-28T23:01:50+00:00] done E12_dosec__sex__lgbm__all__full__B_F__s103__test
+[2026-11-28T23:01:50+00:00] started E12_dosec__age50__lgbm__all__full__A_Y__s103__test (pid 1994, attempt 1)
+[2026-11-28T23:02:15+00:00] done E12_dosec__age50__lgbm__all__full__A_Y__s103__test
+[2026-11-28T23:02:15+00:00] started E12_dosec__age50__lgbm__all__full__A_O__s103__test (pid 2011, attempt 1)
+[2026-11-28T23:02:25+00:00] done E12_dosec__sex__lgbm__all__full__B_M__s103__test
+[2026-11-28T23:02:25+00:00] started E12_dosec__age50__lgbm__all__full__B_Y__s103__test (pid 2022, attempt 1)
+[2026-11-28T23:02:50+00:00] done E12_dosec__age50__lgbm__all__full__B_Y__s103__test
+[2026-11-28T23:02:50+00:00] started E12_dosec__age50__lgbm__all__full__B_O__s103__test (pid 2036, attempt 1)
+[2026-11-28T23:03:20+00:00] done E12_dosec__age50__lgbm__all__full__A_O__s103__test
+[2026-11-28T23:03:20+00:00] started E12_dosec__age75__lgbm__all__full__A_Y__s103__test (pid 2054, attempt 1)
+[2026-11-28T23:03:45+00:00] done E12_dosec__age50__lgbm__all__full__B_O__s103__test
+[2026-11-28T23:03:45+00:00] started E12_dosec__age75__lgbm__all__full__A_O__s103__test (pid 2070, attempt 1)
+[2026-11-28T23:04:15+00:00] done E12_dosec__age75__lgbm__all__full__A_O__s103__test
+[2026-11-28T23:04:15+00:00] started E12_dosec__age75__lgbm__all__full__B_Y__s103__test (pid 2087, attempt 1)
+[2026-11-28T23:04:30+00:00] done E12_dosec__age75__lgbm__all__full__A_Y__s103__test
+[2026-11-28T23:04:30+00:00] started E12_dosec__age75__lgbm__all__full__B_O__s103__test (pid 2098, attempt 1)
+[2026-11-28T23:04:50+00:00] done E12_dosec__age75__lgbm__all__full__B_O__s103__test
+[2026-11-28T23:04:50+00:00] started E12_dosec__route6__lgbm__all__full__A_D__s103__test (pid 2112, attempt 1)
+[2026-11-28T23:05:10+00:00] done E12_dosec__age75__lgbm__all__full__B_Y__s103__test
+[2026-11-28T23:05:10+00:00] started E12_dosec__route6__lgbm__all__full__A_L__s103__test (pid 2129, attempt 1)
+[2026-11-28T23:05:40+00:00] done E12_dosec__route6__lgbm__all__full__A_D__s103__test
+[2026-11-28T23:05:40+00:00] started E12_dosec__route6__lgbm__all__full__B_D__s103__test (pid 2144, attempt 1)
+[2026-11-28T23:05:50+00:00] done E12_dosec__route6__lgbm__all__full__A_L__s103__test
+[2026-11-28T23:05:50+00:00] started E12_dosec__route6__lgbm__all__full__B_L__s103__test (pid 2158, attempt 1)
+[2026-11-28T23:06:10+00:00] done E12_dosec__route6__lgbm__all__full__B_D__s103__test
+[2026-11-28T23:06:10+00:00] started E12_dosec__los__lgbm__all__full__A_S__s103__test (pid 2172, attempt 1)
+[2026-11-28T23:06:30+00:00] done E12_dosec__route6__lgbm__all__full__B_L__s103__test
+[2026-11-28T23:06:30+00:00] started E12_dosec__los__lgbm__all__full__A_G__s103__test (pid 2187, attempt 1)
+[2026-11-28T23:06:55+00:00] done E12_dosec__los__lgbm__all__full__A_S__s103__test
+[2026-11-28T23:06:55+00:00] started E12_dosec__los__lgbm__all__full__B_S__s103__test (pid 2202, attempt 1)
+[2026-11-28T23:07:05+00:00] done E12_dosec__los__lgbm__all__full__A_G__s103__test
+[2026-11-28T23:07:05+00:00] started E12_dosec__los__lgbm__all__full__B_G__s103__test (pid 2214, attempt 1)
+[2026-11-28T23:07:35+00:00] done E12_dosec__los__lgbm__all__full__B_S__s103__test
+[2026-11-28T23:07:35+00:00] done E12_dosec__los__lgbm__all__full__B_G__s103__test
+[2026-11-28T23:07:36+00:00] started E12_dosec__rand1__lgbm__all__full__A_R0__s103__test (pid 2230, attempt 1)
+[2026-11-28T23:07:36+00:00] started E12_dosec__rand1__lgbm__all__full__A_R1__s103__test (pid 2231, attempt 1)
+[2026-11-28T23:08:21+00:00] done E12_dosec__rand1__lgbm__all__full__A_R0__s103__test
+[2026-11-28T23:08:21+00:00] done E12_dosec__rand1__lgbm__all__full__A_R1__s103__test
+[2026-11-28T23:08:21+00:00] started E12_dosec__rand1__lgbm__all__full__B_R0__s103__test (pid 2261, attempt 1)
+[2026-11-28T23:08:21+00:00] started E12_dosec__rand1__lgbm__all__full__B_R1__s103__test (pid 2262, attempt 1)
+[2026-11-28T23:09:01+00:00] done E12_dosec__rand1__lgbm__all__full__B_R0__s103__test
+[2026-11-28T23:09:01+00:00] done E12_dosec__rand1__lgbm__all__full__B_R1__s103__test
+[2026-11-28T23:09:01+00:00] started E12_dosec__rand2__lgbm__all__full__A_R0__s103__test (pid 2289, attempt 1)
+[2026-11-28T23:09:01+00:00] started E12_dosec__rand2__lgbm__all__full__A_R1__s103__test (pid 2290, attempt 1)
+[2026-11-28T23:09:46+00:00] done E12_dosec__rand2__lgbm__all__full__A_R1__s103__test
+[2026-11-28T23:09:46+00:00] started E12_dosec__rand2__lgbm__all__full__B_R0__s103__test (pid 2319, attempt 1)
+[2026-11-28T23:09:51+00:00] done E12_dosec__rand2__lgbm__all__full__A_R0__s103__test
+[2026-11-28T23:09:51+00:00] started E12_dosec__rand2__lgbm__all__full__B_R1__s103__test (pid 2330, attempt 1)
+[2026-11-28T23:10:26+00:00] done E12_dosec__rand2__lgbm__all__full__B_R0__s103__test
+[2026-11-28T23:10:26+00:00] started E12_dosec__rand3__lgbm__all__full__A_R0__s103__test (pid 2347, attempt 1)
+[2026-11-28T23:10:31+00:00] done E12_dosec__rand2__lgbm__all__full__B_R1__s103__test
+[2026-11-28T23:10:31+00:00] started E12_dosec__rand3__lgbm__all__full__A_R1__s103__test (pid 2359, attempt 1)
+[2026-11-28T23:11:06+00:00] done E12_dosec__rand3__lgbm__all__full__A_R0__s103__test
+[2026-11-28T23:11:06+00:00] started E12_dosec__rand3__lgbm__all__full__B_R0__s103__test (pid 2375, attempt 1)
+[2026-11-28T23:11:21+00:00] done E12_dosec__rand3__lgbm__all__full__A_R1__s103__test
+[2026-11-28T23:11:21+00:00] started E12_dosec__rand3__lgbm__all__full__B_R1__s103__test (pid 2390, attempt 1)
+[2026-11-28T23:11:51+00:00] done E12_dosec__rand3__lgbm__all__full__B_R0__s103__test
+[2026-11-28T23:11:51+00:00] started E12_dosec__sex__lgbm__all__full__A_F__s104__test (pid 2405, attempt 1)
+[2026-11-28T23:12:01+00:00] done E12_dosec__rand3__lgbm__all__full__B_R1__s103__test
+[2026-11-28T23:12:01+00:00] started E12_dosec__sex__lgbm__all__full__A_M__s104__test (pid 2417, attempt 1)
+[2026-11-28T23:12:31+00:00] done E12_dosec__sex__lgbm__all__full__A_F__s104__test
+[2026-11-28T23:12:31+00:00] started E12_dosec__sex__lgbm__all__full__B_F__s104__test (pid 2434, attempt 1)
+[2026-11-28T23:12:56+00:00] done E12_dosec__sex__lgbm__all__full__A_M__s104__test
+[2026-11-28T23:12:56+00:00] started E12_dosec__sex__lgbm__all__full__B_M__s104__test (pid 2449, attempt 1)
+[2026-11-28T23:13:06+00:00] done E12_dosec__sex__lgbm__all__full__B_F__s104__test
+[2026-11-28T23:13:06+00:00] started E12_dosec__age50__lgbm__all__full__A_Y__s104__test (pid 2460, attempt 1)
+[2026-11-28T23:13:36+00:00] done E12_dosec__age50__lgbm__all__full__A_Y__s104__test
+[2026-11-28T23:13:36+00:00] started E12_dosec__age50__lgbm__all__full__A_O__s104__test (pid 2477, attempt 1)
+[2026-11-28T23:13:41+00:00] done E12_dosec__sex__lgbm__all__full__B_M__s104__test
+[2026-11-28T23:13:41+00:00] started E12_dosec__age50__lgbm__all__full__B_Y__s104__test (pid 2490, attempt 1)
+[2026-11-28T23:14:06+00:00] done E12_dosec__age50__lgbm__all__full__B_Y__s104__test
+[2026-11-28T23:14:06+00:00] started E12_dosec__age50__lgbm__all__full__B_O__s104__test (pid 2502, attempt 1)
+[2026-11-28T23:14:47+00:00] done E12_dosec__age50__lgbm__all__full__A_O__s104__test
+[2026-11-28T23:14:47+00:00] started E12_dosec__age75__lgbm__all__full__A_Y__s104__test (pid 2521, attempt 1)
+[2026-11-28T23:15:07+00:00] done E12_dosec__age50__lgbm__all__full__B_O__s104__test
+[2026-11-28T23:15:07+00:00] started E12_dosec__age75__lgbm__all__full__A_O__s104__test (pid 2535, attempt 1)
+[2026-11-28T23:15:32+00:00] done E12_dosec__age75__lgbm__all__full__A_O__s104__test
+[2026-11-28T23:15:32+00:00] started E12_dosec__age75__lgbm__all__full__B_Y__s104__test (pid 2552, attempt 1)
+[2026-11-28T23:15:57+00:00] done E12_dosec__age75__lgbm__all__full__A_Y__s104__test
+[2026-11-28T23:15:57+00:00] started E12_dosec__age75__lgbm__all__full__B_O__s104__test (pid 2567, attempt 1)
+[2026-11-28T23:16:17+00:00] done E12_dosec__age75__lgbm__all__full__B_O__s104__test
+[2026-11-28T23:16:17+00:00] started E12_dosec__route6__lgbm__all__full__A_D__s104__test (pid 2583, attempt 1)
+[2026-11-28T23:16:32+00:00] done E12_dosec__age75__lgbm__all__full__B_Y__s104__test
+[2026-11-28T23:16:32+00:00] started E12_dosec__route6__lgbm__all__full__A_L__s104__test (pid 2593, attempt 1)
+[2026-11-28T23:17:12+00:00] done E12_dosec__route6__lgbm__all__full__A_D__s104__test
+[2026-11-28T23:17:12+00:00] done E12_dosec__route6__lgbm__all__full__A_L__s104__test
+[2026-11-28T23:17:12+00:00] started E12_dosec__route6__lgbm__all__full__B_D__s104__test (pid 2614, attempt 1)
+[2026-11-28T23:17:12+00:00] started E12_dosec__route6__lgbm__all__full__B_L__s104__test (pid 2615, attempt 1)
+[2026-11-28T23:17:47+00:00] done E12_dosec__route6__lgbm__all__full__B_D__s104__test
+[2026-11-28T23:17:47+00:00] started E12_dosec__los__lgbm__all__full__A_S__s104__test (pid 2638, attempt 1)
+[2026-11-28T23:17:57+00:00] done E12_dosec__route6__lgbm__all__full__B_L__s104__test
+[2026-11-28T23:17:57+00:00] started E12_dosec__los__lgbm__all__full__A_G__s104__test (pid 2650, attempt 1)
+[2026-11-28T23:18:37+00:00] done E12_dosec__los__lgbm__all__full__A_S__s104__test
+[2026-11-28T23:18:37+00:00] done E12_dosec__los__lgbm__all__full__A_G__s104__test
+[2026-11-28T23:18:37+00:00] started E12_dosec__los__lgbm__all__full__B_S__s104__test (pid 2665, attempt 1)
+[2026-11-28T23:18:37+00:00] started E12_dosec__los__lgbm__all__full__B_G__s104__test (pid 2666, attempt 1)
+[2026-11-28T23:19:12+00:00] done E12_dosec__los__lgbm__all__full__B_G__s104__test
+[2026-11-28T23:19:12+00:00] started E12_dosec__rand1__lgbm__all__full__A_R0__s104__test (pid 2698, attempt 1)
+[2026-11-28T23:19:22+00:00] done E12_dosec__los__lgbm__all__full__B_S__s104__test
+[2026-11-28T23:19:22+00:00] started E12_dosec__rand1__lgbm__all__full__A_R1__s104__test (pid 2709, attempt 1)
+[2026-11-28T23:20:07+00:00] done E12_dosec__rand1__lgbm__all__full__A_R0__s104__test
+[2026-11-28T23:20:07+00:00] started E12_dosec__rand1__lgbm__all__full__B_R0__s104__test (pid 2727, attempt 1)
+[2026-11-28T23:20:17+00:00] done E12_dosec__rand1__lgbm__all__full__A_R1__s104__test
+[2026-11-28T23:20:17+00:00] started E12_dosec__rand1__lgbm__all__full__B_R1__s104__test (pid 2740, attempt 1)
+[2026-11-28T23:20:57+00:00] done E12_dosec__rand1__lgbm__all__full__B_R0__s104__test
+[2026-11-28T23:20:57+00:00] started E12_dosec__rand2__lgbm__all__full__A_R0__s104__test (pid 2758, attempt 1)
+[2026-11-28T23:21:07+00:00] done E12_dosec__rand1__lgbm__all__full__B_R1__s104__test
+[2026-11-28T23:21:07+00:00] started E12_dosec__rand2__lgbm__all__full__A_R1__s104__test (pid 2770, attempt 1)
+[2026-11-28T23:21:52+00:00] done E12_dosec__rand2__lgbm__all__full__A_R0__s104__test
+[2026-11-28T23:21:52+00:00] started E12_dosec__rand2__lgbm__all__full__B_R0__s104__test (pid 2791, attempt 1)
+[2026-11-28T23:22:03+00:00] done E12_dosec__rand2__lgbm__all__full__A_R1__s104__test
+[2026-11-28T23:22:03+00:00] started E12_dosec__rand2__lgbm__all__full__B_R1__s104__test (pid 2805, attempt 1)
+[2026-11-28T23:22:38+00:00] done E12_dosec__rand2__lgbm__all__full__B_R0__s104__test
+[2026-11-28T23:22:38+00:00] started E12_dosec__rand3__lgbm__all__full__A_R0__s104__test (pid 2821, attempt 1)
+[2026-11-28T23:22:48+00:00] done E12_dosec__rand2__lgbm__all__full__B_R1__s104__test
+[2026-11-28T23:22:48+00:00] started E12_dosec__rand3__lgbm__all__full__A_R1__s104__test (pid 2834, attempt 1)
+[2026-11-28T23:23:28+00:00] done E12_dosec__rand3__lgbm__all__full__A_R0__s104__test
+[2026-11-28T23:23:28+00:00] started E12_dosec__rand3__lgbm__all__full__B_R0__s104__test (pid 2854, attempt 1)
+[2026-11-28T23:23:48+00:00] done E12_dosec__rand3__lgbm__all__full__A_R1__s104__test
+[2026-11-28T23:23:48+00:00] started E12_dosec__rand3__lgbm__all__full__B_R1__s104__test (pid 2867, attempt 1)
+[2026-11-28T23:24:13+00:00] done E12_dosec__rand3__lgbm__all__full__B_R0__s104__test
+[2026-11-28T23:24:13+00:00] started E13_T2c__lgbm__all__A_MICU__s100__test (pid 2885, attempt 1)
+[2026-11-28T23:24:23+00:00] done E13_T2c__lgbm__all__A_MICU__s100__test
+[2026-11-28T23:24:23+00:00] started E13_T2c__lgbm__all__A_SICU__s100__test (pid 2893, attempt 1)
+[2026-11-28T23:24:28+00:00] done E12_dosec__rand3__lgbm__all__full__B_R1__s104__test
+[2026-11-28T23:24:28+00:00] started E13_T2c__lgbm__all__B_MICU__s100__test (pid 2901, attempt 1)
+[2026-11-28T23:24:33+00:00] done E13_T2c__lgbm__all__A_SICU__s100__test
+[2026-11-28T23:24:33+00:00] started E13_T2c__lgbm__all__B_SICU__s100__test (pid 2909, attempt 1)
+[2026-11-28T23:24:38+00:00] done E13_T2c__lgbm__all__B_MICU__s100__test
+[2026-11-28T23:24:38+00:00] started E13_T2c__lgbm__all__M_MICU__s100__test (pid 2918, attempt 1)
+[2026-11-28T23:24:48+00:00] done E13_T2c__lgbm__all__B_SICU__s100__test
+[2026-11-28T23:24:48+00:00] started E13_T2c__lgbm__all__M_SICU__s100__test (pid 2929, attempt 1)
+[2026-11-28T23:24:58+00:00] done E13_T2c__lgbm__all__M_MICU__s100__test
+[2026-11-28T23:24:58+00:00] started E13_T2c__lgbm__all__A_MICU__s101__test (pid 2939, attempt 1)
+[2026-11-28T23:25:08+00:00] done E13_T2c__lgbm__all__M_SICU__s100__test
+[2026-11-28T23:25:08+00:00] done E13_T2c__lgbm__all__A_MICU__s101__test
+[2026-11-28T23:25:08+00:00] started E13_T2c__lgbm__all__A_SICU__s101__test (pid 2949, attempt 1)
+[2026-11-28T23:25:08+00:00] started E13_T2c__lgbm__all__B_MICU__s101__test (pid 2950, attempt 1)
+[2026-11-28T23:25:18+00:00] done E13_T2c__lgbm__all__A_SICU__s101__test
+[2026-11-28T23:25:18+00:00] done E13_T2c__lgbm__all__B_MICU__s101__test
+[2026-11-28T23:25:18+00:00] started E13_T2c__lgbm__all__B_SICU__s101__test (pid 2969, attempt 1)
+[2026-11-28T23:25:18+00:00] started E13_T2c__lgbm__all__M_MICU__s101__test (pid 2970, attempt 1)
+[2026-11-28T23:25:33+00:00] done E13_T2c__lgbm__all__B_SICU__s101__test
+[2026-11-28T23:25:33+00:00] started E13_T2c__lgbm__all__M_SICU__s101__test (pid 2986, attempt 1)
+[2026-11-28T23:25:43+00:00] done E13_T2c__lgbm__all__M_MICU__s101__test
+[2026-11-28T23:25:43+00:00] started E13_T2c__lgbm__all__A_MICU__s102__test (pid 2998, attempt 1)
+[2026-11-28T23:25:53+00:00] done E13_T2c__lgbm__all__M_SICU__s101__test
+[2026-11-28T23:25:53+00:00] done E13_T2c__lgbm__all__A_MICU__s102__test
+[2026-11-28T23:25:53+00:00] started E13_T2c__lgbm__all__A_SICU__s102__test (pid 3008, attempt 1)
+[2026-11-28T23:25:53+00:00] started E13_T2c__lgbm__all__B_MICU__s102__test (pid 3009, attempt 1)
+[2026-11-28T23:26:03+00:00] done E13_T2c__lgbm__all__A_SICU__s102__test
+[2026-11-28T23:26:04+00:00] done E13_T2c__lgbm__all__B_MICU__s102__test
+[2026-11-28T23:26:04+00:00] started E13_T2c__lgbm__all__B_SICU__s102__test (pid 3024, attempt 1)
+[2026-11-28T23:26:04+00:00] started E13_T2c__lgbm__all__M_MICU__s102__test (pid 3025, attempt 1)
+[2026-11-28T23:26:19+00:00] done E13_T2c__lgbm__all__B_SICU__s102__test
+[2026-11-28T23:26:19+00:00] started E13_T2c__lgbm__all__M_SICU__s102__test (pid 3045, attempt 1)
+[2026-11-28T23:26:24+00:00] done E13_T2c__lgbm__all__M_MICU__s102__test
+[2026-11-28T23:26:24+00:00] started E13_T2c__lgbm__all__A_MICU__s103__test (pid 3054, attempt 1)
+[2026-11-28T23:26:34+00:00] done E13_T2c__lgbm__all__A_MICU__s103__test
+[2026-11-28T23:26:34+00:00] started E13_T2c__lgbm__all__A_SICU__s103__test (pid 3062, attempt 1)
+[2026-11-28T23:26:39+00:00] done E13_T2c__lgbm__all__M_SICU__s102__test
+[2026-11-28T23:26:39+00:00] started E13_T2c__lgbm__all__B_MICU__s103__test (pid 3071, attempt 1)
+[2026-11-28T23:26:44+00:00] done E13_T2c__lgbm__all__A_SICU__s103__test
+[2026-11-28T23:26:44+00:00] started E13_T2c__lgbm__all__B_SICU__s103__test (pid 3082, attempt 1)
+[2026-11-28T23:26:49+00:00] done E13_T2c__lgbm__all__B_MICU__s103__test
+[2026-11-28T23:26:49+00:00] started E13_T2c__lgbm__all__M_MICU__s103__test (pid 3090, attempt 1)
+[2026-11-28T23:26:54+00:00] done E13_T2c__lgbm__all__B_SICU__s103__test
+[2026-11-28T23:26:54+00:00] started E13_T2c__lgbm__all__M_SICU__s103__test (pid 3100, attempt 1)
+[2026-11-28T23:27:09+00:00] done E13_T2c__lgbm__all__M_MICU__s103__test
+[2026-11-28T23:27:09+00:00] started E13_T2c__lgbm__all__A_MICU__s104__test (pid 3110, attempt 1)
+[2026-11-28T23:27:14+00:00] done E13_T2c__lgbm__all__M_SICU__s103__test
+[2026-11-28T23:27:14+00:00] started E13_T2c__lgbm__all__A_SICU__s104__test (pid 3121, attempt 1)
+[2026-11-28T23:27:19+00:00] done E13_T2c__lgbm__all__A_MICU__s104__test
+[2026-11-28T23:27:19+00:00] started E13_T2c__lgbm__all__B_MICU__s104__test (pid 3129, attempt 1)
+[2026-11-28T23:27:24+00:00] done E13_T2c__lgbm__all__A_SICU__s104__test
+[2026-11-28T23:27:24+00:00] started E13_T2c__lgbm__all__B_SICU__s104__test (pid 3138, attempt 1)
+[2026-11-28T23:27:29+00:00] done E13_T2c__lgbm__all__B_MICU__s104__test
+[2026-11-28T23:27:29+00:00] started E13_T2c__lgbm__all__M_MICU__s104__test (pid 3146, attempt 1)
+[2026-11-28T23:27:34+00:00] done E13_T2c__lgbm__all__B_SICU__s104__test
+[2026-11-28T23:27:34+00:00] started E13_T2c__lgbm__all__M_SICU__s104__test (pid 3154, attempt 1)
+[2026-11-28T23:27:49+00:00] done E13_T2c__lgbm__all__M_MICU__s104__test
+[2026-11-28T23:27:49+00:00] started E13_T2c__lr__all__A_MICU__s100__test (pid 3165, attempt 1)
+[2026-11-28T23:27:54+00:00] done E13_T2c__lgbm__all__M_SICU__s104__test
+[2026-11-28T23:27:54+00:00] done E13_T2c__lr__all__A_MICU__s100__test
+[2026-11-28T23:27:54+00:00] started E13_T2c__lr__all__A_SICU__s100__test (pid 3174, attempt 1)
+[2026-11-28T23:27:54+00:00] started E13_T2c__lr__all__B_MICU__s100__test (pid 3175, attempt 1)
+[2026-11-28T23:27:59+00:00] done E13_T2c__lr__all__A_SICU__s100__test
+[2026-11-28T23:27:59+00:00] started E13_T2c__lr__all__B_SICU__s100__test (pid 3188, attempt 1)
+[2026-11-28T23:28:04+00:00] done E13_T2c__lr__all__B_MICU__s100__test
+[2026-11-28T23:28:04+00:00] done E13_T2c__lr__all__B_SICU__s100__test
+[2026-11-28T23:28:04+00:00] started E13_T2c__lr__all__M_MICU__s100__test (pid 3196, attempt 1)
+[2026-11-28T23:28:04+00:00] started E13_T2c__lr__all__M_SICU__s100__test (pid 3198, attempt 1)
+[2026-11-28T23:28:14+00:00] done E13_T2c__lr__all__M_MICU__s100__test
+[2026-11-28T23:28:15+00:00] done E13_T2c__lr__all__M_SICU__s100__test
+[2026-11-28T23:28:15+00:00] started E13_T2c__lr__all__A_MICU__s101__test (pid 3216, attempt 1)
+[2026-11-28T23:28:15+00:00] started E13_T2c__lr__all__A_SICU__s101__test (pid 3217, attempt 1)
+[2026-11-28T23:28:20+00:00] done E13_T2c__lr__all__A_MICU__s101__test
+[2026-11-28T23:28:20+00:00] done E13_T2c__lr__all__A_SICU__s101__test
+[2026-11-28T23:28:20+00:00] started E13_T2c__lr__all__B_MICU__s101__test (pid 3230, attempt 1)
+[2026-11-28T23:28:20+00:00] started E13_T2c__lr__all__B_SICU__s101__test (pid 3231, attempt 1)
+[2026-11-28T23:28:30+00:00] done E13_T2c__lr__all__B_MICU__s101__test
+[2026-11-28T23:28:30+00:00] done E13_T2c__lr__all__B_SICU__s101__test
+[2026-11-28T23:28:30+00:00] started E13_T2c__lr__all__M_MICU__s101__test (pid 3244, attempt 1)
+[2026-11-28T23:28:30+00:00] started E13_T2c__lr__all__M_SICU__s101__test (pid 3245, attempt 1)
+[2026-11-28T23:28:40+00:00] done E13_T2c__lr__all__M_MICU__s101__test
+[2026-11-28T23:28:40+00:00] done E13_T2c__lr__all__M_SICU__s101__test
+[2026-11-28T23:28:40+00:00] started E13_T2c__lr__all__A_MICU__s102__test (pid 3258, attempt 1)
+[2026-11-28T23:28:40+00:00] started E13_T2c__lr__all__A_SICU__s102__test (pid 3259, attempt 1)
+[2026-11-28T23:28:45+00:00] done E13_T2c__lr__all__A_MICU__s102__test
+[2026-11-28T23:28:45+00:00] done E13_T2c__lr__all__A_SICU__s102__test
+[2026-11-28T23:28:45+00:00] started E13_T2c__lr__all__B_MICU__s102__test (pid 3275, attempt 1)
+[2026-11-28T23:28:45+00:00] started E13_T2c__lr__all__B_SICU__s102__test (pid 3276, attempt 1)
+[2026-11-28T23:28:55+00:00] done E13_T2c__lr__all__B_MICU__s102__test
+[2026-11-28T23:28:55+00:00] done E13_T2c__lr__all__B_SICU__s102__test
+[2026-11-28T23:28:55+00:00] started E13_T2c__lr__all__M_MICU__s102__test (pid 3292, attempt 1)
+[2026-11-28T23:28:55+00:00] started E13_T2c__lr__all__M_SICU__s102__test (pid 3293, attempt 1)
+[2026-11-28T23:29:05+00:00] done E13_T2c__lr__all__M_MICU__s102__test
+[2026-11-28T23:29:05+00:00] done E13_T2c__lr__all__M_SICU__s102__test
+[2026-11-28T23:29:05+00:00] started E13_T2c__lr__all__A_MICU__s103__test (pid 3307, attempt 1)
+[2026-11-28T23:29:05+00:00] started E13_T2c__lr__all__A_SICU__s103__test (pid 3308, attempt 1)
+[2026-11-28T23:29:10+00:00] done E13_T2c__lr__all__A_MICU__s103__test
+[2026-11-28T23:29:10+00:00] done E13_T2c__lr__all__A_SICU__s103__test
+[2026-11-28T23:29:10+00:00] started E13_T2c__lr__all__B_MICU__s103__test (pid 3323, attempt 1)
+[2026-11-28T23:29:10+00:00] started E13_T2c__lr__all__B_SICU__s103__test (pid 3324, attempt 1)
+[2026-11-28T23:29:15+00:00] done E13_T2c__lr__all__B_MICU__s103__test
+[2026-11-28T23:29:15+00:00] started E13_T2c__lr__all__M_MICU__s103__test (pid 3340, attempt 1)
+[2026-11-28T23:29:20+00:00] done E13_T2c__lr__all__B_SICU__s103__test
+[2026-11-28T23:29:20+00:00] done E13_T2c__lr__all__M_MICU__s103__test
+[2026-11-28T23:29:20+00:00] started E13_T2c__lr__all__M_SICU__s103__test (pid 3347, attempt 1)
+[2026-11-28T23:29:20+00:00] started E13_T2c__lr__all__A_MICU__s104__test (pid 3348, attempt 1)
+[2026-11-28T23:29:25+00:00] done E13_T2c__lr__all__A_MICU__s104__test
+[2026-11-28T23:29:25+00:00] started E13_T2c__lr__all__A_SICU__s104__test (pid 3361, attempt 1)
+[2026-11-28T23:29:30+00:00] done E13_T2c__lr__all__M_SICU__s103__test
+[2026-11-28T23:29:30+00:00] done E13_T2c__lr__all__A_SICU__s104__test
+[2026-11-28T23:29:30+00:00] started E13_T2c__lr__all__B_MICU__s104__test (pid 3369, attempt 1)
+[2026-11-28T23:29:30+00:00] started E13_T2c__lr__all__B_SICU__s104__test (pid 3370, attempt 1)
+[2026-11-28T23:29:40+00:00] done E13_T2c__lr__all__B_MICU__s104__test
+[2026-11-28T23:29:40+00:00] done E13_T2c__lr__all__B_SICU__s104__test
+[2026-11-28T23:29:40+00:00] started E13_T2c__lr__all__M_MICU__s104__test (pid 3387, attempt 1)
+[2026-11-28T23:29:40+00:00] started E13_T2c__lr__all__M_SICU__s104__test (pid 3388, attempt 1)
+[2026-11-28T23:29:50+00:00] done E13_T2c__lr__all__M_MICU__s104__test
+[2026-11-28T23:29:50+00:00] done E13_T2c__lr__all__M_SICU__s104__test
+[2026-11-28T23:29:50+00:00] started E14_T2_mechc__lgbm__vitals__A_MICU__s100__test (pid 3402, attempt 1)
+[2026-11-28T23:29:50+00:00] started E14_T2_mechc__lgbm__vitals__A_SICU__s100__test (pid 3403, attempt 1)
+[2026-11-28T23:29:55+00:00] done E14_T2_mechc__lgbm__vitals__A_MICU__s100__test
+[2026-11-28T23:29:56+00:00] started E14_T2_mechc__lgbm__vitals__B_MICU__s100__test (pid 3420, attempt 1)
+[2026-11-28T23:30:01+00:00] done E14_T2_mechc__lgbm__vitals__A_SICU__s100__test
+[2026-11-28T23:30:01+00:00] started E14_T2_mechc__lgbm__vitals__B_SICU__s100__test (pid 3429, attempt 1)
+[2026-11-28T23:30:06+00:00] done E14_T2_mechc__lgbm__vitals__B_MICU__s100__test
+[2026-11-28T23:30:06+00:00] started E14_T2_mechc__lgbm__vitals__M_MICU__s100__test (pid 3437, attempt 1)
+[2026-11-28T23:30:11+00:00] done E14_T2_mechc__lgbm__vitals__B_SICU__s100__test
+[2026-11-28T23:30:11+00:00] started E14_T2_mechc__lgbm__vitals__M_SICU__s100__test (pid 3451, attempt 1)
+[2026-11-28T23:30:21+00:00] done E14_T2_mechc__lgbm__vitals__M_MICU__s100__test
+[2026-11-28T23:30:21+00:00] done E14_T2_mechc__lgbm__vitals__M_SICU__s100__test
+[2026-11-28T23:30:21+00:00] started E14_T2_mechc__lgbm__vitals__A_MICU__s101__test (pid 3459, attempt 1)
+[2026-11-28T23:30:21+00:00] started E14_T2_mechc__lgbm__vitals__A_SICU__s101__test (pid 3460, attempt 1)
+[2026-11-28T23:30:31+00:00] done E14_T2_mechc__lgbm__vitals__A_MICU__s101__test
+[2026-11-28T23:30:31+00:00] done E14_T2_mechc__lgbm__vitals__A_SICU__s101__test
+[2026-11-28T23:30:31+00:00] started E14_T2_mechc__lgbm__vitals__B_MICU__s101__test (pid 3475, attempt 1)
+[2026-11-28T23:30:31+00:00] started E14_T2_mechc__lgbm__vitals__B_SICU__s101__test (pid 3476, attempt 1)
+[2026-11-28T23:30:41+00:00] done E14_T2_mechc__lgbm__vitals__B_MICU__s101__test
+[2026-11-28T23:30:41+00:00] done E14_T2_mechc__lgbm__vitals__B_SICU__s101__test
+[2026-11-28T23:30:41+00:00] started E14_T2_mechc__lgbm__vitals__M_MICU__s101__test (pid 3495, attempt 1)
+[2026-11-28T23:30:41+00:00] started E14_T2_mechc__lgbm__vitals__M_SICU__s101__test (pid 3496, attempt 1)
+[2026-11-28T23:30:51+00:00] done E14_T2_mechc__lgbm__vitals__M_SICU__s101__test
+[2026-11-28T23:30:51+00:00] started E14_T2_mechc__lgbm__vitals__A_MICU__s102__test (pid 3511, attempt 1)
+[2026-11-28T23:30:56+00:00] done E14_T2_mechc__lgbm__vitals__M_MICU__s101__test
+[2026-11-28T23:30:56+00:00] done E14_T2_mechc__lgbm__vitals__A_MICU__s102__test
+[2026-11-28T23:30:56+00:00] started E14_T2_mechc__lgbm__vitals__A_SICU__s102__test (pid 3521, attempt 1)
+[2026-11-28T23:30:56+00:00] started E14_T2_mechc__lgbm__vitals__B_MICU__s102__test (pid 3522, attempt 1)
+[2026-11-28T23:31:06+00:00] done E14_T2_mechc__lgbm__vitals__A_SICU__s102__test
+[2026-11-28T23:31:06+00:00] done E14_T2_mechc__lgbm__vitals__B_MICU__s102__test
+[2026-11-28T23:31:06+00:00] started E14_T2_mechc__lgbm__vitals__B_SICU__s102__test (pid 3538, attempt 1)
+[2026-11-28T23:31:06+00:00] started E14_T2_mechc__lgbm__vitals__M_MICU__s102__test (pid 3539, attempt 1)
+[2026-11-28T23:31:16+00:00] done E14_T2_mechc__lgbm__vitals__B_SICU__s102__test
+[2026-11-28T23:31:16+00:00] started E14_T2_mechc__lgbm__vitals__M_SICU__s102__test (pid 3559, attempt 1)
+[2026-11-28T23:31:21+00:00] done E14_T2_mechc__lgbm__vitals__M_MICU__s102__test
+[2026-11-28T23:31:21+00:00] started E14_T2_mechc__lgbm__vitals__A_MICU__s103__test (pid 3567, attempt 1)
+[2026-11-28T23:31:26+00:00] done E14_T2_mechc__lgbm__vitals__M_SICU__s102__test
+[2026-11-28T23:31:26+00:00] started E14_T2_mechc__lgbm__vitals__A_SICU__s103__test (pid 3575, attempt 1)
+[2026-11-28T23:31:31+00:00] done E14_T2_mechc__lgbm__vitals__A_MICU__s103__test
+[2026-11-28T23:31:31+00:00] started E14_T2_mechc__lgbm__vitals__B_MICU__s103__test (pid 3583, attempt 1)
+[2026-11-28T23:31:36+00:00] done E14_T2_mechc__lgbm__vitals__A_SICU__s103__test
+[2026-11-28T23:31:36+00:00] started E14_T2_mechc__lgbm__vitals__B_SICU__s103__test (pid 3592, attempt 1)
+[2026-11-28T23:31:41+00:00] done E14_T2_mechc__lgbm__vitals__B_MICU__s103__test
+[2026-11-28T23:31:41+00:00] started E14_T2_mechc__lgbm__vitals__M_MICU__s103__test (pid 3603, attempt 1)
+[2026-11-28T23:31:47+00:00] done E14_T2_mechc__lgbm__vitals__B_SICU__s103__test
+[2026-11-28T23:31:47+00:00] started E14_T2_mechc__lgbm__vitals__M_SICU__s103__test (pid 3611, attempt 1)
+[2026-11-28T23:31:57+00:00] done E14_T2_mechc__lgbm__vitals__M_MICU__s103__test
+[2026-11-28T23:31:57+00:00] done E14_T2_mechc__lgbm__vitals__M_SICU__s103__test
+[2026-11-28T23:31:57+00:00] started E14_T2_mechc__lgbm__vitals__A_MICU__s104__test (pid 3621, attempt 1)
+[2026-11-28T23:31:57+00:00] started E14_T2_mechc__lgbm__vitals__A_SICU__s104__test (pid 3622, attempt 1)
+[2026-11-28T23:32:07+00:00] done E14_T2_mechc__lgbm__vitals__A_MICU__s104__test
+[2026-11-28T23:32:07+00:00] done E14_T2_mechc__lgbm__vitals__A_SICU__s104__test
+[2026-11-28T23:32:07+00:00] started E14_T2_mechc__lgbm__vitals__B_MICU__s104__test (pid 3638, attempt 1)
+[2026-11-28T23:32:07+00:00] started E14_T2_mechc__lgbm__vitals__B_SICU__s104__test (pid 3639, attempt 1)
+[2026-11-28T23:32:17+00:00] done E14_T2_mechc__lgbm__vitals__B_MICU__s104__test
+[2026-11-28T23:32:17+00:00] done E14_T2_mechc__lgbm__vitals__B_SICU__s104__test
+[2026-11-28T23:32:17+00:00] started E14_T2_mechc__lgbm__vitals__M_MICU__s104__test (pid 3660, attempt 1)
+[2026-11-28T23:32:17+00:00] started E14_T2_mechc__lgbm__vitals__M_SICU__s104__test (pid 3661, attempt 1)
+[2026-11-28T23:32:27+00:00] done E14_T2_mechc__lgbm__vitals__M_MICU__s104__test
+[2026-11-28T23:32:27+00:00] done E14_T2_mechc__lgbm__vitals__M_SICU__s104__test
+[2026-11-28T23:32:27+00:00] started E14_T2_mechc__lgbm__noproc__A_MICU__s100__test (pid 3676, attempt 1)
+[2026-11-28T23:32:27+00:00] started E14_T2_mechc__lgbm__noproc__A_SICU__s100__test (pid 3677, attempt 1)
+[2026-11-28T23:32:37+00:00] done E14_T2_mechc__lgbm__noproc__A_MICU__s100__test
+[2026-11-28T23:32:37+00:00] done E14_T2_mechc__lgbm__noproc__A_SICU__s100__test
+[2026-11-28T23:32:37+00:00] started E14_T2_mechc__lgbm__noproc__B_MICU__s100__test (pid 3699, attempt 1)
+[2026-11-28T23:32:37+00:00] started E14_T2_mechc__lgbm__noproc__B_SICU__s100__test (pid 3700, attempt 1)
+[2026-11-28T23:32:47+00:00] done E14_T2_mechc__lgbm__noproc__B_MICU__s100__test
+[2026-11-28T23:32:47+00:00] done E14_T2_mechc__lgbm__noproc__B_SICU__s100__test
+[2026-11-28T23:32:47+00:00] started E14_T2_mechc__lgbm__noproc__M_MICU__s100__test (pid 3718, attempt 1)
+[2026-11-28T23:32:47+00:00] started E14_T2_mechc__lgbm__noproc__M_SICU__s100__test (pid 3719, attempt 1)
+[2026-11-28T23:33:02+00:00] done E14_T2_mechc__lgbm__noproc__M_MICU__s100__test
+[2026-11-28T23:33:02+00:00] done E14_T2_mechc__lgbm__noproc__M_SICU__s100__test
+[2026-11-28T23:33:02+00:00] started E14_T2_mechc__lgbm__noproc__A_MICU__s101__test (pid 3736, attempt 1)
+[2026-11-28T23:33:02+00:00] started E14_T2_mechc__lgbm__noproc__A_SICU__s101__test (pid 3737, attempt 1)
+[2026-11-28T23:33:12+00:00] done E14_T2_mechc__lgbm__noproc__A_MICU__s101__test
+[2026-11-28T23:33:12+00:00] done E14_T2_mechc__lgbm__noproc__A_SICU__s101__test
+[2026-11-28T23:33:12+00:00] started E14_T2_mechc__lgbm__noproc__B_MICU__s101__test (pid 3758, attempt 1)
+[2026-11-28T23:33:12+00:00] started E14_T2_mechc__lgbm__noproc__B_SICU__s101__test (pid 3759, attempt 1)
+[2026-11-28T23:33:22+00:00] done E14_T2_mechc__lgbm__noproc__B_MICU__s101__test
+[2026-11-28T23:33:22+00:00] done E14_T2_mechc__lgbm__noproc__B_SICU__s101__test
+[2026-11-28T23:33:22+00:00] started E14_T2_mechc__lgbm__noproc__M_MICU__s101__test (pid 3774, attempt 1)
+[2026-11-28T23:33:22+00:00] started E14_T2_mechc__lgbm__noproc__M_SICU__s101__test (pid 3775, attempt 1)
+[2026-11-28T23:33:37+00:00] done E14_T2_mechc__lgbm__noproc__M_MICU__s101__test
+[2026-11-28T23:33:37+00:00] done E14_T2_mechc__lgbm__noproc__M_SICU__s101__test
+[2026-11-28T23:33:37+00:00] started E14_T2_mechc__lgbm__noproc__A_MICU__s102__test (pid 3790, attempt 1)
+[2026-11-28T23:33:37+00:00] started E14_T2_mechc__lgbm__noproc__A_SICU__s102__test (pid 3791, attempt 1)
+[2026-11-28T23:33:47+00:00] done E14_T2_mechc__lgbm__noproc__A_MICU__s102__test
+[2026-11-28T23:33:47+00:00] done E14_T2_mechc__lgbm__noproc__A_SICU__s102__test
+[2026-11-28T23:33:47+00:00] started E14_T2_mechc__lgbm__noproc__B_MICU__s102__test (pid 3810, attempt 1)
+[2026-11-28T23:33:47+00:00] started E14_T2_mechc__lgbm__noproc__B_SICU__s102__test (pid 3811, attempt 1)
+[2026-11-28T23:33:57+00:00] done E14_T2_mechc__lgbm__noproc__B_MICU__s102__test
+[2026-11-28T23:33:57+00:00] done E14_T2_mechc__lgbm__noproc__B_SICU__s102__test
+[2026-11-28T23:33:58+00:00] started E14_T2_mechc__lgbm__noproc__M_MICU__s102__test (pid 3828, attempt 1)
+[2026-11-28T23:33:58+00:00] started E14_T2_mechc__lgbm__noproc__M_SICU__s102__test (pid 3829, attempt 1)
+[2026-11-28T23:34:13+00:00] done E14_T2_mechc__lgbm__noproc__M_MICU__s102__test
+[2026-11-28T23:34:13+00:00] done E14_T2_mechc__lgbm__noproc__M_SICU__s102__test
+[2026-11-28T23:34:13+00:00] started E14_T2_mechc__lgbm__noproc__A_MICU__s103__test (pid 3851, attempt 1)
+[2026-11-28T23:34:13+00:00] started E14_T2_mechc__lgbm__noproc__A_SICU__s103__test (pid 3852, attempt 1)
+[2026-11-28T23:34:23+00:00] done E14_T2_mechc__lgbm__noproc__A_MICU__s103__test
+[2026-11-28T23:34:23+00:00] done E14_T2_mechc__lgbm__noproc__A_SICU__s103__test
+[2026-11-28T23:34:23+00:00] started E14_T2_mechc__lgbm__noproc__B_MICU__s103__test (pid 3868, attempt 1)
+[2026-11-28T23:34:23+00:00] started E14_T2_mechc__lgbm__noproc__B_SICU__s103__test (pid 3869, attempt 1)
+[2026-11-28T23:34:33+00:00] done E14_T2_mechc__lgbm__noproc__B_MICU__s103__test
+[2026-11-28T23:34:33+00:00] done E14_T2_mechc__lgbm__noproc__B_SICU__s103__test
+[2026-11-28T23:34:33+00:00] started E14_T2_mechc__lgbm__noproc__M_MICU__s103__test (pid 3884, attempt 1)
+[2026-11-28T23:34:33+00:00] started E14_T2_mechc__lgbm__noproc__M_SICU__s103__test (pid 3885, attempt 1)
+[2026-11-28T23:34:48+00:00] done E14_T2_mechc__lgbm__noproc__M_MICU__s103__test
+[2026-11-28T23:34:48+00:00] done E14_T2_mechc__lgbm__noproc__M_SICU__s103__test
+[2026-11-28T23:34:48+00:00] started E14_T2_mechc__lgbm__noproc__A_MICU__s104__test (pid 3903, attempt 1)
+[2026-11-28T23:34:48+00:00] started E14_T2_mechc__lgbm__noproc__A_SICU__s104__test (pid 3905, attempt 1)
+[2026-11-28T23:34:58+00:00] done E14_T2_mechc__lgbm__noproc__A_MICU__s104__test
+[2026-11-28T23:34:58+00:00] done E14_T2_mechc__lgbm__noproc__A_SICU__s104__test
+[2026-11-28T23:34:58+00:00] started E14_T2_mechc__lgbm__noproc__B_MICU__s104__test (pid 3921, attempt 1)
+[2026-11-28T23:34:58+00:00] started E14_T2_mechc__lgbm__noproc__B_SICU__s104__test (pid 3922, attempt 1)
+[2026-11-28T23:35:08+00:00] done E14_T2_mechc__lgbm__noproc__B_MICU__s104__test
+[2026-11-28T23:35:08+00:00] done E14_T2_mechc__lgbm__noproc__B_SICU__s104__test
+[2026-11-28T23:35:08+00:00] started E14_T2_mechc__lgbm__noproc__M_MICU__s104__test (pid 3939, attempt 1)
+[2026-11-28T23:35:08+00:00] started E14_T2_mechc__lgbm__noproc__M_SICU__s104__test (pid 3940, attempt 1)
+[2026-11-28T23:35:23+00:00] done E14_T2_mechc__lgbm__noproc__M_MICU__s104__test
+[2026-11-28T23:35:23+00:00] done E14_T2_mechc__lgbm__noproc__M_SICU__s104__test
+[2026-11-28T23:35:23+00:00] queue drained: {'done': 1086}
+[2026-11-28T23:35:54+00:00] mode=full plan=plan_v9.yaml jobs_total=1296 added=210
+[2026-11-28T23:35:54+00:00] started v7c__T1__A_MICU__A_SICU__s100__test (pid 3988, attempt 1)
+[2026-11-28T23:35:55+00:00] started v7c__T1__A_MICU__B_MICU__s100__test (pid 3989, attempt 1)
