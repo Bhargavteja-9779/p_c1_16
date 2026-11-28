@@ -267,3 +267,76 @@ E6_H1_lgbm,1,2026-11-24,"LightGBM D=site-unit gap, hour AUROC, test, seeds 100-1
 E6_H1_lr,1,2026-11-24,"LR D=site-unit gap, hour AUROC, test",E6_H1_lr,test,D_auroc,0.063,H1 supported,"CI [0.031,0.098], Holm p 0.0015"
 E6_H2_harm_noproc_norm,1,2026-11-24,share of D removed by harm+noproc+norm (LightGBM),E6_H2_harm_noproc_norm,test,share,0.85,pre-spec test passes; artefact,site-src AUROC unchanged 0.763->0.762; unit-src drops 0.790->0.766 (journal 012)
 E6_H3_lgbm_iw,1,2026-11-24,"IW label-free AUROC estimate, share |err|>0.03",E6_H3_lgbm_iw,test,share,0.77,H3 supported,MAE 0.067
+E7_factorsx__age__lgbm__all__full,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E7_factorsx__age__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E7_factorsx__route__lgbm__all__full,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E7_factorsx__route__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E7_factorsx__age__lr__all__full,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E7_factorsx__age__lr__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E7_factorsx__route__lr__all__full,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E7_factorsx__route__lr__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E8_mechx__unit__lgbm__vitals__full,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E8_mechx__unit__lgbm__vitals__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E8_mechx__unit__lgbm__labs__full,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E8_mechx__unit__lgbm__labs__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E8_mechx__unit__lgbm__noproc__full,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E8_mechx__unit__lgbm__noproc__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E8_mechx__unit__lgbm__proc__full,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E8_mechx__unit__lgbm__proc__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E9_sizex__unit__lgbm__all__matched,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E9_sizex__unit__lgbm__all__matched,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E9_sizex__unit__lr__all__matched,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E9_sizex__unit__lr__all__matched,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E10_poolx__unit__lgbm__all__full,2,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v3.yaml,E10_poolx__unit__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E7_factorsc__age__lgbm__all__full,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E7_factorsc__age__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E7_factorsc__route__lgbm__all__full,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E7_factorsc__route__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E7_factorsc__age__lr__all__full,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E7_factorsc__age__lr__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E7_factorsc__route__lr__all__full,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E7_factorsc__route__lr__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E8_mechc__unit__lgbm__vitals__full,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E8_mechc__unit__lgbm__vitals__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E8_mechc__unit__lgbm__labs__full,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E8_mechc__unit__lgbm__labs__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E8_mechc__unit__lgbm__noproc__full,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E8_mechc__unit__lgbm__noproc__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E8_mechc__unit__lgbm__proc__full,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E8_mechc__unit__lgbm__proc__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E9_sizec__unit__lgbm__all__matched,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E9_sizec__unit__lgbm__all__matched,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E9_sizec__unit__lr__all__matched,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E9_sizec__unit__lr__all__matched,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E10_poolc__unit__lgbm__all__full,2,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v3b.yaml,E10_poolc__unit__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosex__sex__lgbm__all__full,3,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v5.yaml,E12_dosex__sex__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosex__age50__lgbm__all__full,3,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v5.yaml,E12_dosex__age50__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosex__age75__lgbm__all__full,3,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v5.yaml,E12_dosex__age75__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosex__route6__lgbm__all__full,3,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v5.yaml,E12_dosex__route6__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosex__los__lgbm__all__full,3,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v5.yaml,E12_dosex__los__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosex__rand1__lgbm__all__full,3,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v5.yaml,E12_dosex__rand1__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosex__rand2__lgbm__all__full,3,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v5.yaml,E12_dosex__rand2__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosex__rand3__lgbm__all__full,3,2026-11-28,config variant (12 jobs; cells x seeds) from plan_v5.yaml,E12_dosex__rand3__lgbm__all__full,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E13_T2x__lgbm__all,3,2026-11-28,config variant (18 jobs; cells x seeds) from plan_v6.yaml,E13_T2x__lgbm__all,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E13_T2x__lr__all,3,2026-11-28,config variant (18 jobs; cells x seeds) from plan_v6.yaml,E13_T2x__lr__all,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E14_T2_mechx__lgbm__vitals,3,2026-11-28,config variant (18 jobs; cells x seeds) from plan_v6.yaml,E14_T2_mechx__lgbm__vitals,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E14_T2_mechx__lgbm__noproc,3,2026-11-28,config variant (18 jobs; cells x seeds) from plan_v6.yaml,E14_T2_mechx__lgbm__noproc,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+v7x__T1,3,2026-11-28,config variant (36 jobs; cells x seeds) from plan_v7.yaml,v7x__T1,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+v7x__T2,3,2026-11-28,config variant (90 jobs; cells x seeds) from plan_v7.yaml,v7x__T2,val,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosec__sex__lgbm__all__full,3,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v8.yaml,E12_dosec__sex__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosec__age50__lgbm__all__full,3,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v8.yaml,E12_dosec__age50__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosec__age75__lgbm__all__full,3,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v8.yaml,E12_dosec__age75__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosec__route6__lgbm__all__full,3,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v8.yaml,E12_dosec__route6__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosec__los__lgbm__all__full,3,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v8.yaml,E12_dosec__los__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosec__rand1__lgbm__all__full,3,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v8.yaml,E12_dosec__rand1__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosec__rand2__lgbm__all__full,3,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v8.yaml,E12_dosec__rand2__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E12_dosec__rand3__lgbm__all__full,3,2026-11-28,config variant (20 jobs; cells x seeds) from plan_v8.yaml,E12_dosec__rand3__lgbm__all__full,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E13_T2c__lgbm__all,3,2026-11-28,config variant (30 jobs; cells x seeds) from plan_v8.yaml,E13_T2c__lgbm__all,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E13_T2c__lr__all,3,2026-11-28,config variant (30 jobs; cells x seeds) from plan_v8.yaml,E13_T2c__lr__all,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E14_T2_mechc__lgbm__vitals,3,2026-11-28,config variant (30 jobs; cells x seeds) from plan_v8.yaml,E14_T2_mechc__lgbm__vitals,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+E14_T2_mechc__lgbm__noproc,3,2026-11-28,config variant (30 jobs; cells x seeds) from plan_v8.yaml,E14_T2_mechc__lgbm__noproc,test,see analysis,,logged retroactively (D40),outcome in the plan analysis table
+H8_kl_ols,3,2026-11-28,"v5 dose-response residual (KL, OLS)",H8_kl_ols,val,residual,-0.076,not supported,tables/v5_explore.md
+H9_lgbm_all,3,2026-11-28,v6 hypotension D9 LightGBM,H9_lgbm_all,val,D9,-0.0013,not supported,tables/v6_explore.md
+H9_lr_all,3,2026-11-28,v6 hypotension D9 LR,H9_lr_all,val,D9,0.0177,supported (explore),tables/v6_explore.md
+H12_T1,3,2026-11-28,"SPRU - pooled, n=100, X",H12_T1,val,dAUROC,-0.0121,fails,logs/analyze_v7_explore.log
+H12_T2,3,2026-11-28,"SPRU - source, n=100, X",H12_T2,val,dAUROC,-0.0081,fails,logs/analyze_v7_explore.log
+H13_phys_T1,3,2026-11-28,"SPRU - resid_phys, n=100, X",H13_phys_T1,val,dAUROC,0.0132,supported (explore),logs/analyze_v7_explore.log
+H13_rand_T1,3,2026-11-28,"SPRU - resid_rand, n=100, X",H13_rand_T1,val,dAUROC,0.006,not supported,logs/analyze_v7_explore.log
+v7_T1_source,3,2026-11-28,"few-label method source on T1, n in {50,100,200,400}, W/X/XX transfers",v7x__T1__source,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T2_source,3,2026-11-28,"few-label method source on T2, n in {50,100,200,400}, W/X/XX transfers",v7x__T2__source,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T1_local,3,2026-11-28,"few-label method local on T1, n in {50,100,200,400}, W/X/XX transfers",v7x__T1__local,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T2_local,3,2026-11-28,"few-label method local on T2, n in {50,100,200,400}, W/X/XX transfers",v7x__T2__local,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T1_pooled,3,2026-11-28,"few-label method pooled on T1, n in {50,100,200,400}, W/X/XX transfers",v7x__T1__pooled,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T2_pooled,3,2026-11-28,"few-label method pooled on T2, n in {50,100,200,400}, W/X/XX transfers",v7x__T2__pooled,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T1_resid_all,3,2026-11-28,"few-label method resid_all on T1, n in {50,100,200,400}, W/X/XX transfers",v7x__T1__resid_all,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T2_resid_all,3,2026-11-28,"few-label method resid_all on T2, n in {50,100,200,400}, W/X/XX transfers",v7x__T2__resid_all,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T1_spru,3,2026-11-28,"few-label method spru on T1, n in {50,100,200,400}, W/X/XX transfers",v7x__T1__spru,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T2_spru,3,2026-11-28,"few-label method spru on T2, n in {50,100,200,400}, W/X/XX transfers",v7x__T2__spru,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T1_resid_phys,3,2026-11-28,"few-label method resid_phys on T1, n in {50,100,200,400}, W/X/XX transfers",v7x__T1__resid_phys,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T2_resid_phys,3,2026-11-28,"few-label method resid_phys on T2, n in {50,100,200,400}, W/X/XX transfers",v7x__T2__resid_phys,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T1_resid_rand,3,2026-11-28,"few-label method resid_rand on T1, n in {50,100,200,400}, W/X/XX transfers",v7x__T1__resid_rand,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v7_T2_resid_rand,3,2026-11-28,"few-label method resid_rand on T2, n in {50,100,200,400}, W/X/XX transfers",v7x__T2__resid_rand,val,auroc_hourly,,logged retroactively (D40),logs/analyze_v7_explore.log
+v4_static_lgbm_unit,2,2026-11-25,"static 12-h task factorial, lgbm, factor unit",v4__lgbm__unit,val+test,D,,logged retroactively (D40); H7 not confirmed (D30),"tables/v4_explore.md, tables/v4_confirm.md"
+v4_static_lgbm_route,2,2026-11-25,"static 12-h task factorial, lgbm, factor route",v4__lgbm__route,val+test,D,,logged retroactively (D40); H7 not confirmed (D30),"tables/v4_explore.md, tables/v4_confirm.md"
+v4_static_lr_unit,2,2026-11-25,"static 12-h task factorial, lr, factor unit",v4__lr__unit,val+test,D,,logged retroactively (D40); H7 not confirmed (D30),"tables/v4_explore.md, tables/v4_confirm.md"
+v4_static_lr_route,2,2026-11-25,"static 12-h task factorial, lr, factor route",v4__lr__route,val+test,D,,logged retroactively (D40); H7 not confirmed (D30),"tables/v4_explore.md, tables/v4_confirm.md"

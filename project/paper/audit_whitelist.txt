@@ -1,0 +1,24 @@
+# Numbers in paper/manuscript.md that are not values in results/ or tables/, with their source.
+2012 | year in dataset name (PhysioNet/CinC Challenge 2012)
+597 | distinct Temp values in hospital A, journal/ENTRIES/2026-11-24_009 (diagnosis of data encoding; not a model result)
+209 | distinct Temp values in hospital B, journal/ENTRIES/2026-11-24_009
+793 | T2 train patients A_MICU, results/analysis/v6_cohort.csv (audit regex merges comma-separated CSV fields, so the value is not parsed)
+804 | T2 train patients A_SICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+938 | T2 train patients B_MICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+269 | T2 test patients A_SICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+310 | T2 test patients B_MICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+322 | T2 test patients B_SICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+1,712 | T2 test positive rows A_MICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+3,154 | T2 test positive rows A_SICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+1,764 | T2 test positive rows B_MICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+1,716 | T2 test positive rows B_SICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+6,178 | T2 test positive rows M_MICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+3,614 | T2 test positive rows M_SICU, results/analysis/v6_cohort.csv (CSV parsing artefact)
+21,714 | total compute seconds, state/budget.json global_seconds 21713.7 (state/ is not an audit source)
+4,363 | cycle-1 compute seconds, state/budget.json per_cycle 4363.1
+8,155 | cycle-2 compute seconds, state/budget.json per_cycle 8154.8
+9,196 | cycle-3 compute seconds, state/budget.json per_cycle 9195.8
+240 | exploration rows in state/variants_tried.csv (row count)
+716 | completed queued jobs in state/queue.json at drafting time (count of status=done)
+186 | hospitals in eICU-CRD demo, journal 013 / plan_v3 header (dataset description)
+220 | approximate deaths in eICU-CRD demo, journal 013 / plan_v3 header (dataset description)
