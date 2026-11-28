@@ -661,3 +661,11 @@ See HANDOFF.md (gate table) and state/novelty_ledger.json (scores); limitations 
 [2026-11-28T22:32:34+00:00] mode=full plan=plan_v8.yaml jobs_total=1086 added=0
 [2026-11-28T22:32:34+00:00] started E12_dosec__route6__lgbm__all__full__B_L__s100__test (pid 199, attempt 2)
 [2026-11-28T22:32:34+00:00] started E12_dosec__los__lgbm__all__full__A_S__s100__test (pid 200, attempt 2)
+[2026-11-28T22:33:45+00:00] done E12_dosec__route6__lgbm__all__full__B_L__s100__test
+[2026-11-28T22:33:45+00:00] started E12_dosec__los__lgbm__all__full__A_G__s100__test (pid 307, attempt 1)
+[2026-11-28T22:33:55+00:00] done E12_dosec__los__lgbm__all__full__A_S__s100__test
+[2026-11-28T22:33:55+00:00] started E12_dosec__los__lgbm__all__full__B_S__s100__test (pid 323, attempt 1)
+[2026-11-28T22:34:35+00:00] done E12_dosec__los__lgbm__all__full__A_G__s100__test
+[2026-11-28T22:34:35+00:00] started E12_dosec__los__lgbm__all__full__B_G__s100__test (pid 351, attempt 1)
+[2026-11-28T22:34:50+00:00] done E12_dosec__los__lgbm__all__full__B_S__s100__test
+[2026-11-28T22:34:50+00:00] started E12_dosec__rand1__lgbm__all__full__A_R0__s100__test (pid 364, attempt 1)

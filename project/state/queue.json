@@ -26545,11 +26545,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosec__route6__lgbm__all__full__B_L__s100__test.json",
-      "status": "running",
+      "status": "done",
       "attempts": 2,
       "plan": "plan_v8.yaml",
       "added": "2026-11-28T19:54:20+00:00",
-      "started": "2026-11-28T22:32:34+00:00"
+      "started": "2026-11-28T22:32:34+00:00",
+      "finished": "2026-11-28T22:33:45+00:00"
     },
     {
       "id": "E12_dosec__los__lgbm__all__full__A_S__s100__test",
@@ -26579,11 +26580,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosec__los__lgbm__all__full__A_S__s100__test.json",
-      "status": "running",
+      "status": "done",
       "attempts": 2,
       "plan": "plan_v8.yaml",
       "added": "2026-11-28T19:54:20+00:00",
-      "started": "2026-11-28T22:32:34+00:00"
+      "started": "2026-11-28T22:32:34+00:00",
+      "finished": "2026-11-28T22:33:55+00:00"
     },
     {
       "id": "E12_dosec__los__lgbm__all__full__A_G__s100__test",
@@ -26613,10 +26615,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosec__los__lgbm__all__full__A_G__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v8.yaml",
-      "added": "2026-11-28T19:54:20+00:00"
+      "added": "2026-11-28T19:54:20+00:00",
+      "started": "2026-11-28T22:33:45+00:00",
+      "finished": "2026-11-28T22:34:35+00:00"
     },
     {
       "id": "E12_dosec__los__lgbm__all__full__B_S__s100__test",
@@ -26646,10 +26650,12 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosec__los__lgbm__all__full__B_S__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v8.yaml",
-      "added": "2026-11-28T19:54:20+00:00"
+      "added": "2026-11-28T19:54:20+00:00",
+      "started": "2026-11-28T22:33:55+00:00",
+      "finished": "2026-11-28T22:34:50+00:00"
     },
     {
       "id": "E12_dosec__los__lgbm__all__full__B_G__s100__test",
@@ -26679,10 +26685,11 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosec__los__lgbm__all__full__B_G__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v8.yaml",
-      "added": "2026-11-28T19:54:20+00:00"
+      "added": "2026-11-28T19:54:20+00:00",
+      "started": "2026-11-28T22:34:35+00:00"
     },
     {
       "id": "E12_dosec__rand1__lgbm__all__full__A_R0__s100__test",
@@ -26712,10 +26719,11 @@
       ],
       "threads": 2,
       "result": "results/v3/E12_dosec__rand1__lgbm__all__full__A_R0__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v8.yaml",
-      "added": "2026-11-28T19:54:20+00:00"
+      "added": "2026-11-28T19:54:20+00:00",
+      "started": "2026-11-28T22:34:50+00:00"
     },
     {
       "id": "E12_dosec__rand1__lgbm__all__full__A_R1__s100__test",
