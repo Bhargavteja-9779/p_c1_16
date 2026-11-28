@@ -23385,11 +23385,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7x__T1__A_MICU__B_MICU__s2__val.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v7.yaml",
       "added": "2026-11-28T16:53:34+00:00",
-      "started": "2026-11-28T19:01:27+00:00"
+      "started": "2026-11-28T19:01:27+00:00",
+      "finished": "2026-11-28T19:03:23+00:00"
     },
     {
       "id": "v7x__T1__A_MICU__B_SICU__s2__val",
@@ -23410,11 +23411,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7x__T1__A_MICU__B_SICU__s2__val.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v7.yaml",
       "added": "2026-11-28T16:53:34+00:00",
-      "started": "2026-11-28T19:01:32+00:00"
+      "started": "2026-11-28T19:01:32+00:00",
+      "finished": "2026-11-28T19:03:23+00:00"
     },
     {
       "id": "v7x__T1__A_SICU__A_MICU__s2__val",
@@ -23435,10 +23437,11 @@
       ],
       "threads": 2,
       "result": "results/v7/v7x__T1__A_SICU__A_MICU__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v7.yaml",
-      "added": "2026-11-28T16:53:34+00:00"
+      "added": "2026-11-28T16:53:34+00:00",
+      "started": "2026-11-28T19:03:23+00:00"
     },
     {
       "id": "v7x__T1__A_SICU__B_MICU__s2__val",
@@ -23459,10 +23462,11 @@
       ],
       "threads": 2,
       "result": "results/v7/v7x__T1__A_SICU__B_MICU__s2__val.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v7.yaml",
-      "added": "2026-11-28T16:53:34+00:00"
+      "added": "2026-11-28T16:53:34+00:00",
+      "started": "2026-11-28T19:03:23+00:00"
     },
     {
       "id": "v7x__T1__A_SICU__B_SICU__s2__val",
