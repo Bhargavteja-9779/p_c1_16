@@ -1,0 +1,30 @@
+SUBMISSION PACKAGE
+
+Journal:       Critical Care (BioMed Central / Springer Nature)
+Article type:  Research
+Title:         Hospital change versus ICU-unit change in the transport of sepsis early-warning models:
+               a two-hospital crossed case study
+
+Authors:       P. N. Bhargav Teja (first author)
+               Ragavan K (corresponding author)
+               School of Computer Science and Engineering, Vellore Institute of Technology,
+               Vellore 632014, Tamil Nadu, India
+Corresponding e-mail: ragavan.k@vit.ac.in
+
+Keywords:      sepsis; early warning; external validation; transportability; dataset shift;
+               calibration; machine learning; PhysioNet
+
+FILES TO UPLOAD (editorial system)
+  01_Cover_Letter.docx                              -> Cover letter
+  02_Manuscript.docx                                -> Manuscript (title page, abstract, main text,
+                                                       declarations, references, figure legends, tables)
+  figures/03_Figure1.pdf (or .png, 300 dpi)         -> Figure 1 (study design)
+  figures/04_Figure2.pdf (or .png, 300 dpi)         -> Figure 2 (forest plot)
+  05_Additional_file_1_Supplementary_material.docx  -> Additional file 1
+
+reference_pdfs/ holds PDF renderings for your own checking; they do not need to be uploaded.
+
+Declarations already in the manuscript: ethics (not required, public de-identified data), consent
+for publication (not applicable), data availability (PhysioNet, CC BY 4.0 / ODC-By 1.0), code
+available from the corresponding author on request, no competing interests, no funding, authors'
+contributions, acknowledgements, use of artificial intelligence tools.

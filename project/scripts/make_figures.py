@@ -62,8 +62,8 @@ for s in ("top", "right", "left"): ax.spines[s].set_visible(False)
 ax.spines["bottom"].set_color(GRID)
 from matplotlib.lines import Line2D
 ax.legend(handles=[Line2D([], [], color=C[m], marker="o", lw=2, label=m) for m in C] +
-          [Line2D([], [], color="#6b6b6b", marker="o", lw=0, label="filled: confirmed (within-plan Holm < 0.05)"),
-           Line2D([], [], color="#6b6b6b", marker="o", mfc="white", lw=0, label="open: not confirmed")], loc="upper center", bbox_to_anchor=(0.35, -0.16), ncol=3, fontsize=7.5, frameon=False)
+          [Line2D([], [], color="#6b6b6b", marker="o", lw=0, label="filled: significant within plan (Holm < 0.05)"),
+           Line2D([], [], color="#6b6b6b", marker="o", mfc="white", lw=0, label="open: not significant")], loc="upper center", bbox_to_anchor=(0.35, -0.16), ncol=3, fontsize=7.5, frameon=False)
 fig.savefig(R / "figures/fig2_forest.png", dpi=200, bbox_inches="tight"); fig.savefig(R / "figures/fig2_forest.pdf", bbox_inches="tight")
 # Fig 1 design schematic
 fig, ax = plt.subplots(figsize=(6.2, 3.4)); ax.axis("off")
