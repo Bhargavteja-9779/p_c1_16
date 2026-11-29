@@ -39,6 +39,7 @@ python3 run_all.py --mode quick                    # < 10 min smoke test
 bash scripts/launch.sh --workers 2                 # full current plan, detached
 python3 scripts/status.py                          # progress, compute ledger
 ```
+A full re-run of all plans took about 10.6 compute-hours on 4 cores (state/budget.json); re-running only the analyses from the committed predictions takes minutes.
 
 ## 4. Reproduce the analyses
 These read the committed prediction files, so no re-training is needed. Each frozen script is named with its plan.
@@ -50,6 +51,15 @@ These read the committed prediction files, so no re-training is needed. Each fro
 | Dose–response control (H8) | `python3 scripts/analyze_v5.py --phase explore\|confirm --nboot 2000` |
 | Hypotension × 3 databases (H9) | `python3 scripts/analyze_v6.py --phase explore\|confirm --nboot 2000` |
 | SPRU few-label repair (H12–H14) | `python3 scripts/analyze_v7.py --phase explore\|confirm --nboot 2000` |
+| Static 12-h sepsis task (H7) | `python3 scripts/static_factorial.py analyse --phase confirm --nboot 2000` |
+| Label-free estimators, few-label checks (H3) | `python3 scripts/e5_estimators.py --experiment E6_confirm --split test` |
+| Published-protocol reproduction (G4) | `python3 scripts/g4_reproduce.py` |
+| Label censoring, operating metrics, calibration (H15–H16) | `python3 scripts/analyze_v10.py --phase explore\|confirm` |
+| LR with encoding repairs, widened grids (H17–H18) | `python3 scripts/run_v11.py --phase explore\|confirm && python3 scripts/analyze_v11.py --phase explore\|confirm` |
+| Study-wide Holm sensitivity | `python3 scripts/global_holm.py` |
+| Figures 1–2 | `python3 scripts/make_figures.py` |
+| References (Crossref/arXiv) | `python3 scripts/format_refs.py ids.txt` |
+| Results summary | `python3 scripts/final_report.py` |
 | Leakage check (G8) | `python3 scripts/leakage_check.py` |
 | Integrity audit (G11) | `python3 scripts/audit_numbers.py` |
 
@@ -64,5 +74,5 @@ This writes `results/repro_check.json`, which records:
 
 ## Licences
 - PhysioNet/CinC 2019: CC BY 4.0.
-- PhysioNet 2012 challenge: see its PhysioNet page (recorded as UNVERIFIED in `HANDOFF.md`).
+- PhysioNet 2012 challenge: licence stated on its PhysioNet page; **to be verified by the authors** before publication.
 - No patient data is committed.
