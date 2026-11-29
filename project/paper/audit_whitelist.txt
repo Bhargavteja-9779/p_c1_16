@@ -22,3 +22,4 @@
 716 | completed queued jobs in state/queue.json at drafting time (count of status=done)
 186 | hospitals in eICU-CRD demo, journal 013 / plan_v3 header (dataset description)
 220 | approximate deaths in eICU-CRD demo, journal 013 / plan_v3 header (dataset description)
+1,296 | total jobs in state/queue.json under plan_v9, all status=done (count)
