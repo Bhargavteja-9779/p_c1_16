@@ -1,20 +1,23 @@
-contrast,model,D,ci_lo,ci_hi,source_file
-"Hourly sepsis: ICU unit control (primary, H1)",LightGBM,0.026428734687743316,0.0049501013141668,0.04945928366653998,E6_confirm_test.json
-"Hourly sepsis: ICU unit control (primary, H1)",Logistic regression,0.0633121354914074,0.03056878418070961,0.09844498040627017,E6_confirm_test.json
-Hourly sepsis: age-band control (H4),LightGBM,0.05794359694801954,0.04544006722315666,0.07219675755566468,v3_confirm.json
-Hourly sepsis: age-band control (H4),Logistic regression,0.09058466215689162,0.06871008590144986,0.11273553172281316,v3_confirm.json
-Hourly sepsis: admission-route control (H4),LightGBM,0.023387013370106097,0.008215327184633784,0.03840946623713103,v3_confirm.json
-Hourly sepsis: admission-route control (H4),Logistic regression,0.08080281181682747,0.055914918628009014,0.10699533756650952,v3_confirm.json
-Hourly sepsis: size-matched training (H6),LightGBM,0.022967273419518736,0.0018680926719175262,0.04466410033487976,v3_confirm.json
-Hourly sepsis: size-matched training (H6),Logistic regression,0.061888456417235005,0.030313591670929525,0.09453993707750204,v3_confirm.json
-Hourly sepsis: pre-onset hours only (H15),LightGBM,0.018684057908311513,-0.005265432908597596,0.04207987551282999,v10_confirm.json
-Hourly sepsis: pre-onset hours only (H15),Logistic regression,0.059265968207796615,0.02492754969445098,0.09280549382596964,v10_confirm.json
-Hourly sepsis: LR with encoding repairs (H17),Logistic regression,0.06257780786926517,0.02897332259807324,0.09649540018331326,v11_confirm.json
-Hourly sepsis: widened tuning grids (H18),LightGBM,0.03733839751453957,0.01683811994060418,0.06040678196919415,v11_confirm.json
-Hourly sepsis: widened tuning grids (H18),Logistic regression,0.04404299997694566,0.013063129387604212,0.07657308961665057,v11_confirm.json
-Static 12-h sepsis: unit control (H7),LightGBM,0.022673756229827785,-0.021356729596058513,0.0679201216030572,v4_confirm.json
-Static 12-h sepsis: unit control (H7),Logistic regression,0.025478270674034048,-0.031607603105029296,0.08101803232497114,v4_confirm.json
-Static 12-h sepsis: route control (H7),LightGBM,0.032065702083831055,-0.0005693928153956521,0.06412828417993358,v4_confirm.json
-Static 12-h sepsis: route control (H7),Logistic regression,0.05371375530497623,0.010134611988206026,0.09795498202681736,v4_confirm.json
-"Hypotension, 3 databases: unit control (H9)",LightGBM,-0.0007260957455103948,-0.0033609049576281617,0.002013326823146449,v6_confirm.json
-"Hypotension, 3 databases: unit control (H9)",Logistic regression,0.015915466573157344,0.011056846122428049,0.02071039669360246,v6_confirm.json
+contrast,model,D,ci_lo,ci_hi,source_file,p_holm_within_plan
+"Hourly sepsis: ICU unit control (primary, H1)",LightGBM,0.026428734687743316,0.0049501013141668,0.04945928366653998,E6_confirm_test.json,0.018
+"Hourly sepsis: ICU unit control (primary, H1)",Logistic regression,0.0633121354914074,0.03056878418070961,0.09844498040627017,E6_confirm_test.json,0.0015
+Hourly sepsis: age-band control (H4),LightGBM,0.05794359694801954,0.04544006722315666,0.07219675755566468,v3_confirm.json,0.0035
+Hourly sepsis: age-band control (H4),Logistic regression,0.09058466215689162,0.06871008590144986,0.11273553172281316,v3_confirm.json,0.0035
+Hourly sepsis: admission-route control (H4),LightGBM,0.023387013370106097,0.008215327184633784,0.03840946623713103,v3_confirm.json,0.006
+Hourly sepsis: admission-route control (H4),Logistic regression,0.08080281181682747,0.055914918628009014,0.10699533756650952,v3_confirm.json,0.0035
+Hourly sepsis: size-matched training (H6),LightGBM,0.022967273419518736,0.0018680926719175262,0.04466410033487976,v3_confirm.json,0.064
+Hourly sepsis: size-matched training (H6),Logistic regression,0.061888456417235005,0.030313591670929525,0.09453993707750204,v3_confirm.json,0.0035
+Hourly sepsis: pre-onset hours only (H15),LightGBM,0.018684057908311513,-0.005265432908597596,0.04207987551282999,v10_confirm.json,0.248
+Hourly sepsis: pre-onset hours only (H15),Logistic regression,0.059265968207796615,0.02492754969445098,0.09280549382596964,v10_confirm.json,0.003
+Hourly sepsis: LR with encoding repairs (H17),Logistic regression,0.06257780786926517,0.02897332259807324,0.09649540018331326,v11_confirm.json,0.0015
+Hourly sepsis: widened tuning grids (H18),LightGBM,0.03733839751453957,0.01683811994060418,0.06040678196919415,v11_confirm.json,0.002
+Hourly sepsis: widened tuning grids (H18),Logistic regression,0.04404299997694566,0.013063129387604212,0.07657308961665057,v11_confirm.json,0.005
+"Hourly sepsis: LR, training-patient bootstrap (H19)",Logistic regression,0.056507630894717796,0.01831983495942282,0.09834936529401372,v12_confirm.json,0.04
+"Hourly sepsis: LR, per-hospital quantile scaling (H21)",Logistic regression,0.0709135868374538,0.04025258334562845,0.10087645455540015,v12_confirm.json,0.0025
+Hourly sepsis: spline-additive logistic model (H20),Spline-additive LR,0.0319160882899949,0.009423070815616469,0.055068782496486536,v12_confirm.json,0.024
+Static 12-h sepsis: unit control (H7),LightGBM,0.022673756229827785,-0.021356729596058513,0.0679201216030572,v4_confirm.json,0.65
+Static 12-h sepsis: unit control (H7),Logistic regression,0.025478270674034048,-0.031607603105029296,0.08101803232497114,v4_confirm.json,0.65
+Static 12-h sepsis: route control (H7),LightGBM,0.032065702083831055,-0.0005693928153956521,0.06412828417993358,v4_confirm.json,0.159
+Static 12-h sepsis: route control (H7),Logistic regression,0.05371375530497623,0.010134611988206026,0.09795498202681736,v4_confirm.json,0.06
+"Hypotension, 3 databases: unit control (H9)",LightGBM,-0.0007260957455103948,-0.0033609049576281617,0.002013326823146449,v6_confirm.json,0.59
+"Hypotension, 3 databases: unit control (H9)",Logistic regression,0.015915466573157344,0.011056846122428049,0.02071039669360246,v6_confirm.json,0.001
