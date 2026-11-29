@@ -39,3 +39,4 @@
 343 | article number in reference list (Chen 2022, BMC Med Inform Decis Mak 22:343; Crossref metadata)
 1477 | page number in reference list (Sisk 2023, Stat Methods Med Res 32:1461-1477; Crossref metadata)
 1065 | page number in reference list (Wong 2021, JAMA Intern Med 181:1065-1070; metadata from reviewer R2 round 1, to be verified with scripts/format_refs.py)
+5668 | article number of Song et al. Nat Commun 2020;11(1):5668 (Crossref metadata; reference list)

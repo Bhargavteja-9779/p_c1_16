@@ -1,8 +1,8 @@
 # Supplementary material
 
-**Hospital change versus within-hospital population change in sepsis early-warning models: a crossed hospital × ICU-unit case study of two hospital systems on open PhysioNet data**
+**Hospital change versus ICU-unit change in the transport of sepsis early-warning models: a two-hospital crossed case study**
 
-Reference numbers refer to the reference list of the main article. "Exploration" means validation-split analyses with seeds 0–2, which were used to develop and freeze each analysis. "Confirmation" means held-out test-split analyses with fresh seeds, on which all claims in the main article rest.
+Reference numbers refer to the reference list of the main article. "Exploration" means validation-split analyses with seeds 0–2, which were used to develop and freeze each analysis. "Confirmation" means held-out test-split analyses with fresh seeds, on which all claims in the main article rest. All confirmation analyses reused one test split; "significant within plan" therefore does not mean independently replicated. Reviews during the study (the "internal reviewer" for plan v5 and the review panel before plans v10–v12) were AI reviewer agents run within the same study workflow, not journal peer review or human colleagues.
 
 ## Contents
 
@@ -22,12 +22,13 @@ Reference numbers refer to the reference list of the main article. "Exploration"
 - S14 Cohort flow, characteristics, missingness and AUPRC
 - S15 Analyses added in plan v12 (model specification, training-data uncertainty, alert-rate operating point, interaction)
 - S16 TRIPOD+AI checklist
+- S17 Full table of analyses and results
 
 ---
 
 ## S1 Development of the analysis
 
-**First idea, abandoned.** Our first plan was to show that missingness and measurement-timing patterns act as hospital "shortcuts", so that models relying on them transfer poorly. A literature search before any code was written found that this had just been done on the same data: a 2026 preprint audits PhysioNet 2019 A↔B transfer, reports the AUROC drop from 0.725 to 0.608, removes observation indicators and trains hospital-identification classifiers [5]. Related method work on sampling-pattern and missingness shift also existed [41–43], as did work on missing indicators under changing missingness mechanisms [44] and clinical-presence shift [45]. We kept the reported drop as motivation only.
+**First idea, abandoned.** Our first plan was to show that missingness and measurement-timing patterns act as hospital "shortcuts", so that models relying on them transfer poorly. A literature search before any code was written found that this had just been done on the same data: a 2026 preprint audits PhysioNet 2019 A↔B transfer, reports the AUROC drop from 0.725 to 0.608, removes observation indicators and trains hospital-identification classifiers [7]. Related method work on sampling-pattern and missingness shift also existed [48–50], as did work on missing indicators under changing missingness mechanisms [51] and clinical-presence shift [52]. We kept the reported drop as motivation only.
 
 **Diagnostic baseline (validation data).** A diagnostic baseline on validation data changed the direction of the work:
 - Removing measurement-process features did not close the A↔B gap. Removing them changed A→B external AUROC from 0.779 to 0.789 but lowered internal AUROC from 0.814 to 0.787. Internal validation therefore ranked the two variants the wrong way round for external use. For B→A the change was small (0.759 vs 0.753).
@@ -41,7 +42,7 @@ Reference numbers refer to the reference list of the main article. "Exploration"
 - Per-hospital quantile normalisation improved B→A only from 0.759 to 0.772.
 - Pooled A+B training reached local performance at both sites, so the shift was learnable once both hospitals were in the training data.
 
-Without covariate overlap, density-ratio decompositions [13–15] had no support. The within-hospital unit transfer needs neither overlap nor density ratios. On single-seed validation data, the within-hospital unit transfer cost about 0.039 AUROC and the cross-hospital same-unit transfer about 0.084. The crossed design was built on this contrast. A learning curve for local updating was rejected as a main contribution because such strategies had already been compared across target-data sizes [3].
+Without covariate overlap, density-ratio decompositions [16–18] had no support. The within-hospital unit transfer needs neither overlap nor density ratios. On single-seed validation data, the within-hospital unit transfer cost about 0.039 AUROC and the cross-hospital same-unit transfer about 0.084. The crossed design was built on this contrast. A learning curve for local updating was rejected as a main contribution because such strategies had already been compared across target-data sizes [4].
 
 **Larger multi-hospital data.** The open eICU-CRD demonstration subset could not host the factorial. It has 2,520 stays from 186 hospitals, at most 40 per hospital and about 220 deaths, so most hospital × unit cells would have fewer than five events. Larger multi-centre databases need credentialed access that was not available.
 
@@ -52,11 +53,11 @@ Without covariate overlap, density-ratio decompositions [13–15] had no support
 | v2 | Primary site excess (H1), unlabelled fixes (H2), label-free estimation (H3) |
 | v3 (+ v3b confirmation) | Age-band and route controls (H4), mechanism contrast (H5), size-matched training (H6), pooling estimate |
 | v4 (+ v4b) | Static 12-hour task (H7) |
-| v5 (confirmed under v8) | Dose–response control (H8), added after an internal reviewer argued that the within-hospital controls are smaller shifts than the hospital change |
+| v5 (confirmed under v8) | Dose–response control (H8), added after an AI reviewer agent within the workflow argued that the within-hospital controls are smaller shifts than the hospital change |
 | v6 (confirmed under v8) | Hypotension across three databases (H9, H9b, H9c, H10) |
 | v7 (confirmed under v9) | Few-label updating, SPRU (H12–H14) |
-| v10 | Analysis only, after external review: pre-onset censoring (H15), operating metrics (H16), descriptive calibration and alert burden |
-| v11 | After external review: LR with encoding repairs (H17), widened equal-size tuning grids (H18) |
+| v10 | Analysis only, after the simulated internal review panel: pre-onset censoring (H15), operating metrics (H16), descriptive calibration and alert burden |
+| v11 | After the simulated internal review panel: LR with encoding repairs (H17), widened equal-size tuning grids (H18) |
 
 ## S2 Prospective specification: commit timeline and deviations
 
@@ -83,11 +84,11 @@ Without covariate overlap, density-ratio decompositions [13–15] had no support
 | plan_v12 and analyze_v12.py | 8c73f20 | 29 Nov 2026 |
 | analyze_v12.py frozen (after validation run) | dcfba12 | 29 Nov 2026 |
 
-**Status of the analyses.** Only plan v2 (primary site excess, unlabelled fixes, label-free estimation) was specified, with its analysis code frozen, before the test split was used. Plans v3–v9 were written after the primary test result was known, and plans v10–v12 after external review of test results. Each was committed before its own jobs and its analysis script frozen before its own test run, but the same test split was reused throughout. These analyses are therefore secondary and specified after unblinding. They are not independent confirmations, and multiplicity correction does not remove the effect of choosing later analyses in the light of earlier results.
+**Status of the analyses.** Only plan v2 (primary site excess, unlabelled fixes, label-free estimation) was specified, with its analysis code frozen, before the test split was used. Plans v3–v9 were written after the primary test result was known, and plans v10–v12 (all committed on 29 November 2026) after a simulated internal review panel of AI reviewer agents had seen the test results. Each was committed before its own jobs and its analysis script frozen before its own test run, but the same test split was reused throughout. These analyses are therefore secondary and specified after unblinding. They are not independent confirmations, and multiplicity correction does not remove the effect of choosing later analyses in the light of earlier results.
 
-**Table S2b. Cross-reference of analyses (main Table 2) to plans and original hypothesis labels.**
+**Table S2b. Cross-reference of analyses (main Tables 2–3, Table S17, Figure 2) to plans and original hypothesis labels.**
 
-| Analysis in main Table 2 | Original label | Plan (confirmation plan) | Status |
+| Analysis | Original label | Plan (confirmation plan) | Status |
 |---|---|---|---|
 | Site excess, ICU-unit control | H1 | v2 | Primary |
 | Unlabelled fixes reduce D | H2 | v2 | Primary family |
@@ -99,9 +100,9 @@ Without covariate overlap, density-ratio decompositions [13–15] had no support
 | Dose–response control (residual; no-extrapolation) | H8; H8b | v5 (v8) | Secondary, after primary result |
 | Hypotension task (overall; site pairs; process ablation; A↔M vs B↔M) | H9; H9b; H9c; H10 | v6 (v8) | Secondary, after primary result |
 | Few-label updating (best baseline; ablations; X vs W gain) | H12; H13; H14 | v7 (v9) | Secondary, after primary result |
-| Pre-onset censoring; sensitivity at rule (a) | H15; H16 | v10 | Secondary, after external review |
-| Encoding repairs; widened grids | H17; H18 | v11 | Secondary, after external review |
-| Training-patient bootstrap; spline-additive model; quantile scaling; sensitivity at rule (b) | H19; H20; H21; H22 | v12 | Secondary, after external review |
+| Pre-onset censoring; sensitivity at rule (a) | H15; H16 | v10 | Secondary, after simulated review panel |
+| Encoding repairs; widened grids | H17; H18 | v11 | Secondary, after simulated review panel |
+| Training-patient bootstrap; spline-additive model; quantile scaling; sensitivity at rule (b) | H19; H20; H21; H22 | v12 | Secondary, after simulated review panel |
 
 The label H11 was never assigned.
 
@@ -111,7 +112,7 @@ The label H11 was never assigned.
 3. The primary confirmation test jobs started before a split drift was discovered (S3). The pinned split was reconstructed from prediction files in version control, including test prediction files. The reconstruction used patient identifiers only, not test outcomes or metrics.
 4. The protocol required every analysis variant to be logged in a variant ledger. The ledger was not updated during the middle phase of the work and was later backfilled from the plan files, the job queue and the analyses; the backfilled rows are marked. All 1,296 queued model-fitting jobs of plan v9 completed (the static task's in-process fits are excluded).
 5. One analysis-script bug, in which the domain classifier for age and route was given the variable defining the cells, was fixed before freezing and before any confirmation run.
-6. The study-wide Holm correction (S12) is a post hoc sensitivity analysis. It was first computed with two-sided p-values and then revised, after external review, to one-sided p-values in each hypothesis's direction, using only the primary specification of the dose–response control.
+6. The study-wide Holm correction (S12) is a post hoc sensitivity analysis. It was first computed with two-sided p-values and then revised, after the simulated review panel, to one-sided p-values in each hypothesis's direction, using only the primary specification of the dose–response control.
 7. Plan v10 is an analysis-only plan on stored predictions, written before its analysis script was run on any data.
 8. The plans were not deposited in a public registry.
 9. plan_v1 listed the label-free estimators as internal, importance-weighted (IW), ATC and DoC. plan_v2 used internal, model-implied and IW, although its header states that H3 was unchanged. ATC and DoC were not run, and the model-implied estimator was added. Because H3 requires every estimator to err in at least half of cases, changing the estimator set changes how easy the criterion is to meet. For logistic regression, the 60 transfer × seed cases are 12 distinct transfers repeated over five identical seeds.
@@ -129,9 +130,9 @@ The label H11 was never assigned.
 
 It also asserted that training rows came from the source training split only, that model selection used source validation data only, that logistic-regression preprocessing was fitted on training rows, and that the quantile-normalisation reference used training rows only. Quantile normalisation uses unlabelled target-hospital training rows by design.
 
-**Reproducibility.** A fresh clone of the repository (commit ec7fe63) reproduced the pinned split checksum. It produced a byte-identical primary transport table and analysis file, and re-trained one LightGBM model (A_MICU, seed 100) from raw data with a maximum absolute prediction difference of 0.0 (results/repro_check.json). A later fresh clone (commit 15aa04a) again reproduced the split checksum and the primary table and analysis file, and in addition reproduced the hypotension (plan v6) and censoring/operating-metric (plan v10) confirmation tables byte for byte (results/repro_check.json). The extended script (commit 05da696; fails on any error) also reproduced the plan v11 confirmation table byte for byte and re-trained one plan v11 logistic-regression model (A_MICU, encoding repairs, seed 100). Under default threading its predictions differed from the committed ones by at most 0.010781; re-run with two BLAS threads, as all committed jobs were, the difference was 0.0, and with four threads per-cell AUROC changed by at most 0.0003 (results/repro_thread_note.json). The script now pins two threads. Plan v12 has not been re-run from a fresh clone. Commands for every table are in the repository README.
+**Reproducibility.** A fresh clone of the repository (commit ec7fe63) reproduced the pinned split checksum. It produced a byte-identical primary transport table and analysis file, and re-trained one LightGBM model (A_MICU, seed 100) from raw data with a maximum absolute prediction difference of 0.0 (results/repro_check.json). A later fresh clone (commit 15aa04a) again reproduced the split checksum and the primary table and analysis file, and in addition reproduced the hypotension (plan v6) and censoring/operating-metric (plan v10) confirmation tables byte for byte (results/repro_check.json). The extended script (commit 05da696; fails on any error) also reproduced the plan v11 confirmation table byte for byte and re-trained one plan v11 logistic-regression model (A_MICU, encoding repairs, seed 100). Under default threading its predictions differed from the committed ones by at most 0.010781; re-run with two BLAS threads, as all committed jobs were, the difference was 0.0, and with four threads per-cell AUROC changed by at most 0.0003 (results/repro_thread_note.json). The script now pins two threads. Plans v3, v4, v5, v7 and v12 have not been re-run from a fresh clone; the reproduced analyses are the primary analysis and plans v6, v10 and v11. Commands for every table are in the repository README.
 
-**Logistic-regression seeds.** Logistic regression (L2, lbfgs) is deterministic. Across the five confirmation seeds of the primary analysis, the standard deviation of every transfer AUROC was 0.0 (results/metrics.json). Plan v11 therefore used one logistic-regression seed per phase.
+**Logistic-regression seeds.** Logistic regression (L2, lbfgs, at most 300 iterations) is deterministic at a fixed BLAS thread count; the thread-count dependence noted above suggests that the solver may stop before full convergence, and convergence warnings were not recorded. Across the five confirmation seeds of the primary analysis, the standard deviation of every transfer AUROC was 0.0 (results/metrics.json). Plan v11 therefore used one logistic-regression seed per phase.
 
 **Software and hardware.** The work ran on a cloud container with 4 CPU cores, 15 GB RAM and no GPU. Software: Python 3.13, LightGBM 4.7.0, scikit-learn 1.9.1, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0, pyarrow 26.0.1 and PyYAML 6.0.3 (requirements.txt).
 
@@ -168,7 +169,7 @@ Validation estimates were consistently larger than test estimates. Primary analy
 | Sensitivity at 5% source alert rate (W − X) | LightGBM | 0.0561 [0.0166, 0.1008] | 0.0312 [−0.0022, 0.0642] |
 | Sensitivity at 5% source alert rate (W − X) | LR | −0.0563 [−0.1023, −0.0083] | −0.0584 [−0.1007, −0.0154] |
 
-The largest shrinkages were for LightGBM: pre-onset censoring and the alert-rate operating point were clearly positive in exploration and not confirmed on test. The training-patient bootstrap used 20 training resamples in exploration and 50 in confirmation.
+The largest shrinkages were for LightGBM: pre-onset censoring and the alert-rate operating point were clearly positive in exploration and not significant on test. The training-patient bootstrap used 20 training resamples in exploration and 50 in confirmation.
 
 ## S5 Per-cell AUROC by source role (primary analysis)
 
@@ -207,7 +208,7 @@ The pre-specified H2 statistic is the share of the site excess removed. Its Holm
 | + no process features | 0.014 | 0.48 [−0.05, 2.06] | 0.063 | 0.050 |
 | + per-hospital normalisation | 0.004 | 0.85 [0.26, 3.13] | 0.051 | 0.047 |
 
-The source-role means in the main text (X-source AUROC 0.763 → 0.762; W-source 0.790 → 0.766; local 0.834 → 0.813) are averages of the four per-cell values. The share statistic is a ratio of differences between gaps. A fix can shrink D by raising X-source AUROC or by lowering W-source AUROC, and only the second happened. Such ratios are unstable when the denominator is small and should be reported with the source-role AUROCs that produce them.
+The source-role means in the main text (X-source AUROC 0.763 → 0.762; W-source 0.789 → 0.766 (0.789 is the result-file value; the mean of the rounded per-cell values is 0.790); local 0.834 → 0.813) are averages of the four per-cell values. The share statistic is a ratio of differences between gaps. A fix can shrink D by raising X-source AUROC or by lowering W-source AUROC, and only the second happened. Such ratios are unstable when the denominator is small and should be reported with the source-role AUROCs that produce them.
 
 **Label-free estimation.** For each cross-cell transfer, the observed transported AUROC was compared with three estimates:
 - the developer's internal AUROC;
@@ -275,7 +276,7 @@ Across the dose–response partitions (S8), the within-hospital domain AUC range
 - **(b) Pseudo-replication.** The cross-hospital points are the same two hospitals seen through 11 partitionings, but the partition bootstrap treats them as independent clusters.
 - **(c) Uninformative H8b probability.** The H8b partition-bootstrap probability (0.348 in exploration and confirmation) equals (10/11)^11, the probability that the length-of-stay partition is not drawn in a bootstrap of 11 partitions.
 - **(d) Extrapolation.** The negative primary residual arises from linear extrapolation across a gap of more than 11 units on the KL-type scale.
-- **(e) Length of stay is not only a covariate shift.** Stays shorter than 48 hours have a different timing structure for the sepsis label.
+- **(e) Length of stay is not only a covariate shift.** The partition uses whole-stay length, known only at discharge and mechanically linked to the truncation of septic stays. Stays shorter than 48 hours have a different timing structure for the sepsis label. Among partitions defined at admission, the largest within-hospital gap was the ICU-unit partition (0.045).
 
 **Table S8a. Dose–response control: residual of cross-hospital gaps above the within-hospital fit.**
 
@@ -312,9 +313,22 @@ In confirmation, the within-hospital correlation between gap and shift size was 
 - **H9c:** D9(all features) − D9(no process features) > 0 for LightGBM.
 - **H10:** descriptive comparison of A↔M with B↔M gaps.
 
-**Site M.** Site M (PhysioNet 2012, from MIMIC-II) and hospital A (PhysioNet 2019) both come from BIDMC [4,24]. The A–M pair is therefore a same-institution shift across eras and data extractions, not an independent site, and the same patients could appear in both. No admission dates or cross-database identifiers that would allow an overlap check were available to us.
+**Site M.** Site M (PhysioNet 2012, from MIMIC-II) and hospital A (PhysioNet 2019) both come from BIDMC [6,28]. The A–M pair is therefore a same-institution shift across eras and data extractions, not an independent site, and the same patients could appear in both. No admission dates or cross-database identifiers that would allow an overlap check were available to us.
 
-**Table S9. Hypotension task: exploration (validation, 500 resamples) and confirmation (test, 2000 resamples).**
+**Table S9a. Hypotension cohorts.**
+
+| Cell | Train / validation / test patients | Test positive rows / rows |
+|---|---|---|
+| A_MICU | 793 / 302 / 258 | 1,712 / 7,956 |
+| A_SICU | 804 / 258 / 269 | 3,154 / 7,728 |
+| B_MICU | 938 / 318 / 310 | 1,764 / 9,848 |
+| B_SICU | 1,063 / 349 / 322 | 1,716 / 10,804 |
+| M_MICU | 2,496 / 833 / 833 | 6,178 / 25,235 |
+| M_SICU | 2,037 / 680 / 680 | 3,614 / 22,057 |
+
+The label is any hourly mean arterial pressure (MAP) < 65 mmHg in the next 6 hours, predicted at hours 6–42 of stays covering hour 48. A prediction hour is eligible if MAP was observed in hours t−1…t with the last value ≥ 65 mmHg and at least one MAP in (t, t+6]. Only the 24 variables present in both challenge databases were used. The near-zero transport loss for LightGBM may reflect a task dominated by persistence of current MAP, which limits its value as a second-task check.
+
+**Table S9b. Hypotension task: exploration (validation, 500 resamples) and confirmation (test, 2000 resamples).**
 
 | Test | Exploration estimate [95% CI] | Confirmation estimate [95% CI] | Holm p (confirmation) |
 |---|---|---|---|
@@ -381,7 +395,7 @@ The hypotheses were:
 | H14 sepsis (gain X − gain W) | 0.0126 [0.0009, 0.0244] | 0.0064 [−0.0018, 0.0145] | — |
 | H14 hypotension (gain X − gain W) | 0.0002 [−0.0009, 0.0012] | 0.0009 [0.0000, 0.0018] | — |
 
-On sepsis X transfers, pooled retraining was the best updating strategy at every n ≥ 200 (0.7720 and 0.7785). SPRU exceeded the unchanged source model only at n ≥ 200 (0.7633 and 0.7724 vs 0.7628). This replicates the prior finding that pooling local data with source data is a strong updating strategy [2,35–37].
+On sepsis X transfers, pooled retraining was the best updating strategy at every n ≥ 200 (0.7720 and 0.7785). SPRU exceeded the unchanged source model only at n ≥ 200 (0.7633 and 0.7724 vs 0.7628). This replicates the prior finding that pooling local data with source data is a strong updating strategy [3,41–43].
 
 ## S11 Pre-onset censoring and operating metrics: details
 
@@ -459,11 +473,11 @@ This is a post hoc sensitivity analysis: one Holm correction across all 41 tests
 | Sensitivity, rule (b), LightGBM (H22) | v12 | 0.0312 | 0.0340 | 0.6120 | no |
 | Sensitivity, rule (b), LR (H22) | v12 | -0.0584 | 0.9950 | 1.0000 | no |
 
-With 2000 resamples, the smallest attainable two-sided bootstrap p-value is 0.0005. This floors the adjusted p-values of the strongest tests, so their ranking among themselves is arbitrary. An analytic clustered test or many more resamples would remove this floor; neither was run.
+P-values are 2·min(P(D* ≤ 0), P(D* ≥ 0)), floored at 1/B: 0.0005 with 2000 resamples (one-sided 0.00025 after halving), and 0.0200 for the 50-replicate training-patient bootstrap (H19), which therefore could not survive study-wide correction. The conventional (b + 1)/(B + 1) estimator would give slightly larger values; it was not computed. This floors the adjusted p-values of the strongest tests, so their ranking among themselves is arbitrary. An analytic clustered test or many more resamples would remove this floor; neither was run.
 
 ## S13 Verification against published numbers
 
-We re-implemented the static protocol of the closest published PhysioNet 2019 cross-hospital study [5] on our pinned split (validation halves only). Our cohort had 30,629 stays and 1,837 events, against 30,646 and 1,843 published.
+We re-implemented the static protocol of the closest published PhysioNet 2019 cross-hospital study [7] on our pinned split (validation halves only). Our cohort had 30,629 stays and 1,837 events, against 30,646 and 1,843 published.
 
 **Table S13. Static protocol: internal and external AUROC.**
 
@@ -473,8 +487,8 @@ We re-implemented the static protocol of the closest published PhysioNet 2019 cr
 | LightGBM (ours) | B | 0.723 | B→A 0.646 |
 | Elastic-net LR (ours) | A | 0.758 | A→B 0.694 |
 | Elastic-net LR (ours) | B | 0.711 | B→A 0.661 |
-| XGBoost (published [5]) | A | 0.725 | A→B 0.608 |
-| XGBoost (published [5]) | B | 0.702 | B→A 0.636 |
+| XGBoost (published [7]) | A | 0.725 | A→B 0.608 |
+| XGBoost (published [7]) | B | 0.702 | B→A 0.636 |
 
 The drop pattern matched. Absolute AUROCs were a few points higher than the published values, which we attribute to different predictors, a single seed and small evaluation halves.
 
@@ -525,9 +539,9 @@ Generated by scripts/descriptives.py (results/descriptives.json). Descriptive on
 
 ## S15 Analyses added in plan v12
 
-Plan v12 was written after the second external review and before any of its jobs (commit 8c73f20). Its analysis script was frozen after the validation run (commit dcfba12). All analyses use the hourly sepsis task and the same test patients as the primary analysis.
+Plan v12 was written after the second round of the simulated review panel and before any of its jobs (commit 8c73f20). Its analysis script was frozen after the validation run (commit dcfba12). All analyses use the hourly sepsis task and the same test patients as the primary analysis.
 
-- **Training- and test-patient bootstrap (H19).** In each of 50 replicates, all four logistic-regression source models were refitted, including tuning, on a cluster-bootstrap resample of training patients, and target test patients were resampled. The CI is the percentile interval of D over replicates: 0.0565 [0.0183, 0.0983]. With training resampling alone, the interval was [0.0316, 0.0934].
+- **Training- and test-patient bootstrap (H19).** In each of 50 replicates, all four logistic-regression source models were refitted, including tuning, on a cluster-bootstrap resample of training patients, and target test patients were resampled. The estimate (0.0565) is the mean of D over the 50 bootstrap-trained model sets, a bagged quantity, not the full-sample D (0.0633). The CI is the percentile interval over the 50 replicates, [0.0183, 0.0983]; with only 50 values its lower limit is unstable. With training resampling alone, the interval was [0.0316, 0.0934]. Each training replicate was paired with one test resample. No replicate had D ≤ 0, so the two-sided p-value (0.0200) equals its floor of 1/50. The within-plan Holm value (0.040) and the study-wide value (0.2200) are therefore set by the floor: the study-wide verdict is indeterminate, not negative.
 - **Spline-additive logistic model (H20).** A cubic B-spline basis with four knots was used per standardised, clipped feature, plus missingness indicators, with no interactions. C was chosen from {0.001, 0.01, 0.1}, an equal budget of three configurations. The unit gap was 0.0417 [0.0230, 0.0612], the site gap 0.0736 [0.0523, 0.0943] and D 0.0319 [0.0094, 0.0551].
 - **Per-hospital quantile scaling (H21).** Logistic regression with encoding repairs, with every feature replaced by its within-hospital quantile fitted on unlabelled training rows of each hospital. The unit gap was 0.0525 [0.0323, 0.0729], the site gap 0.1234 [0.0969, 0.1516] and D 0.0709 [0.0403, 0.1009].
 - **Alert-rate operating point (H22, rule (b)).** For each source model, the threshold was the 95th percentile of its predictions on its own cell's evaluation split, which needs no labels. It was applied unchanged in the target cell. Sensitivity, PPV and alerts per 100 patient-hours were compared between W and X sources (main Table 4). Exploration values: LightGBM sensitivity 0.3619 vs 0.3059; logistic regression 0.2779 vs 0.3342, with 6.47 vs 13.19 alerts per 100 patient-hours.
@@ -546,12 +560,12 @@ Item numbering follows the TRIPOD+AI statement. The authors should check the ite
 | 3a–c | Background: healthcare context, rationale, existing models | Main, Background |
 | 4 | Objectives | Main, Background, final paragraph |
 | 5a | Data sources | Main, Methods, Data sources and cohorts |
-| 5b | Dates of data collection | Not given in the released challenge files; see the source publications (main refs for Reyna 2020 and Saeed 2011) |
+| 5b | Dates of data collection | Not given in the released challenge files; the source publications (main refs for Reyna 2020 and Saeed 2011) describe the collection periods; not restated here |
 | 6a | Setting (ICU types, hospitals) | Main, Methods, Data sources and cohorts |
 | 6b | Eligibility criteria | Main, Methods; S9 (hypotension); static task in Main, Methods |
 | 6c | Treatments received | Not available in the challenge data |
 | 7 | Data preparation, harmonisation | Main, Methods, Features and models; S1; S6 (encoding repairs) |
-| 8a–c | Outcome definition, timing, blinding | Main, Methods, Outcome and intended use |
+| 8a–c | Outcome definition, timing, blinding | Main, Methods, Outcome and intended use (label derived algorithmically by the challenge organisers, blind to our models) |
 | 9a–c | Predictors | Main, Methods, Features and models |
 | 10 | Sample size | Main, Methods, Statistical analysis (fixed by open data; precision via CIs) |
 | 11 | Missing data | Main, Methods, Features and models; Table S14 (missingness) |
@@ -571,11 +585,51 @@ Item numbering follows the TRIPOD+AI statement. The authors should check the ite
 | 18c–d | Protocol, registration | Main, Methods, Analyses and their status; S2 (version-controlled plans in the repository; not publicly registered) |
 | 18e–f | Data and code sharing | Main, Declarations |
 | 19 | Patient and public involvement | Main, Methods, Reporting and patient involvement |
-| 20a–c | Participants: flow, characteristics, comparison of development and evaluation data | Main, Methods; Table 1; Table S14 |
+| 20a–c | Participants: flow, characteristics, comparison of development and evaluation data | Main, Methods; Table 1; Table S14 (flow table; no flow figure; excluded vs included compared on septic counts only) |
 | 21 | Model development (number of participants and outcome events) | Table 1; Table S14 |
-| 22 | Full model specification | Code repository (models are research instruments, not released for use) |
-| 23a–b | Performance, including in subgroups and clusters | Main, Results; Tables 3 and 4; S5 (per cell) |
+| 22 | Full model specification | Code repository, URL to be completed by the authors (models are research instruments, not released for use) |
+| 23a–b | Performance, including in subgroups and clusters | Main, Results; Tables 2–4; S5 (per cell); no sex or age subgroups |
 | 24 | Model updating results | S10 |
 | 25 | Interpretation | Main, Discussion |
 | 26 | Limitations | Main, Discussion, Limitations |
 | 27a–c | Usability, intended use, further research | Main, Methods, Outcome and intended use (research only; not for deployment); Discussion |
+
+## S17 Full table of analyses and results
+
+**Table S17. All analyses, status and results (test split).** Estimates are AUROC differences unless stated. Status: P, primary (specified before the test split was used); S1, secondary, specified after the primary result; S2, secondary, specified after the simulated internal review panel (AI reviewer agents). Holm p values are within plan and study-wide (m = 41, one-sided, post hoc). Verdicts: "Study-wide", significant within plan and study-wide; "Within plan only"; "Not significant"; "Opposite direction", significant in the direction opposite to the hypothesis; "Indeterminate", p at its resolution floor. All analyses reused one test split.
+
+| Analysis | Status | Model | Estimate [95% CI] | Holm p, within plan | Holm p, study-wide | Verdict |
+|---|---|---|---|---|---|---|
+| Site excess, ICU-unit control | P | LightGBM | 0.026 [0.005, 0.049] | 0.018 | 0.207 | Within plan only |
+| | | LR | 0.063 [0.031, 0.098] | 0.0015 | 0.0103 | Study-wide |
+| Unlabelled fixes reduce D | P | LightGBM | share removed 0.85 [0.26, 3.13] | 0.010 | 0.125 | Within plan only (artefact: no cross-hospital gain) |
+| Label-free estimates err > 0.03 in ≥ half of transfers | P | Both | share 0.77–1.00 | — | — | Criterion met (descriptive) |
+| Age-band control | S1 | LightGBM | 0.058 [0.045, 0.072] | 0.0035 | 0.0103 | Study-wide (weak control) |
+| | | LR | 0.091 [0.069, 0.113] | 0.0035 | 0.0103 | Study-wide (weak control) |
+| Admission-route control | S1 | LightGBM | 0.023 [0.008, 0.038] | 0.0060 | 0.0290 | Study-wide |
+| | | LR | 0.081 [0.056, 0.107] | 0.0035 | 0.0103 | Study-wide |
+| Mechanism: all-feature minus vitals-only D | S1 | LightGBM | 0.018 [−0.001, 0.036] | 0.064 | 0.5605 | Not significant |
+| Size-matched training (same test patients) | S1 | LightGBM | 0.023 [0.002, 0.045] | 0.064 | 0.336 | Not significant |
+| | | LR | 0.062 [0.030, 0.095] | 0.0035 | 0.0103 | Study-wide |
+| Static 12-hour task, unit and route controls | S1 | Both | 0.023 to 0.054 (4 tests) | ≥ 0.060 | ≥ 0.1800 | Not significant (0 of 4) |
+| Dose–response residual above within-hospital line | S1 | LightGBM | −0.152 [−1.621, −0.051] | — | 1.000 | Not interpretable (extrapolation) |
+| Dose–response, no extrapolation: site gap > largest within-hospital gap | S1 | LightGBM | 0.062 vs 0.198 | — | — | Not met |
+| Site excess, hypotension, three databases | S1 | LightGBM | −0.0007 [−0.0034, 0.0020] | 0.59 | 1.000 | Not significant |
+| | | LR | 0.0159 [0.0111, 0.0207] | 0.001 | 0.0103 | Study-wide |
+| Restricted few-label update beats best baseline | S1 | LightGBM | sepsis −0.0122 [−0.0234, −0.0010]; hypotension −0.0065 [−0.0078, −0.0051] | 0.036; 0.001 (wrong direction) | 1.000 | Opposite direction |
+| Pre-onset hours only (same predictions) | S2 | LightGBM | 0.0187 [−0.0053, 0.0421] | 0.248 | 0.930 | Not significant |
+| | | LR | 0.0593 [0.0249, 0.0928] | 0.0030 | 0.0155 | Study-wide |
+| Sensitivity, W − X, rule (a) | S2 | LightGBM | 0.0668 [0.0297, 0.1053] | 0.0020 | 0.0103 | Study-wide |
+| | | LR | 0.0062 [−0.0444, 0.0564] | 0.803 | 1.000 | Not significant |
+| Encoding repairs (same patients) | S2 | LR | 0.0626 [0.0290, 0.0965] | 0.0015 | 0.0103 | Study-wide |
+| Widened, equal-size tuning grids (same patients) | S2 | LightGBM | 0.0373 [0.0168, 0.0604] | 0.0020 | 0.0155 | Study-wide |
+| | | LR | 0.0440 [0.0131, 0.0766] | 0.0050 | 0.0700 | Within plan only |
+| Training- and test-patient bootstrap | S2 | LR | 0.0565 [0.0183, 0.0983] | 0.040 | 0.2200 | Indeterminate (p at 1/50 floor) |
+| Spline-additive logistic model | S2 | Spline LR | 0.0319 [0.0094, 0.0551] | 0.024 | 0.0810 | Within plan only |
+| Per-hospital quantile-scaled features | S2 | LR | 0.0709 [0.0403, 0.1009] | 0.0025 | 0.0103 | Study-wide |
+| Sensitivity, W − X, rule (b) | S2 | LightGBM | 0.0312 [−0.0022, 0.0642] | 0.068 | 0.612 | Not significant |
+| | | LR | −0.0584 [−0.1007, −0.0154] | 0.030 (wrong direction) | 1.000 | Opposite direction |
+| Hospital × unit interaction I (descriptive) | S2 | LightGBM | 0.0169 [−0.0060, 0.0412] | — | — | Descriptive |
+| | | LR | 0.0458 [0.0043, 0.0861] | — | — | Descriptive |
+
+Rule (a): threshold at 80% source sensitivity, set on source test labels; rule (b): threshold at a 5% source alert rate (label-free). LR, logistic regression; W, other unit of the same hospital; X, same unit of the other hospital.

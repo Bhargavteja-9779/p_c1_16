@@ -243,7 +243,7 @@ The study-wide Holm correction now covers 41 tests. The title now describes the 
 **1. The closest same-data preprint [Aaron et al.] is under-credited.**
 - **Background.** It now attributes near-perfect hospital identification on PhysioNet 2019 to the preprint, and presents our domain AUC as a replication on the unit-annotated subset.
 - **Discussion (Comparison with prior work).** A new paragraph states that the preprint already reported hospital separability, a frozen 80%-sensitivity source threshold (our rule (a)), external calibration slopes and an indicator ablation. It also says that our findings agree and that the new element is the within-hospital unit contrast.
-- **Not verified.** The specific values from the preprint (for example its AUROC for hospital identification) are not quoted, because we could not verify them against the preprint text.
+- **Values.** [updated in round 3] According to reviewer R2, the specific values (for example its AUROC for hospital identification and its calibration slopes) are reported in the preprint's abstract. We did not re-extract them, and they are not quoted because the manuscript reports only numbers from our own result files.
 
 **2. D not formalised; additivity fails.**
 - (a) Done: D is formalised as a difference-in-differences contrast with its identifying conditions, and the interaction is reported as a test of additivity. Additivity fails for logistic regression (Methods; Results; Discussion).
@@ -284,7 +284,7 @@ The novelty statement is qualified ("complete factorial"). Not added because ful
 **2. Reproducibility of v10/v11.**
 - A fresh-clone run now reproduces the primary, plan v6 and plan v10 tables byte for byte (results/repro_check.json, commit 15aa04a).
 - The script no longer ignores failures and has been extended to plan v11.
-- A run of the extended script, and any reproduction of v11 or v12 fits, is not yet recorded. S3 states exactly what was verified.
+- [updated in round 3] The extended script has since been run (results/repro_check.json, commit 05da696): the primary, v6, v10 and v11 tables were byte-identical, and an LR retrain matched exactly with two BLAS threads (thread-count note in S3). Plans v3, v4, v5, v7 and v12 have not been re-run from a fresh clone.
 
 **3. Unrealistic operating point.** The 80%-sensitivity figure was removed from the abstract. Its alert burden (38.5–56.9 per 100 patient-hours, PPV 0.023–0.033) is stated next to it. A label-free 5% alert-rate rule was added (plan v12; Table 4), and the operating-point limitation is in the Limitations. A patient-level "alerted before onset" metric was not computed.
 
@@ -313,10 +313,133 @@ The novelty statement is qualified ("complete factorial"). Not added because ful
 **11. AI-use verification.**
 - The verification statement remains a placeholder for the human authors.
 - The unverifiable scoping sentence was deleted.
-- Reference [Yamamoto et al.] (DOI prefix 10.64898) and two newly added references (Wong 2021, Zech 2018; metadata taken from the reviewers' reports) must be checked against Crossref before submission.
+- Reference [Yamamoto et al.] (a medRxiv DOI with an unusual prefix) and the two references added in round 2 (Wong 2021, Zech 2018) must be checked against Crossref before submission. The repository history records that Wong and Zech were verified via Crossref after round 2.
 
-**12. README stale.** Outside the scope of this manuscript revision, which changed only the paper files. The README framing ("site component", "pre-registered"), the missing descriptives command and the CURRENT_PLAN note need updating in the repository.
+**12. README stale.** [updated in round 3] The README has since been updated in the repository (descriptives command, CURRENT_PLAN note, no "pre-registered" or "site component" wording).
 
 **13. Limitation gaps.** Analytic flexibility across twelve plan versions, the unrealistic operating point and the unavailability of the hidden third hospital have been added. The B_MICU drift is described in S3 and affects exploration only.
 
 **14. Table 2 density and internal labels.** The plan column and the H-labels were removed from main Table 2, which now has a status column. A cross-reference table (S2b) maps each analysis to its plan and original label, including the unassigned H11. Table 2 was not split into two tables.
+
+---
+
+## Round 3
+
+This is a text-only revision with no new analyses. The title is shortened to "Hospital change versus ICU-unit change in the transport of sepsis early-warning models: a two-hospital crossed case study". The main text is restructured around the primary contrast, its sensitivity analyses and the operating-point results. New references are marked [VERIFY] in the list until checked against Crossref or arXiv.
+
+### Reviewer 1
+
+**MAJOR 1. H19 study-wide failure is an artefact of 50 replicates.** Agreed.
+- **What we now say.** The Results (Table 3 and its footnote), the Discussion, S12 and S15 state that no replicate had D ≤ 0. The p-value is therefore at its floor of 1/50, and the study-wide verdict is indeterminate (it could not have been positive).
+- **Estimate.** We state that 0.0565 is the mean over bootstrap-trained models, against a full-sample D of 0.0633, and that the 50-value percentile CI is unstable.
+- **Abstract.** The claim "lost study-wide significance once training-data uncertainty was included" was removed.
+- **Not done.** A re-run with ≥ 500 replicates was not possible in this text-only round and is listed as a limitation.
+
+**MAJOR 2. The LR excess rests on a regularisation-boundary model.** Agreed.
+- **Reported dependence.** The abstract, Key messages, Results, Discussion and Conclusions now describe the LR excess as dependent on tuning and specification. They report that the original grid chose C = 0.01 in all 20 primary fits and in 198 of 200 training-bootstrap fits, and that D fell to 0.044 with the widened grid and to 0.032 with the spline-additive model. Neither survived study-wide correction.
+- **Wording.** "Clearly" was removed.
+- **Mechanism.** The extrapolation explanation is qualified: inputs are clipped to the source range, so the smaller excess of better-specified models may reflect fit quality.
+- **Not done.** The optional table of source-model quality against D.
+
+**MAJOR 3. Estimand error.** Agreed and corrected (Methods, Design and estimand; Results; Discussion).
+- D = α − β does not involve γ, is invariant to the reference corner and does not require additivity. We no longer call D a difference-in-differences.
+- The 2 × 2 difference-in-differences is the interaction I, which is reported descriptively and labelled as specified after review.
+- The positive LR interaction is now read as sub-additive loss, consistent with loss that saturates with shift size, which supports the shift-magnitude explanation. We note that it is concentrated in the MICU targets.
+- The abstract now says "a descriptive interaction suggested sub-additive losses for logistic regression".
+
+**MINOR 4. Heterogeneity of D(t).** Methods now state that D averages four cell-specific contrasts from four source models, that non-additive source effects do not cancel, and that inference is conditional on these units. Results give the per-cell range (LR 0.026–0.097).
+
+**MINOR 5. P-value convention.** Stated exactly in Methods and S12: floor 1/B, halved for one-sided tests. The (b + 1)/(B + 1) recomputation was not done.
+
+**MINOR 6. Rule (a) intervals.** Stated in the Methods, the Table 4 note and the Limitations: intervals are too narrow because the thresholds were held fixed. Threshold re-estimation was not done.
+
+**MINOR 7. LR convergence.** Added to the Limitations and S3. The fit uses at most 300 lbfgs iterations, and predictions differed by up to 0.010781 between two and four threads, which suggests possible non-convergence. Convergence warnings were not recorded. Determinism is now qualified as holding at a fixed thread count. No refit was done.
+
+**MINOR 8. "Confirmed in every hourly-sepsis sensitivity analysis".** "Confirmed" has been replaced throughout by "significant within plan" or "significant study-wide", both defined in the Glossary. The Results state that the LR operating-point analyses were not significant.
+
+**MINOR 9. 0.789 vs 0.790.** The result-file value 0.789 is now used; the sentence containing 0.790 moved to the Supplement summary.
+
+**MINOR 10. ICU-time confounding.** Not analysed; it remains in the Limitations.
+
+**MINOR 11. Length-of-stay partition uses future information.** Stated in Results (Shift magnitude) and S8. The largest gap among admission-defined partitions is given next to it (the ICU-unit partition, 0.045, rather than route, 0.026).
+
+**MINOR 12. Repository wording in global_holm.md.** Outside paper/; it should be updated in the repository.
+
+**MINOR 13. Reproducibility of plan v12.** S3 states that plan v12 has not been re-run from a fresh clone.
+
+### Reviewer 2
+
+**1. Headline conclusions selective.** The Abstract Conclusions, Key messages, Principal findings and Conclusions have been rewritten.
+- (a) The length-of-stay result is stated alongside the other controls.
+- (b) The age-band control is no longer listed in the conclusions and is flagged as weak in Results.
+- (c) The LR result is described as specification-dependent and LightGBM as not robust.
+- (d) The take-home now reads "within-hospital transfer results did not predict cross-hospital loss". The first Key message says that the within-hospital loss was smaller or larger than the cross-hospital loss depending on the split.
+
+**2. Missing related work.** Added, using the bibliographic details and identifiers given in the review and marked [VERIFY]:
+- Lyons 2023 (Background, Discussion);
+- Kamran 2024 (Outcome);
+- Ding 2021 (Background, same-data cross-hospital work);
+- Nestor 2019 (Background, Discussion);
+- Song 2020 (Background);
+- Sperrin 2022 and Van Calster 2023 (clinical paragraph);
+- Fleuren 2020 (Background).
+
+Not added: Finlayson 2021, because no identifier was given in the round-3 review, and SofaNet (arXiv:2302.05702), which was not in the list we were asked to add.
+
+**3. Significance and generalisability.** The Background now ends by stating that this is a worked example of the design, not an estimate of a hospital effect, and that the design's key condition (comparable shift sizes) does not hold here. The data requirements are stated in the Discussion: a within-hospital shift of matched magnitude, or many hospitals with unit labels. An eICU-CRD replication requires human credentialing and was not done. Venue fit is for the editor and authors.
+
+**4. Aaron et al.**
+- (a) Values: per the reviewer, they are reported in the preprint's abstract. We do not quote them, because the manuscript reports only numbers from our own result files, and we have not re-extracted them. The Discussion says the values are in its abstract.
+- (b) Subgroups: we could not determine whether its subgroup analyses include unit type; this is now stated.
+- (c) Static task: the null static-task result on the preprint's own protocol is now stated where the preprint is discussed.
+
+**5. Peer-reviewed versions of preprints.** Not changed. The bibliographic entries are kept as generated from Crossref and arXiv; the authors should update them to proceedings versions before submission.
+
+**6. Design versus method novelty.** The Background now states up front that the contrast is interpretable as a hospital component only under comparable shift sizes, and that this condition does not hold here. With the estimand corrected, additivity is not required for D itself. No simulation was done.
+
+**7. Prior within-versus-between-site work.** The descriptions of Eickelberg et al. (within-system vs external transport, attributed informally to case mix) and Rockenschaub et al. (unit mix confounds validation) were expanded. You et al. is described as reporting both shift types side by side without crossing them.
+
+**8. Housekeeping.** Reference entries were not altered, so the Agniel volume and the Aaron server format are left for the authors to check. On the response-letter inconsistency: the study-wide correction reported in the manuscript uses one-sided p-values. The two-sided recomputation in S12 is a check, which changes one verdict (the LightGBM admission-route control).
+
+### Reviewer 3
+
+**1. Abstract and Conclusions overstate the LR result.**
+- "Clearly" was removed, and LR absolute AUROCs are given (local 0.76–0.81, other unit 0.74, other hospital 0.67).
+- The specification dependence is stated, and "confirmed" is replaced and defined.
+- The Abstract Conclusions now state that the excess cannot be separated from the larger between-hospital shift, and that a length-of-stay split cost more.
+- The abstract is 349 words including section labels.
+
+**2. Journal fit.**
+- The hypotension, dose–response details, updating and label-free analyses moved to the Supplement, with one line each in the main Results.
+- The old Table 2 was split into a short main Table 3 (hourly-sepsis AUROC sensitivity analyses plus the static task) with one verdict vocabulary, and a full Supplementary Table S17.
+- A plain-language paragraph for ICUs considering an imported sepsis alert was added to the Discussion.
+- The Figure 2 caption now decodes every H-label. We did not regenerate the figure (plain row names, status shading, a study-wide marker, a shorter axis label); that is left to the figure step.
+
+**3. Response letter out of date.** The README and reproducibility items have been updated (marked "updated in round 3").
+
+**4. Code licence and repository hygiene.** A code-licence placeholder was added to Code availability. The LICENSE file, CITATION file, agent-operation files, HANDOFF link and ids.txt are outside paper/ and are left for the authors.
+
+**5. Reproducibility coverage.** S3 now states which plans were reproduced from a fresh clone (primary, v6, v10, v11) and which were not (v3, v4, v5, v7, v12). README commands are outside paper/.
+
+**6. PhysioNet 2012 licence.** Still marked "to be verified by the authors"; we could not check the PhysioNet page.
+
+**7. AI-use statement.**
+- It now gives the study dates (24–29 November 2026), with a placeholder for the model name and version.
+- It states that reviews during the study were by AI reviewer agents and that no clinical expert was involved, with a placeholder for any human oversight.
+- "External review" is replaced throughout by "simulated internal review panel (AI reviewer agents run within the same study workflow)".
+
+**8. TRIPOD+AI.**
+- A blinding statement was added: the label was derived algorithmically by the challenge organisers.
+- Items 20, 22, 23 and 5b in S16 were annotated with what is and is not reported.
+- Not done: line-level locations, a flow figure, an included-versus-excluded comparison beyond septic counts, and collection years from the source papers (not restated, to avoid numbers outside our result files).
+
+**9. Limitation gaps.** Added: (a) no clinical input; (b) the static-task power limitation, stated in Results; (c) hour-level AUROC weighting long stays; (d) persistence of current MAP in the hypotension task (S9).
+
+**10. Presentation.**
+- The Table 2 p column is relabelled "p, unadjusted (two-sided)" and a Holm column added.
+- AUROC differences in the main text and Table 3 use three decimals.
+- Calibration-in-the-large is expressed in percentage points against hourly prevalence.
+- An Abbreviations section was added.
+- The title was shortened.
+
+**11. Figures.** Figures were not regenerated in this round. The Figure 2 caption was updated, and an operating-point figure was not added.
