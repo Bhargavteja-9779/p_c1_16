@@ -35409,11 +35409,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__A_MICU__s100__test.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v9.yaml",
       "added": "2026-11-28T23:35:54+00:00",
-      "started": "2026-11-28T23:40:05+00:00"
+      "started": "2026-11-28T23:40:05+00:00",
+      "finished": "2026-11-28T23:43:20+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_MICU__s100__test",
@@ -35434,11 +35435,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_MICU__s100__test.json",
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "plan": "plan_v9.yaml",
       "added": "2026-11-28T23:35:54+00:00",
-      "started": "2026-11-28T23:42:30+00:00"
+      "started": "2026-11-28T23:42:30+00:00",
+      "finished": "2026-11-28T23:44:35+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_SICU__s100__test",
@@ -35459,10 +35461,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:43:20+00:00",
+      "finished": "2026-11-28T23:45:20+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_MICU__s100__test",
@@ -35483,10 +35487,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:44:35+00:00",
+      "finished": "2026-11-28T23:47:15+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_SICU__s100__test",
@@ -35507,10 +35513,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:45:20+00:00",
+      "finished": "2026-11-28T23:47:00+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__B_SICU__s100__test",
@@ -35531,10 +35539,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__B_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:47:00+00:00",
+      "finished": "2026-11-28T23:49:01+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_MICU__s100__test",
@@ -35555,10 +35565,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:47:16+00:00",
+      "finished": "2026-11-28T23:50:21+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_SICU__s100__test",
@@ -35579,10 +35591,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:49:01+00:00",
+      "finished": "2026-11-28T23:50:46+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__B_MICU__s100__test",
@@ -35603,10 +35617,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__B_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:50:21+00:00",
+      "finished": "2026-11-28T23:52:46+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__A_SICU__s101__test",
@@ -35627,10 +35643,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__A_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:50:46+00:00",
+      "finished": "2026-11-28T23:52:46+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_MICU__s101__test",
@@ -35651,10 +35669,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:52:46+00:00",
+      "finished": "2026-11-28T23:55:01+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_SICU__s101__test",
@@ -35675,10 +35695,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:52:46+00:00",
+      "finished": "2026-11-28T23:55:01+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__A_MICU__s101__test",
@@ -35699,10 +35721,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__A_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:55:01+00:00",
+      "finished": "2026-11-28T23:57:36+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_MICU__s101__test",
@@ -35723,10 +35747,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:55:01+00:00",
+      "finished": "2026-11-28T23:57:26+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_SICU__s101__test",
@@ -35747,10 +35773,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:57:26+00:00",
+      "finished": "2026-11-28T23:59:31+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_MICU__s101__test",
@@ -35771,10 +35799,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:57:36+00:00",
+      "finished": "2026-11-29T00:00:21+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_SICU__s101__test",
@@ -35795,10 +35825,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-28T23:59:31+00:00",
+      "finished": "2026-11-29T00:01:22+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__B_SICU__s101__test",
@@ -35819,10 +35851,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__B_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:00:21+00:00",
+      "finished": "2026-11-29T00:02:37+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_MICU__s101__test",
@@ -35843,10 +35877,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:01:22+00:00",
+      "finished": "2026-11-29T00:04:17+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_SICU__s101__test",
@@ -35867,10 +35903,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:02:37+00:00",
+      "finished": "2026-11-29T00:04:27+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__B_MICU__s101__test",
@@ -35891,10 +35929,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__B_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:04:17+00:00",
+      "finished": "2026-11-29T00:06:37+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__A_SICU__s102__test",
@@ -35915,10 +35955,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__A_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:04:27+00:00",
+      "finished": "2026-11-29T00:06:47+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_MICU__s102__test",
@@ -35939,10 +35981,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:06:37+00:00",
+      "finished": "2026-11-29T00:08:32+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_SICU__s102__test",
@@ -35963,10 +36007,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:06:47+00:00",
+      "finished": "2026-11-29T00:09:02+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__A_MICU__s102__test",
@@ -35987,10 +36033,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__A_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:08:32+00:00",
+      "finished": "2026-11-29T00:11:22+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_MICU__s102__test",
@@ -36011,10 +36059,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:09:02+00:00",
+      "finished": "2026-11-29T00:11:02+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_SICU__s102__test",
@@ -36035,10 +36085,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:11:02+00:00",
+      "finished": "2026-11-29T00:12:57+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_MICU__s102__test",
@@ -36059,10 +36111,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:11:22+00:00",
+      "finished": "2026-11-29T00:13:57+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_SICU__s102__test",
@@ -36083,10 +36137,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:12:57+00:00",
+      "finished": "2026-11-29T00:14:53+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__B_SICU__s102__test",
@@ -36107,10 +36163,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__B_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:13:58+00:00",
+      "finished": "2026-11-29T00:16:03+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_MICU__s102__test",
@@ -36131,10 +36189,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:14:53+00:00",
+      "finished": "2026-11-29T00:17:43+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_SICU__s102__test",
@@ -36155,10 +36215,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:16:03+00:00",
+      "finished": "2026-11-29T00:18:13+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__B_MICU__s102__test",
@@ -36179,10 +36241,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__B_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:17:43+00:00",
+      "finished": "2026-11-29T00:20:13+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__A_SICU__s103__test",
@@ -36203,10 +36267,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__A_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:18:13+00:00",
+      "finished": "2026-11-29T00:20:53+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_MICU__s103__test",
@@ -36227,10 +36293,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:20:13+00:00",
+      "finished": "2026-11-29T00:22:28+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_SICU__s103__test",
@@ -36251,10 +36319,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:20:53+00:00",
+      "finished": "2026-11-29T00:23:13+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__A_MICU__s103__test",
@@ -36275,10 +36345,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__A_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:22:28+00:00",
+      "finished": "2026-11-29T00:25:03+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_MICU__s103__test",
@@ -36299,10 +36371,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:23:13+00:00",
+      "finished": "2026-11-29T00:25:23+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_SICU__s103__test",
@@ -36323,10 +36397,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:25:03+00:00",
+      "finished": "2026-11-29T00:27:03+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_MICU__s103__test",
@@ -36347,10 +36423,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:25:23+00:00",
+      "finished": "2026-11-29T00:27:58+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_SICU__s103__test",
@@ -36371,10 +36449,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:27:03+00:00",
+      "finished": "2026-11-29T00:29:09+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__B_SICU__s103__test",
@@ -36395,10 +36475,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__B_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:27:58+00:00",
+      "finished": "2026-11-29T00:29:54+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_MICU__s103__test",
@@ -36419,10 +36501,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:29:09+00:00",
+      "finished": "2026-11-29T00:31:54+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_SICU__s103__test",
@@ -36443,10 +36527,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:29:54+00:00",
+      "finished": "2026-11-29T00:32:14+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__B_MICU__s103__test",
@@ -36467,10 +36553,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__B_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:31:54+00:00",
+      "finished": "2026-11-29T00:34:19+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__A_SICU__s104__test",
@@ -36491,10 +36579,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__A_SICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:32:14+00:00",
+      "finished": "2026-11-29T00:34:09+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_MICU__s104__test",
@@ -36515,10 +36605,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_MICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:34:09+00:00",
+      "finished": "2026-11-29T00:36:29+00:00"
     },
     {
       "id": "v7c__T1__A_MICU__B_SICU__s104__test",
@@ -36539,10 +36631,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_MICU__B_SICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:34:19+00:00",
+      "finished": "2026-11-29T00:36:29+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__A_MICU__s104__test",
@@ -36563,10 +36657,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__A_MICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:36:29+00:00",
+      "finished": "2026-11-29T00:39:14+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_MICU__s104__test",
@@ -36587,10 +36683,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_MICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:36:29+00:00",
+      "finished": "2026-11-29T00:38:44+00:00"
     },
     {
       "id": "v7c__T1__A_SICU__B_SICU__s104__test",
@@ -36611,10 +36709,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__A_SICU__B_SICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:38:44+00:00",
+      "finished": "2026-11-29T00:40:54+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_MICU__s104__test",
@@ -36635,10 +36735,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_MICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:39:14+00:00",
+      "finished": "2026-11-29T00:41:59+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__A_SICU__s104__test",
@@ -36659,10 +36761,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__A_SICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:40:54+00:00",
+      "finished": "2026-11-29T00:42:30+00:00"
     },
     {
       "id": "v7c__T1__B_MICU__B_SICU__s104__test",
@@ -36683,10 +36787,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_MICU__B_SICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:41:59+00:00",
+      "finished": "2026-11-29T00:44:20+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_MICU__s104__test",
@@ -36707,10 +36813,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_MICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:42:30+00:00",
+      "finished": "2026-11-29T00:45:30+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__A_SICU__s104__test",
@@ -36731,10 +36839,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__A_SICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:44:20+00:00",
+      "finished": "2026-11-29T00:46:05+00:00"
     },
     {
       "id": "v7c__T1__B_SICU__B_MICU__s104__test",
@@ -36755,10 +36865,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T1__B_SICU__B_MICU__s104__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:45:30+00:00",
+      "finished": "2026-11-29T00:47:55+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__A_SICU__s100__test",
@@ -36779,10 +36891,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__A_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:46:05+00:00",
+      "finished": "2026-11-29T00:46:55+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__B_MICU__s100__test",
@@ -36803,10 +36917,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__B_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:46:55+00:00",
+      "finished": "2026-11-29T00:47:40+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__B_SICU__s100__test",
@@ -36827,10 +36943,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__B_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:47:40+00:00",
+      "finished": "2026-11-29T00:48:25+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__M_MICU__s100__test",
@@ -36851,10 +36969,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__M_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:47:55+00:00",
+      "finished": "2026-11-29T00:48:45+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__M_SICU__s100__test",
@@ -36875,10 +36995,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__M_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:48:25+00:00",
+      "finished": "2026-11-29T00:49:15+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__A_MICU__s100__test",
@@ -36899,10 +37021,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__A_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:48:45+00:00",
+      "finished": "2026-11-29T00:49:35+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__B_MICU__s100__test",
@@ -36923,10 +37047,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__B_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:49:15+00:00",
+      "finished": "2026-11-29T00:50:00+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__B_SICU__s100__test",
@@ -36947,10 +37073,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__B_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:49:35+00:00",
+      "finished": "2026-11-29T00:50:20+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__M_MICU__s100__test",
@@ -36971,10 +37099,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__M_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:50:00+00:00",
+      "finished": "2026-11-29T00:50:50+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__M_SICU__s100__test",
@@ -36995,10 +37125,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__M_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:50:20+00:00",
+      "finished": "2026-11-29T00:51:10+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__A_MICU__s100__test",
@@ -37019,10 +37151,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__A_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:50:50+00:00",
+      "finished": "2026-11-29T00:51:40+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__A_SICU__s100__test",
@@ -37043,10 +37177,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__A_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:51:10+00:00",
+      "finished": "2026-11-29T00:51:56+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__B_SICU__s100__test",
@@ -37067,10 +37203,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__B_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:51:41+00:00",
+      "finished": "2026-11-29T00:52:26+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__M_MICU__s100__test",
@@ -37091,10 +37229,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__M_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:51:56+00:00",
+      "finished": "2026-11-29T00:52:41+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__M_SICU__s100__test",
@@ -37115,10 +37255,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__M_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:52:26+00:00",
+      "finished": "2026-11-29T00:53:16+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__A_MICU__s100__test",
@@ -37139,10 +37281,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__A_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:52:41+00:00",
+      "finished": "2026-11-29T00:53:41+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__A_SICU__s100__test",
@@ -37163,10 +37307,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__A_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:53:16+00:00",
+      "finished": "2026-11-29T00:54:06+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__B_MICU__s100__test",
@@ -37187,10 +37333,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__B_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:53:41+00:00",
+      "finished": "2026-11-29T00:54:31+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__M_MICU__s100__test",
@@ -37211,10 +37359,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__M_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:54:06+00:00",
+      "finished": "2026-11-29T00:54:56+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__M_SICU__s100__test",
@@ -37235,10 +37385,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__M_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:54:31+00:00",
+      "finished": "2026-11-29T00:55:21+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__A_MICU__s100__test",
@@ -37259,10 +37411,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__A_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:54:56+00:00",
+      "finished": "2026-11-29T00:56:26+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__A_SICU__s100__test",
@@ -37283,10 +37437,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__A_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:55:21+00:00",
+      "finished": "2026-11-29T00:56:31+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__B_MICU__s100__test",
@@ -37307,10 +37463,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__B_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:56:26+00:00",
+      "finished": "2026-11-29T00:57:41+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__B_SICU__s100__test",
@@ -37331,10 +37489,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__B_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:56:31+00:00",
+      "finished": "2026-11-29T00:57:41+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__M_SICU__s100__test",
@@ -37355,10 +37515,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__M_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:57:41+00:00",
+      "finished": "2026-11-29T00:59:06+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__A_MICU__s100__test",
@@ -37379,10 +37541,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__A_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:57:41+00:00",
+      "finished": "2026-11-29T00:59:01+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__A_SICU__s100__test",
@@ -37403,10 +37567,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__A_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:59:01+00:00",
+      "finished": "2026-11-29T01:00:11+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__B_MICU__s100__test",
@@ -37427,10 +37593,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__B_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T00:59:06+00:00",
+      "finished": "2026-11-29T01:00:12+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__B_SICU__s100__test",
@@ -37451,10 +37619,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__B_SICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:00:12+00:00",
+      "finished": "2026-11-29T01:01:22+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__M_MICU__s100__test",
@@ -37475,10 +37645,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__M_MICU__s100__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:00:12+00:00",
+      "finished": "2026-11-29T01:01:27+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__A_SICU__s101__test",
@@ -37499,10 +37671,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__A_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:01:22+00:00",
+      "finished": "2026-11-29T01:02:12+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__B_MICU__s101__test",
@@ -37523,10 +37697,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__B_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:01:27+00:00",
+      "finished": "2026-11-29T01:02:17+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__B_SICU__s101__test",
@@ -37547,10 +37723,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__B_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:02:12+00:00",
+      "finished": "2026-11-29T01:02:57+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__M_MICU__s101__test",
@@ -37571,10 +37749,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__M_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:02:17+00:00",
+      "finished": "2026-11-29T01:03:02+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__M_SICU__s101__test",
@@ -37595,10 +37775,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__M_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:02:57+00:00",
+      "finished": "2026-11-29T01:03:47+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__A_MICU__s101__test",
@@ -37619,10 +37801,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__A_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:03:02+00:00",
+      "finished": "2026-11-29T01:03:57+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__B_MICU__s101__test",
@@ -37643,10 +37827,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__B_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:03:47+00:00",
+      "finished": "2026-11-29T01:04:32+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__B_SICU__s101__test",
@@ -37667,10 +37853,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__B_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:03:57+00:00",
+      "finished": "2026-11-29T01:04:47+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__M_MICU__s101__test",
@@ -37691,10 +37879,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__M_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:04:32+00:00",
+      "finished": "2026-11-29T01:05:22+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__M_SICU__s101__test",
@@ -37715,10 +37905,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__M_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:04:47+00:00",
+      "finished": "2026-11-29T01:05:37+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__A_MICU__s101__test",
@@ -37739,10 +37931,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__A_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:05:22+00:00",
+      "finished": "2026-11-29T01:06:12+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__A_SICU__s101__test",
@@ -37763,10 +37957,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__A_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:05:37+00:00",
+      "finished": "2026-11-29T01:06:27+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__B_SICU__s101__test",
@@ -37787,10 +37983,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__B_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:06:12+00:00",
+      "finished": "2026-11-29T01:07:02+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__M_MICU__s101__test",
@@ -37811,10 +38009,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__M_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:06:27+00:00",
+      "finished": "2026-11-29T01:07:17+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__M_SICU__s101__test",
@@ -37835,10 +38035,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__M_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:07:02+00:00",
+      "finished": "2026-11-29T01:07:53+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__A_MICU__s101__test",
@@ -37859,10 +38061,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__A_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:07:18+00:00",
+      "finished": "2026-11-29T01:08:18+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__A_SICU__s101__test",
@@ -37883,10 +38087,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__A_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:07:53+00:00",
+      "finished": "2026-11-29T01:08:48+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__B_MICU__s101__test",
@@ -37907,10 +38113,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__B_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:08:18+00:00",
+      "finished": "2026-11-29T01:09:08+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__M_MICU__s101__test",
@@ -37931,10 +38139,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__M_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:08:48+00:00",
+      "finished": "2026-11-29T01:09:43+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__M_SICU__s101__test",
@@ -37955,10 +38165,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__M_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:09:08+00:00",
+      "finished": "2026-11-29T01:10:03+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__A_MICU__s101__test",
@@ -37979,10 +38191,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__A_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:09:43+00:00",
+      "finished": "2026-11-29T01:11:18+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__A_SICU__s101__test",
@@ -38003,10 +38217,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__A_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:10:03+00:00",
+      "finished": "2026-11-29T01:11:18+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__B_MICU__s101__test",
@@ -38027,10 +38243,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__B_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:11:18+00:00",
+      "finished": "2026-11-29T01:12:33+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__B_SICU__s101__test",
@@ -38051,10 +38269,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__B_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:11:18+00:00",
+      "finished": "2026-11-29T01:12:33+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__M_SICU__s101__test",
@@ -38075,10 +38295,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__M_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:12:33+00:00",
+      "finished": "2026-11-29T01:13:53+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__A_MICU__s101__test",
@@ -38099,10 +38321,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__A_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:12:33+00:00",
+      "finished": "2026-11-29T01:13:58+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__A_SICU__s101__test",
@@ -38123,10 +38347,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__A_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:13:53+00:00",
+      "finished": "2026-11-29T01:15:08+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__B_MICU__s101__test",
@@ -38147,10 +38373,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__B_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:13:58+00:00",
+      "finished": "2026-11-29T01:15:08+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__B_SICU__s101__test",
@@ -38171,10 +38399,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__B_SICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:15:08+00:00",
+      "finished": "2026-11-29T01:16:23+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__M_MICU__s101__test",
@@ -38195,10 +38425,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__M_MICU__s101__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:15:08+00:00",
+      "finished": "2026-11-29T01:16:23+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__A_SICU__s102__test",
@@ -38219,10 +38451,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__A_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:16:24+00:00",
+      "finished": "2026-11-29T01:17:14+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__B_MICU__s102__test",
@@ -38243,10 +38477,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__B_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:16:24+00:00",
+      "finished": "2026-11-29T01:17:19+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__B_SICU__s102__test",
@@ -38267,10 +38503,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__B_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:17:14+00:00",
+      "finished": "2026-11-29T01:17:59+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__M_MICU__s102__test",
@@ -38291,10 +38529,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__M_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:17:19+00:00",
+      "finished": "2026-11-29T01:18:04+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__M_SICU__s102__test",
@@ -38315,10 +38555,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__M_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:17:59+00:00",
+      "finished": "2026-11-29T01:18:44+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__A_MICU__s102__test",
@@ -38339,10 +38581,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__A_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:18:04+00:00",
+      "finished": "2026-11-29T01:18:59+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__B_MICU__s102__test",
@@ -38363,10 +38607,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__B_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:18:44+00:00",
+      "finished": "2026-11-29T01:19:29+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__B_SICU__s102__test",
@@ -38387,10 +38633,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__B_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:18:59+00:00",
+      "finished": "2026-11-29T01:19:44+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__M_MICU__s102__test",
@@ -38411,10 +38659,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__M_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:19:29+00:00",
+      "finished": "2026-11-29T01:20:14+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__M_SICU__s102__test",
@@ -38435,10 +38685,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__M_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:19:44+00:00",
+      "finished": "2026-11-29T01:20:29+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__A_MICU__s102__test",
@@ -38459,10 +38711,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__A_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:20:14+00:00",
+      "finished": "2026-11-29T01:21:09+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__A_SICU__s102__test",
@@ -38483,10 +38737,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__A_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:20:29+00:00",
+      "finished": "2026-11-29T01:21:14+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__B_SICU__s102__test",
@@ -38507,10 +38763,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__B_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:21:09+00:00",
+      "finished": "2026-11-29T01:21:54+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__M_MICU__s102__test",
@@ -38531,10 +38789,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__M_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:21:14+00:00",
+      "finished": "2026-11-29T01:21:59+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__M_SICU__s102__test",
@@ -38555,10 +38815,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__M_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:21:54+00:00",
+      "finished": "2026-11-29T01:22:44+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__A_MICU__s102__test",
@@ -38579,10 +38841,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__A_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:21:59+00:00",
+      "finished": "2026-11-29T01:23:00+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__A_SICU__s102__test",
@@ -38603,10 +38867,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__A_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:22:44+00:00",
+      "finished": "2026-11-29T01:23:35+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__B_MICU__s102__test",
@@ -38627,10 +38893,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__B_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:23:00+00:00",
+      "finished": "2026-11-29T01:23:50+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__M_MICU__s102__test",
@@ -38651,10 +38919,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__M_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:23:35+00:00",
+      "finished": "2026-11-29T01:24:30+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__M_SICU__s102__test",
@@ -38675,10 +38945,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__M_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:23:50+00:00",
+      "finished": "2026-11-29T01:24:45+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__A_MICU__s102__test",
@@ -38699,10 +38971,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__A_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:24:30+00:00",
+      "finished": "2026-11-29T01:26:05+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__A_SICU__s102__test",
@@ -38723,10 +38997,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__A_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:24:45+00:00",
+      "finished": "2026-11-29T01:26:20+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__B_MICU__s102__test",
@@ -38747,10 +39023,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__B_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:26:05+00:00",
+      "finished": "2026-11-29T01:27:20+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__B_SICU__s102__test",
@@ -38771,10 +39049,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__B_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:26:20+00:00",
+      "finished": "2026-11-29T01:27:35+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__M_SICU__s102__test",
@@ -38795,10 +39075,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__M_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:27:20+00:00",
+      "finished": "2026-11-29T01:28:40+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__A_MICU__s102__test",
@@ -38819,10 +39101,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__A_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:27:35+00:00",
+      "finished": "2026-11-29T01:28:55+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__A_SICU__s102__test",
@@ -38843,10 +39127,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__A_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:28:40+00:00",
+      "finished": "2026-11-29T01:29:50+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__B_MICU__s102__test",
@@ -38867,10 +39153,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__B_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:28:55+00:00",
+      "finished": "2026-11-29T01:30:05+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__B_SICU__s102__test",
@@ -38891,10 +39179,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__B_SICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:29:50+00:00",
+      "finished": "2026-11-29T01:31:00+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__M_MICU__s102__test",
@@ -38915,10 +39205,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__M_MICU__s102__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:30:05+00:00",
+      "finished": "2026-11-29T01:31:15+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__A_SICU__s103__test",
@@ -38939,10 +39231,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__A_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:31:00+00:00",
+      "finished": "2026-11-29T01:31:50+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__B_MICU__s103__test",
@@ -38963,10 +39257,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__B_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:31:15+00:00",
+      "finished": "2026-11-29T01:32:01+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__B_SICU__s103__test",
@@ -38987,10 +39283,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__B_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:31:51+00:00",
+      "finished": "2026-11-29T01:32:41+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__M_MICU__s103__test",
@@ -39011,10 +39309,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__M_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:32:01+00:00",
+      "finished": "2026-11-29T01:32:51+00:00"
     },
     {
       "id": "v7c__T2__A_MICU__M_SICU__s103__test",
@@ -39035,10 +39335,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_MICU__M_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:32:41+00:00",
+      "finished": "2026-11-29T01:33:26+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__A_MICU__s103__test",
@@ -39059,10 +39361,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__A_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:32:51+00:00",
+      "finished": "2026-11-29T01:33:41+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__B_MICU__s103__test",
@@ -39083,10 +39387,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__B_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:33:26+00:00",
+      "finished": "2026-11-29T01:34:16+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__B_SICU__s103__test",
@@ -39107,10 +39413,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__B_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:33:41+00:00",
+      "finished": "2026-11-29T01:34:31+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__M_MICU__s103__test",
@@ -39131,10 +39439,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__M_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:34:16+00:00",
+      "finished": "2026-11-29T01:35:06+00:00"
     },
     {
       "id": "v7c__T2__A_SICU__M_SICU__s103__test",
@@ -39155,10 +39465,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__A_SICU__M_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:34:31+00:00",
+      "finished": "2026-11-29T01:35:26+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__A_MICU__s103__test",
@@ -39179,10 +39491,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__A_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:35:06+00:00",
+      "finished": "2026-11-29T01:36:06+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__A_SICU__s103__test",
@@ -39203,10 +39517,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__A_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:35:26+00:00",
+      "finished": "2026-11-29T01:36:16+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__B_SICU__s103__test",
@@ -39227,10 +39543,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__B_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:36:06+00:00",
+      "finished": "2026-11-29T01:36:56+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__M_MICU__s103__test",
@@ -39251,10 +39569,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__M_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:36:16+00:00",
+      "finished": "2026-11-29T01:37:06+00:00"
     },
     {
       "id": "v7c__T2__B_MICU__M_SICU__s103__test",
@@ -39275,10 +39595,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_MICU__M_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:36:56+00:00",
+      "finished": "2026-11-29T01:37:46+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__A_MICU__s103__test",
@@ -39299,10 +39621,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__A_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:37:06+00:00",
+      "finished": "2026-11-29T01:38:06+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__A_SICU__s103__test",
@@ -39323,10 +39647,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__A_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:37:46+00:00",
+      "finished": "2026-11-29T01:38:41+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__B_MICU__s103__test",
@@ -39347,10 +39673,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__B_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:38:06+00:00",
+      "finished": "2026-11-29T01:38:56+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__M_MICU__s103__test",
@@ -39371,10 +39699,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__M_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:38:41+00:00",
+      "finished": "2026-11-29T01:39:32+00:00"
     },
     {
       "id": "v7c__T2__B_SICU__M_SICU__s103__test",
@@ -39395,10 +39725,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__B_SICU__M_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:38:57+00:00",
+      "finished": "2026-11-29T01:39:52+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__A_MICU__s103__test",
@@ -39419,10 +39751,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__A_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:39:32+00:00",
+      "finished": "2026-11-29T01:41:12+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__A_SICU__s103__test",
@@ -39443,10 +39777,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__A_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:39:52+00:00",
+      "finished": "2026-11-29T01:41:12+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__B_MICU__s103__test",
@@ -39467,10 +39803,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__B_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:41:12+00:00",
+      "finished": "2026-11-29T01:42:32+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__B_SICU__s103__test",
@@ -39491,10 +39829,12 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__B_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:41:12+00:00",
+      "finished": "2026-11-29T01:42:27+00:00"
     },
     {
       "id": "v7c__T2__M_MICU__M_SICU__s103__test",
@@ -39515,10 +39855,11 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_MICU__M_SICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:42:27+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__A_MICU__s103__test",
@@ -39539,10 +39880,11 @@
       ],
       "threads": 2,
       "result": "results/v7/v7c__T2__M_SICU__A_MICU__s103__test.json",
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "plan": "plan_v9.yaml",
-      "added": "2026-11-28T23:35:54+00:00"
+      "added": "2026-11-28T23:35:54+00:00",
+      "started": "2026-11-29T01:42:32+00:00"
     },
     {
       "id": "v7c__T2__M_SICU__A_SICU__s103__test",
