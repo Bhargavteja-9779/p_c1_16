@@ -1,0 +1,4 @@
+{"date": "2026-11-29T05:23:47Z", "branch": "claude/great-hopper-ge5xdc", "commit": "05da696",
+ "split_md5": "0883ae5b4726bdc6fbe0c41bbc4f7d6d", "split_md5_ok": true,
+ "E6_table_identical": true, "E6_json_identical": true, "v6_table_identical": true, "v10_table_identical": true, "v11_table_identical": true, "retrain2_job": "E15_lrharm__lr__harm__A_MICU__s100__test", "retrain2_max_abs_dpred": 0.010781407356262207,
+ "retrain_job": "E6_confirm__lgbm__none__A_MICU__s100__test", "retrain_max_abs_dpred": 0.0}

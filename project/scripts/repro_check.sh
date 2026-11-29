@@ -5,6 +5,7 @@
 # 5) re-train one confirmation model (E6 LightGBM A_MICU seed 100) from raw data and compare its predictions.
 # Usage (from project/): bash scripts/repro_check.sh [branch]   -> writes results/repro_check.json
 set -euo pipefail
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2   # results were produced with 2 threads per job; LR (lbfgs) output depends on BLAS thread count (D48)
 cd "$(dirname "$0")/.."
 PROJ=$(pwd); BR=${1:-$(git rev-parse --abbrev-ref HEAD)}
 REMOTE=$(git remote get-url origin)

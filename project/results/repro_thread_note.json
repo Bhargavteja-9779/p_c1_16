@@ -1,0 +1,3 @@
+{"date": "2026-11-29", "finding": "Fresh-clone retrain of E15_lrharm__lr__harm__A_MICU__s100__test under default threading differed from the committed predictions by max 0.010781 (results/repro_check.json, commit 05da696). Re-run in the working tree: OMP_NUM_THREADS=2 -> max abs difference 0.0 (bit-identical); OMP_NUM_THREADS=4 -> 0.010781; per-cell AUROC changes <= 0.0003 (A_MICU 0.75938 vs 0.75954, A_SICU 0.73759 vs 0.73752, B_MICU 0.64034 vs 0.64053, B_SICU 0.67015 vs 0.67043).",
+ "cause": "BLAS thread count affects the lbfgs solution of logistic regression; all committed jobs ran with OMP_NUM_THREADS=2.",
+ "fix": "scripts/repro_check.sh now exports OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2; README states the requirement."}

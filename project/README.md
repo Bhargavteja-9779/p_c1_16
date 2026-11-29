@@ -39,7 +39,7 @@ python3 run_all.py --mode quick                    # < 10 min smoke test
 bash scripts/launch.sh --workers 2                 # full current plan, detached
 python3 scripts/status.py                          # progress, compute ledger
 ```
-A full re-run of all plans took about 10.6 compute-hours on 4 cores (state/budget.json); re-running only the analyses from the committed predictions takes minutes.
+Set `OMP_NUM_THREADS=2` (as the job runners do): logistic-regression fits depend slightly on the BLAS thread count (results/repro_thread_note.json). A full re-run of all plans took about 10.6 compute-hours on 4 cores (state/budget.json); re-running only the analyses from the committed predictions takes minutes.
 
 ## 4. Reproduce the analyses
 These read the committed prediction files, so no re-training is needed. Each frozen script is named with its plan.
