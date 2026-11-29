@@ -65,6 +65,11 @@ if G4:
         L.append(f"| {k.rsplit('_', 1)[0]} | {k.rsplit('_', 1)[1]} | {v['internal']:.3f} | {ext}: {v[ext]:.3f} |")
     p = G4["published"]
     L += [f"| XGBoost (published) | A | {p['xgb_A_int']} | AtoB: {p['xgb_AtoB']} |", f"| XGBoost (published) | B | {p['xgb_B_int']} | BtoA: {p['xgb_BtoA']} |", ""]
+for tag, title in (("v4_confirm", "Static 12-h sepsis task (H7), confirmation"), ("v5_confirm", "Dose-response control (H8), confirmation"),
+                   ("v6_confirm", "Hypotension × 3 databases (H9–H10), confirmation"), ("v7_confirm", "SPRU few-label updating (H12–H14), confirmation")):
+    t = ROOT / f"tables/{tag}.md"
+    if t.exists():
+        L += [f"## {title} — tables/{tag}.md (verbatim)\n", t.read_text(), ""]
 if LK:
     L.append(f"## Leakage check (G8): {'PASS' if LK['PASS'] else 'FAIL'} — results/leakage_check.json\n")
 if B:
