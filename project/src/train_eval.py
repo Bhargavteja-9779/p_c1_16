@@ -106,7 +106,11 @@ def main():
     ap.add_argument("--model", choices=["lgbm", "lr"], required=True); ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--eval-split", choices=["val", "test"], required=True)
     ap.add_argument("--fixes", default="none"); ap.add_argument("--experiment", default="E1"); ap.add_argument("--quick", action="store_true")
+    ap.add_argument("--grid", choices=["std", "ext"], default="std")  # plan_v11: 'ext' widens both grids (5 configs each); default unchanged
     a = ap.parse_args()
+    global LGBM_GRID, LR_GRID
+    if a.grid == "ext":
+        LGBM_GRID, LR_GRID = [4, 7, 15, 63, 255], [0.0001, 0.001, 0.01, 0.1, 1.0]
     outdir = ROOT / "results" / ("quick" if a.quick else "")
     rf = outdir / f"{a.job_id}.json"
     if rf.exists():
@@ -120,7 +124,7 @@ def main():
     va = feat[(feat.cell == a.train_cell) & (feat.split == "val")]
     predict, sel = (fit_lgbm if a.model == "lgbm" else fit_lr)(tr, va, cols, a.seed)
     res = dict(job_id=a.job_id, experiment=a.experiment, train_cell=a.train_cell, model=a.model, seed=a.seed,
-               eval_split=a.eval_split, fixes=a.fixes, n_features=len(cols), selection=sel, eval={})
+               eval_split=a.eval_split, fixes=a.fixes, grid=a.grid, n_features=len(cols), selection=sel, eval={})
     preds = {}
     for c in CELLS:
         ev = feat[(feat.cell == c) & (feat.split == a.eval_split)]

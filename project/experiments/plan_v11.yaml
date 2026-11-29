@@ -1,0 +1,20 @@
+# plan_v11 — cycle 4. Written 2026-11-29 after review round 1 (review/round_1.md), BEFORE any v11 job or analysis.
+# Addresses R1 MAJOR 2 (encoding repairs applied to LightGBM only; the LR result rests on unrepaired features) and
+# R1 MAJOR 5 (tuning optimum at the grid boundary: LR chose C = 0.01 in 20/20 fits, LightGBM num_leaves = 15 in 69/80).
+# Jobs are run by scripts/run_v11.py (direct calls of src.train_eval; compute added to state/budget.json cycle 4).
+# Analysis: scripts/analyze_v11.py (reuses the frozen functions of scripts/analyze_transport.py), frozen after explore.
+version: 11
+experiments:
+  E15_lrharm: {model: lr, fixes: harm, grid: std, train_cells: all}
+  E16_grid:   {models: [lgbm, lr], fixes: none, grid: ext, grids: {lgbm_num_leaves: [4, 7, 15, 63, 255], lr_C: [0.0001, 0.001, 0.01, 0.1, 1.0]}}
+seeds:
+  # LR (lbfgs) is deterministic: seeds 100-104 of E6 gave identical predictions (R1 concern 3); one seed per phase for LR.
+  explore: {lgbm: [0, 1, 2], lr: [0]}
+  confirm: {lgbm: [100, 101, 102, 103, 104], lr: [100]}
+phases: {explore: {split: val, nboot: 500}, confirm: {split: test, nboot: 2000}}
+hypotheses:
+  H17: "LR site excess D (unit source AUROC - site source AUROC, mean over 4 target cells) > 0 with the encoding repairs (fixes=harm)."
+  H18: "Site excess D > 0 with the widened, equal-size tuning grids, per model (lgbm, lr)."
+  multiplicity: "Holm over {H17, H18_lgbm, H18_lr}; one-sided interpretation (estimate must be > 0)."
+descriptive: ["chosen hyper-parameters per job (how often at a grid boundary)", "D under harm for LR vs E6 LR none"]
+rules: ["confirm run regardless of explore outcome", "analysis script frozen (commit recorded) before confirm"]

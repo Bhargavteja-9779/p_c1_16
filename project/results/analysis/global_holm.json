@@ -1,229 +1,236 @@
 {
- "m": 32,
+ "m": 33,
  "tests": [
   {
    "test": "H1_lgbm_hour",
    "plan": "v2 (E6)",
    "estimate": 0.026428734687743316,
-   "p_raw": 0.018,
-   "p_holm_global": 0.34199999999999997
+   "p_raw": 0.009,
+   "p_holm_global": 0.18
   },
   {
    "test": "H1_lr_hour",
    "plan": "v2 (E6)",
    "estimate": 0.0633121354914074,
-   "p_raw": 0.0005,
-   "p_holm_global": 0.016
+   "p_raw": 0.00025,
+   "p_holm_global": 0.00825
   },
   {
    "test": "H2_reduction",
    "plan": "v2 (E6)",
    "estimate": null,
    "p_raw": 0.005,
-   "p_holm_global": 0.115
+   "p_holm_global": 0.11
   },
   {
    "test": "H4_age_lgbm",
    "plan": "v3",
    "estimate": 0.05794359694801954,
-   "p_raw": 0.0005,
-   "p_holm_global": 0.016
+   "p_raw": 0.00025,
+   "p_holm_global": 0.00825
   },
   {
    "test": "H4_age_lr",
    "plan": "v3",
    "estimate": 0.09058466215689162,
-   "p_raw": 0.0005,
-   "p_holm_global": 0.016
+   "p_raw": 0.00025,
+   "p_holm_global": 0.00825
   },
   {
    "test": "H4_route_lr",
    "plan": "v3",
    "estimate": 0.08080281181682747,
-   "p_raw": 0.0005,
-   "p_holm_global": 0.016
+   "p_raw": 0.00025,
+   "p_holm_global": 0.00825
   },
   {
    "test": "H6_matched_lr",
    "plan": "v3",
    "estimate": 0.061888456417235005,
-   "p_raw": 0.0005,
-   "p_holm_global": 0.016
+   "p_raw": 0.00025,
+   "p_holm_global": 0.00825
   },
   {
    "test": "H4_route_lgbm",
    "plan": "v3",
    "estimate": 0.023387013370106097,
-   "p_raw": 0.002,
-   "p_holm_global": 0.048
+   "p_raw": 0.001,
+   "p_holm_global": 0.024
   },
   {
    "test": "H6_matched_lgbm",
    "plan": "v3",
    "estimate": 0.022967273419518736,
-   "p_raw": 0.032,
-   "p_holm_global": 0.544
+   "p_raw": 0.016,
+   "p_holm_global": 0.304
   },
   {
    "test": "H5_Dall_minus_Dvitals",
    "plan": "v3",
    "estimate": 0.017635061677633818,
-   "p_raw": 0.059,
-   "p_holm_global": 0.826
+   "p_raw": 0.0295,
+   "p_holm_global": 0.5015
   },
   {
    "test": "H7_route_enet_lr",
    "plan": "v4",
    "estimate": 0.05371375530497623,
-   "p_raw": 0.015,
-   "p_holm_global": 0.3
+   "p_raw": 0.0075,
+   "p_holm_global": 0.1575
   },
   {
    "test": "H7_route_lgbm",
    "plan": "v4",
    "estimate": 0.032065702083831055,
-   "p_raw": 0.053,
-   "p_holm_global": 0.7949999999999999
+   "p_raw": 0.0265,
+   "p_holm_global": 0.477
   },
   {
    "test": "H7_unit_lgbm",
    "plan": "v4",
    "estimate": 0.022673756229827785,
-   "p_raw": 0.325,
+   "p_raw": 0.1625,
    "p_holm_global": 1.0
   },
   {
    "test": "H7_unit_enet_lr",
    "plan": "v4",
    "estimate": 0.025478270674034048,
-   "p_raw": 0.38,
+   "p_raw": 0.19,
    "p_holm_global": 1.0
   },
   {
    "test": "H8_kl_ols",
    "plan": "v5 (plan_v8)",
    "estimate": -0.152282552264863,
-   "p_raw": 0.006,
-   "p_holm_global": 0.132
-  },
-  {
-   "test": "H8sens_auc_ols",
-   "plan": "v5 (plan_v8)",
-   "estimate": 0.0031217979420183205,
-   "p_raw": 0.738,
-   "p_holm_global": 1.0
-  },
-  {
-   "test": "H8sens_kl_iso",
-   "plan": "v5 (plan_v8)",
-   "estimate": -0.03645566447405953,
-   "p_raw": 0.708,
-   "p_holm_global": 1.0
-  },
-  {
-   "test": "H8sens_auc_iso",
-   "plan": "v5 (plan_v8)",
-   "estimate": 0.008188470280716613,
-   "p_raw": 0.503,
+   "p_raw": 0.997,
    "p_holm_global": 1.0
   },
   {
    "test": "H9_lgbm_all",
    "plan": "v6 (plan_v8)",
    "estimate": -0.0007260957455103948,
-   "p_raw": 0.59,
+   "p_raw": 0.7050000000000001,
    "p_holm_global": 1.0
   },
   {
    "test": "H9b_AB_lgbm_all",
    "plan": "v6 (plan_v8)",
    "estimate": -0.0030979893803229075,
-   "p_raw": 0.182,
+   "p_raw": 0.909,
    "p_holm_global": 1.0
   },
   {
    "test": "H9b_AM_lgbm_all",
    "plan": "v6 (plan_v8)",
    "estimate": -0.0016413756558205927,
-   "p_raw": 0.36,
+   "p_raw": 0.8200000000000001,
    "p_holm_global": 1.0
   },
   {
    "test": "H9b_BM_lgbm_all",
    "plan": "v6 (plan_v8)",
    "estimate": 0.0025610777996123157,
-   "p_raw": 0.104,
-   "p_holm_global": 1.0
+   "p_raw": 0.052,
+   "p_holm_global": 0.7799999999999999
   },
   {
    "test": "H9_lr_all",
    "plan": "v6 (plan_v8)",
    "estimate": 0.015915466573157344,
-   "p_raw": 0.0005,
-   "p_holm_global": 0.016
+   "p_raw": 0.00025,
+   "p_holm_global": 0.00825
   },
   {
    "test": "H9b_AB_lr_all",
    "plan": "v6 (plan_v8)",
    "estimate": 0.012673696619508235,
-   "p_raw": 0.006,
-   "p_holm_global": 0.132
+   "p_raw": 0.003,
+   "p_holm_global": 0.069
   },
   {
    "test": "H9b_AM_lr_all",
    "plan": "v6 (plan_v8)",
    "estimate": 0.005474899595729027,
-   "p_raw": 0.089,
-   "p_holm_global": 1.0
+   "p_raw": 0.0445,
+   "p_holm_global": 0.712
   },
   {
    "test": "H9b_BM_lr_all",
    "plan": "v6 (plan_v8)",
    "estimate": 0.02959780350423477,
-   "p_raw": 0.0005,
-   "p_holm_global": 0.016
+   "p_raw": 0.00025,
+   "p_holm_global": 0.00825
   },
   {
    "test": "H12_T1",
    "plan": "v7 (plan_v9)",
    "estimate": -0.012187101558521762,
-   "p_raw": 0.036,
-   "p_holm_global": 0.576
+   "p_raw": 0.982,
+   "p_holm_global": 1.0
   },
   {
    "test": "H13_phys_T1",
    "plan": "v7 (plan_v9)",
    "estimate": 0.005526700948432328,
-   "p_raw": 0.161,
+   "p_raw": 0.0805,
    "p_holm_global": 1.0
   },
   {
    "test": "H13_rand_T1",
    "plan": "v7 (plan_v9)",
    "estimate": 0.0026123355061319353,
-   "p_raw": 0.385,
+   "p_raw": 0.1925,
    "p_holm_global": 1.0
   },
   {
    "test": "H12_T2",
    "plan": "v7 (plan_v9)",
    "estimate": -0.006466263525116922,
-   "p_raw": 0.0005,
-   "p_holm_global": 0.016
+   "p_raw": 0.99975,
+   "p_holm_global": 1.0
   },
   {
    "test": "H13_phys_T2",
    "plan": "v7 (plan_v9)",
    "estimate": -0.0004042604591887322,
-   "p_raw": 0.61,
+   "p_raw": 0.6950000000000001,
    "p_holm_global": 1.0
   },
   {
    "test": "H13_rand_T2",
    "plan": "v7 (plan_v9)",
    "estimate": -0.0013949753190261038,
-   "p_raw": 0.02,
-   "p_holm_global": 0.36
+   "p_raw": 0.99,
+   "p_holm_global": 1.0
+  },
+  {
+   "test": "H15_lgbm",
+   "plan": "v10",
+   "estimate": 0.018684057908311513,
+   "p_raw": 0.062,
+   "p_holm_global": 0.868
+  },
+  {
+   "test": "H16_lgbm",
+   "plan": "v10",
+   "estimate": 0.06678946652335702,
+   "p_raw": 0.00025,
+   "p_holm_global": 0.00825
+  },
+  {
+   "test": "H15_lr",
+   "plan": "v10",
+   "estimate": 0.059265968207796615,
+   "p_raw": 0.0005,
+   "p_holm_global": 0.0125
+  },
+  {
+   "test": "H16_lr",
+   "plan": "v10",
+   "estimate": 0.0062428080867377445,
+   "p_raw": 0.4015,
+   "p_holm_global": 1.0
   }
  ]
 }
