@@ -355,3 +355,13 @@ v5c_H8sens_auc_iso,3,2026-11-29,"v5 residual (domain AUC, isotonic), confirmatio
 v6c_H9_lgbm_all,3,2026-11-29,"v6 hypotension D9 LightGBM, confirmation",H9_lgbm_all,test,D9,-0.0007,not confirmed,tables/v6_confirm.md; journal 022
 v6c_H9_lr_all,3,2026-11-29,"v6 hypotension D9 LR, confirmation",H9_lr_all,test,D9,0.0159,confirmed (Holm 0.001),tables/v6_confirm.md; journal 022
 v6c_H9c,3,2026-11-29,"v6 mechanism D9(all)-D9(noproc) LightGBM, confirmation",H9c,test,diff,0.0003,not confirmed,tables/v6_confirm.md
+v10c_H15_lgbm,3,2026-11-29,"censored-label D (first 6 positive hours per patient), LightGBM, confirmation",v10__H15_lgbm,test,D,0.0187,not confirmed (Holm 0.248),tables/v10_confirm.md; journal 024
+v10c_H15_lr,3,2026-11-29,"censored-label D, LR, confirmation",v10__H15_lr,test,D,0.0593,confirmed (Holm 0.003),tables/v10_confirm.md
+v10c_H16_lgbm,3,2026-11-29,"sensitivity W - X at source-fixed 80% threshold, LightGBM, confirmation",v10__H16_lgbm,test,dsens,0.0668,confirmed (Holm 0.002),tables/v10_confirm.md
+v10c_H16_lr,3,2026-11-29,"sensitivity W - X at source-fixed threshold, LR, confirmation",v10__H16_lr,test,dsens,0.0062,not confirmed (Holm 0.803),tables/v10_confirm.md
+v11e_H17,4,2026-11-29,"LR with encoding repairs (harm), D, exploration",E15_lrharm,val,D,0.0653,supported (explore),tables/v11_explore.md
+v11e_H18_lgbm,4,2026-11-29,"LightGBM widened grid {4..255}, D, exploration",E16_grid_lgbm,val,D,0.0471,supported (explore),tables/v11_explore.md
+v11e_H18_lr,4,2026-11-29,"LR widened grid {1e-4..1}, D, exploration",E16_grid_lr,val,D,0.0468,supported (explore),tables/v11_explore.md
+v11c_H17,4,2026-11-29,"LR with encoding repairs (harm), D, confirmation",E15_lrharm,test,D,0.0626,confirmed (Holm 0.0015),tables/v11_confirm.md; journal 025
+v11c_H18_lgbm,4,2026-11-29,"LightGBM widened grid, D, confirmation",E16_grid_lgbm,test,D,0.0373,confirmed (Holm 0.002),tables/v11_confirm.md
+v11c_H18_lr,4,2026-11-29,"LR widened grid, D, confirmation",E16_grid_lr,test,D,0.0440,confirmed (Holm 0.005),tables/v11_confirm.md

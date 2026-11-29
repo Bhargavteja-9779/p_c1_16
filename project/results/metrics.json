@@ -1,4 +1,640 @@
 {
+ "E15_lrharm|lr|harm|test": {
+  "A_MICU->A_MICU": {
+   "auroc_mean": 0.75938,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->A_SICU": {
+   "auroc_mean": 0.73759,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_MICU": {
+   "auroc_mean": 0.64034,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_SICU": {
+   "auroc_mean": 0.67015,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_MICU": {
+   "auroc_mean": 0.72647,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_SICU": {
+   "auroc_mean": 0.80481,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_MICU": {
+   "auroc_mean": 0.70081,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_SICU": {
+   "auroc_mean": 0.72341,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_MICU": {
+   "auroc_mean": 0.63489,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_SICU": {
+   "auroc_mean": 0.58247,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_MICU": {
+   "auroc_mean": 0.78618,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_SICU": {
+   "auroc_mean": 0.7523,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_MICU": {
+   "auroc_mean": 0.7011,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_SICU": {
+   "auroc_mean": 0.7076,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_MICU": {
+   "auroc_mean": 0.74019,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_SICU": {
+   "auroc_mean": 0.80194,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  }
+ },
+ "E15_lrharm|lr|harm|val": {
+  "A_MICU->A_MICU": {
+   "auroc_mean": 0.7227,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->A_SICU": {
+   "auroc_mean": 0.75062,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_MICU": {
+   "auroc_mean": 0.64062,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_SICU": {
+   "auroc_mean": 0.69114,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_MICU": {
+   "auroc_mean": 0.69902,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_SICU": {
+   "auroc_mean": 0.78193,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_MICU": {
+   "auroc_mean": 0.67509,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_SICU": {
+   "auroc_mean": 0.69861,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_MICU": {
+   "auroc_mean": 0.67521,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_SICU": {
+   "auroc_mean": 0.60576,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_MICU": {
+   "auroc_mean": 0.82605,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_SICU": {
+   "auroc_mean": 0.75653,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_MICU": {
+   "auroc_mean": 0.69569,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_SICU": {
+   "auroc_mean": 0.66805,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_MICU": {
+   "auroc_mean": 0.73755,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_SICU": {
+   "auroc_mean": 0.82286,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  }
+ },
+ "E16_grid|lgbm|none|test": {
+  "A_MICU->A_MICU": {
+   "auroc_mean": 0.8120900000000001,
+   "auroc_std": 0.0023971858501167704,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.8091139778097602,
+    0.8150660221902399
+   ]
+  },
+  "A_MICU->A_SICU": {
+   "auroc_mean": 0.815898,
+   "auroc_std": 0.007601714938091255,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.8064607374120636,
+    0.8253352625879364
+   ]
+  },
+  "A_MICU->B_MICU": {
+   "auroc_mean": 0.768824,
+   "auroc_std": 0.0037753185296077662,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.7641370744039769,
+    0.773510925596023
+   ]
+  },
+  "A_MICU->B_SICU": {
+   "auroc_mean": 0.776156,
+   "auroc_std": 0.0020267535617336492,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.7736398565088421,
+    0.7786721434911578
+   ]
+  },
+  "A_SICU->A_MICU": {
+   "auroc_mean": 0.731526,
+   "auroc_std": 0.006196747533989091,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.7238329551876558,
+    0.7392190448123442
+   ]
+  },
+  "A_SICU->A_SICU": {
+   "auroc_mean": 0.82501,
+   "auroc_std": 0.011871905912699937,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.8102714450252516,
+    0.8397485549747484
+   ]
+  },
+  "A_SICU->B_MICU": {
+   "auroc_mean": 0.758946,
+   "auroc_std": 0.004270179153150373,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.753644722289114,
+    0.764247277710886
+   ]
+  },
+  "A_SICU->B_SICU": {
+   "auroc_mean": 0.793708,
+   "auroc_std": 0.005950955385482212,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.7863200975228266,
+    0.8010959024771733
+   ]
+  },
+  "B_MICU->A_MICU": {
+   "auroc_mean": 0.683894,
+   "auroc_std": 0.009316505782749245,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.6723278846970879,
+    0.6954601153029121
+   ]
+  },
+  "B_MICU->A_SICU": {
+   "auroc_mean": 0.7095560000000001,
+   "auroc_std": 0.011122310011863529,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.6957480420561383,
+    0.7233639579438619
+   ]
+  },
+  "B_MICU->B_MICU": {
+   "auroc_mean": 0.839828,
+   "auroc_std": 0.005052085707903207,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.833556012714166,
+    0.846099987285834
+   ]
+  },
+  "B_MICU->B_SICU": {
+   "auroc_mean": 0.8095019999999999,
+   "auroc_std": 0.005959406010669202,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.8021036063679265,
+    0.8169003936320733
+   ]
+  },
+  "B_SICU->A_MICU": {
+   "auroc_mean": 0.701208,
+   "auroc_std": 0.001908473211758523,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.6988386974165582,
+    0.7035773025834419
+   ]
+  },
+  "B_SICU->A_SICU": {
+   "auroc_mean": 0.774722,
+   "auroc_std": 0.004250661125048692,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.7694449532367219,
+    0.7799990467632781
+   ]
+  },
+  "B_SICU->B_MICU": {
+   "auroc_mean": 0.8135760000000001,
+   "auroc_std": 0.00416912820623208,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.8084001734969789,
+    0.8187518265030213
+   ]
+  },
+  "B_SICU->B_SICU": {
+   "auroc_mean": 0.857522,
+   "auroc_std": 0.0036820469850342937,
+   "n_seeds": 5,
+   "auroc_ci95_t": [
+    0.8529508677565679,
+    0.8620931322434321
+   ]
+  }
+ },
+ "E16_grid|lgbm|none|val": {
+  "A_MICU->A_MICU": {
+   "auroc_mean": 0.78132,
+   "auroc_std": 0.0005230678732248564,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->A_SICU": {
+   "auroc_mean": 0.7999366666666666,
+   "auroc_std": 0.003590826274457402,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_MICU": {
+   "auroc_mean": 0.7604333333333333,
+   "auroc_std": 0.0045519373164986925,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_SICU": {
+   "auroc_mean": 0.7730200000000002,
+   "auroc_std": 0.0062891334856242384,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_MICU": {
+   "auroc_mean": 0.7577600000000001,
+   "auroc_std": 0.004776316572422716,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_SICU": {
+   "auroc_mean": 0.8133333333333334,
+   "auroc_std": 0.007133206385163203,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_MICU": {
+   "auroc_mean": 0.7319533333333333,
+   "auroc_std": 0.008818851021155347,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_SICU": {
+   "auroc_mean": 0.7811400000000001,
+   "auroc_std": 0.01587849803980211,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_MICU": {
+   "auroc_mean": 0.7071766666666667,
+   "auroc_std": 0.0074482503538303105,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_SICU": {
+   "auroc_mean": 0.7367766666666666,
+   "auroc_std": 0.004424368128143656,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_MICU": {
+   "auroc_mean": 0.87109,
+   "auroc_std": 0.001380108691371799,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_SICU": {
+   "auroc_mean": 0.8241266666666668,
+   "auroc_std": 0.005255818997390714,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_MICU": {
+   "auroc_mean": 0.7015033333333333,
+   "auroc_std": 0.006570428702400902,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_SICU": {
+   "auroc_mean": 0.7569833333333333,
+   "auroc_std": 0.010771890889409021,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_MICU": {
+   "auroc_mean": 0.8124699999999999,
+   "auroc_std": 0.0034757301391218627,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_SICU": {
+   "auroc_mean": 0.86381,
+   "auroc_std": 0.0012682271089990659,
+   "n_seeds": 3,
+   "auroc_ci95_t": null
+  }
+ },
+ "E16_grid|lr|none|test": {
+  "A_MICU->A_MICU": {
+   "auroc_mean": 0.7654,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->A_SICU": {
+   "auroc_mean": 0.74928,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_MICU": {
+   "auroc_mean": 0.6702,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_SICU": {
+   "auroc_mean": 0.72284,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_MICU": {
+   "auroc_mean": 0.72452,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_SICU": {
+   "auroc_mean": 0.80376,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_MICU": {
+   "auroc_mean": 0.71817,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_SICU": {
+   "auroc_mean": 0.72503,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_MICU": {
+   "auroc_mean": 0.68957,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_SICU": {
+   "auroc_mean": 0.63497,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_MICU": {
+   "auroc_mean": 0.80122,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_SICU": {
+   "auroc_mean": 0.76336,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_MICU": {
+   "auroc_mean": 0.69166,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_SICU": {
+   "auroc_mean": 0.71668,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_MICU": {
+   "auroc_mean": 0.74048,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_SICU": {
+   "auroc_mean": 0.80689,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  }
+ },
+ "E16_grid|lr|none|val": {
+  "A_MICU->A_MICU": {
+   "auroc_mean": 0.73468,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->A_SICU": {
+   "auroc_mean": 0.75928,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_MICU": {
+   "auroc_mean": 0.68115,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_MICU->B_SICU": {
+   "auroc_mean": 0.72235,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_MICU": {
+   "auroc_mean": 0.69973,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->A_SICU": {
+   "auroc_mean": 0.78136,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_MICU": {
+   "auroc_mean": 0.6864,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "A_SICU->B_SICU": {
+   "auroc_mean": 0.71128,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_MICU": {
+   "auroc_mean": 0.70531,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->A_SICU": {
+   "auroc_mean": 0.61676,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_MICU": {
+   "auroc_mean": 0.83572,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_MICU->B_SICU": {
+   "auroc_mean": 0.77203,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_MICU": {
+   "auroc_mean": 0.68885,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->A_SICU": {
+   "auroc_mean": 0.70614,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_MICU": {
+   "auroc_mean": 0.76021,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  },
+  "B_SICU->B_SICU": {
+   "auroc_mean": 0.82239,
+   "auroc_std": 0.0,
+   "n_seeds": 1,
+   "auroc_ci95_t": null
+  }
+ },
  "E1_explore|lgbm|none|val": {
   "A_MICU->A_MICU": {
    "auroc_mean": 0.7751,

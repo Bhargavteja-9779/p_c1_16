@@ -1,5 +1,5 @@
 {
- "m": 33,
+ "m": 36,
  "tests": [
   {
    "test": "H1_lgbm_hour",
@@ -13,7 +13,7 @@
    "plan": "v2 (E6)",
    "estimate": 0.0633121354914074,
    "p_raw": 0.00025,
-   "p_holm_global": 0.00825
+   "p_holm_global": 0.009000000000000001
   },
   {
    "test": "H2_reduction",
@@ -27,35 +27,35 @@
    "plan": "v3",
    "estimate": 0.05794359694801954,
    "p_raw": 0.00025,
-   "p_holm_global": 0.00825
+   "p_holm_global": 0.009000000000000001
   },
   {
    "test": "H4_age_lr",
    "plan": "v3",
    "estimate": 0.09058466215689162,
    "p_raw": 0.00025,
-   "p_holm_global": 0.00825
+   "p_holm_global": 0.009000000000000001
   },
   {
    "test": "H4_route_lr",
    "plan": "v3",
    "estimate": 0.08080281181682747,
    "p_raw": 0.00025,
-   "p_holm_global": 0.00825
+   "p_holm_global": 0.009000000000000001
   },
   {
    "test": "H6_matched_lr",
    "plan": "v3",
    "estimate": 0.061888456417235005,
    "p_raw": 0.00025,
-   "p_holm_global": 0.00825
+   "p_holm_global": 0.009000000000000001
   },
   {
    "test": "H4_route_lgbm",
    "plan": "v3",
    "estimate": 0.023387013370106097,
    "p_raw": 0.001,
-   "p_holm_global": 0.024
+   "p_holm_global": 0.025
   },
   {
    "test": "H6_matched_lgbm",
@@ -139,7 +139,7 @@
    "plan": "v6 (plan_v8)",
    "estimate": 0.015915466573157344,
    "p_raw": 0.00025,
-   "p_holm_global": 0.00825
+   "p_holm_global": 0.009000000000000001
   },
   {
    "test": "H9b_AB_lr_all",
@@ -160,7 +160,7 @@
    "plan": "v6 (plan_v8)",
    "estimate": 0.02959780350423477,
    "p_raw": 0.00025,
-   "p_holm_global": 0.00825
+   "p_holm_global": 0.009000000000000001
   },
   {
    "test": "H12_T1",
@@ -216,14 +216,14 @@
    "plan": "v10",
    "estimate": 0.06678946652335702,
    "p_raw": 0.00025,
-   "p_holm_global": 0.00825
+   "p_holm_global": 0.009000000000000001
   },
   {
    "test": "H15_lr",
    "plan": "v10",
    "estimate": 0.059265968207796615,
    "p_raw": 0.0005,
-   "p_holm_global": 0.0125
+   "p_holm_global": 0.0135
   },
   {
    "test": "H16_lr",
@@ -231,6 +231,27 @@
    "estimate": 0.0062428080867377445,
    "p_raw": 0.4015,
    "p_holm_global": 1.0
+  },
+  {
+   "test": "H17",
+   "plan": "v11",
+   "estimate": 0.06257780786926517,
+   "p_raw": 0.00025,
+   "p_holm_global": 0.009000000000000001
+  },
+  {
+   "test": "H18_lgbm",
+   "plan": "v11",
+   "estimate": 0.03733839751453957,
+   "p_raw": 0.0005,
+   "p_holm_global": 0.0135
+  },
+  {
+   "test": "H18_lr",
+   "plan": "v11",
+   "estimate": 0.04404299997694566,
+   "p_raw": 0.0025,
+   "p_holm_global": 0.06
   }
  ]
 }

@@ -221,10 +221,102 @@ AUROC matrix (rows = target cell, columns = training cell), lgbm_all:
 | H14_T2 | 0.0009 | [0.0000, 0.0018] | 0.0430 | nan |
 
 
+## Label censoring and operating metrics (H15–H16), confirmation — tables/v10_confirm.md (verbatim)
+
+# plan_v10 confirm (E6_confirm, test, nboot 2000) — contrasts are unit source − site source (W − X), mean over 4 target cells
+
+| model | metric | W (unit source) | X (site source) | W − X [95% CI] | p (boot) | p (Holm) |
+|---|---|---|---|---|---|---|
+| lgbm | auroc | 0.7892 | 0.7628 | 0.0264 [0.0049, 0.0483] | 0.0170 | — |
+| lgbm | auroc_cens | 0.7736 | 0.7549 | 0.0187 [-0.0053, 0.0421] | 0.1240 | 0.2480 |
+| lgbm | sens | 0.8009 | 0.7342 | 0.0668 [0.0297, 0.1053] | 0.0005 | 0.0020 |
+| lgbm | ppv | 0.0327 | 0.0332 | -0.0005 [-0.0023, 0.0015] | 0.6230 | — |
+| lgbm | alerts_per_100h | 41.4070 | 38.5332 | 2.8738 [1.9909, 3.7897] | 0.0005 | — |
+| lgbm | brier | 0.0169 | 0.0172 | -0.0003 [-0.0010, 0.0003] | 0.4040 | — |
+| lgbm | citl | 0.0046 | 0.0031 | 0.0016 [0.0000, 0.0030] | 0.0430 | — |
+| lgbm | calib_slope (point) | 0.816 | 0.713 | 0.103 | — | — |
+| lr | auroc | 0.7369 | 0.6736 | 0.0633 [0.0298, 0.0964] | 0.0010 | — |
+| lr | auroc_cens | 0.7258 | 0.6665 | 0.0593 [0.0249, 0.0928] | 0.0010 | 0.0030 |
+| lr | sens | 0.7305 | 0.7243 | 0.0062 [-0.0444, 0.0564] | 0.8030 | 0.8030 |
+| lr | ppv | 0.0300 | 0.0229 | 0.0071 [0.0046, 0.0095] | 0.0005 | — |
+| lr | alerts_per_100h | 41.7503 | 56.8648 | -15.1144 [-16.2297, -13.9152] | 0.0005 | — |
+| lr | brier | 0.0176 | 0.0226 | -0.0051 [-0.0076, -0.0031] | 0.0005 | — |
+| lr | citl | 0.0029 | 0.0162 | -0.0133 [-0.0165, -0.0105] | 0.0005 | — |
+| lr | calib_slope (point) | 0.603 | 0.408 | 0.195 | — | — |
+
+Censoring (rows removed / positive rows removed / positive rows total), per target cell, first seed's rows:
+
+- A_MICU: 410 / 410 / 1100
+- A_SICU: 172 / 172 / 460
+- B_MICU: 257 / 257 / 702
+- B_SICU: 299 / 299 / 809
+
+
+## LR encoding repairs and widened grids (H17–H18), confirmation — tables/v11_confirm.md (verbatim)
+
+# plan_v11 confirm (test, nboot 2000) — hour-level AUROC, mean over 4 target cells
+
+| test | seeds | gap_unit [95% CI] | gap_site [95% CI] | D = site − unit [95% CI] | p (boot) | p (Holm) |
+|---|---|---|---|---|---|---|
+| H17 | 1 | 0.0489 [0.0246, 0.0743] | 0.1115 [0.0839, 0.1418] | 0.0626 [0.0290, 0.0965] | 0.0005 | 0.0015 |
+| H18_lgbm | 5 | 0.0410 [0.0229, 0.0579] | 0.0783 [0.0588, 0.0986] | 0.0373 [0.0168, 0.0604] | 0.0010 | 0.0020 |
+| H18_lr | 1 | 0.0499 [0.0275, 0.0736] | 0.0939 [0.0666, 0.1201] | 0.0440 [0.0131, 0.0766] | 0.0050 | 0.0050 |
+
+Chosen hyper-parameters (per training cell × seed):
+
+- H17: 0.01, 0.01, 0.01, 0.01
+- H18_lgbm: 15, 15, 15, 15, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 7, 7, 7, 7
+- H18_lr: 0.001, 0.001, 0.001, 0.01
+
+
+## Study-wide Holm sensitivity analysis — tables/global_holm.md (verbatim)
+
+# Global Holm across all pre-registered confirmatory tests (m = 36; sensitivity analysis, D43; revised D44: one-sided p in the pre-registered direction)
+
+| test | plan | estimate | p (one-sided, raw) | p (Holm, global) | survives 0.05 |
+|---|---|---|---|---|---|
+| H1_lgbm_hour | v2 (E6) | 0.0264 | 0.0090 | 0.1800 | no |
+| H1_lr_hour | v2 (E6) | 0.0633 | 0.0003 | 0.0090 | yes |
+| H2_reduction | v2 (E6) | n/a | 0.0050 | 0.1100 | no |
+| H4_age_lgbm | v3 | 0.0579 | 0.0003 | 0.0090 | yes |
+| H4_age_lr | v3 | 0.0906 | 0.0003 | 0.0090 | yes |
+| H4_route_lr | v3 | 0.0808 | 0.0003 | 0.0090 | yes |
+| H6_matched_lr | v3 | 0.0619 | 0.0003 | 0.0090 | yes |
+| H4_route_lgbm | v3 | 0.0234 | 0.0010 | 0.0250 | yes |
+| H6_matched_lgbm | v3 | 0.0230 | 0.0160 | 0.3040 | no |
+| H5_Dall_minus_Dvitals | v3 | 0.0176 | 0.0295 | 0.5015 | no |
+| H7_route_enet_lr | v4 | 0.0537 | 0.0075 | 0.1575 | no |
+| H7_route_lgbm | v4 | 0.0321 | 0.0265 | 0.4770 | no |
+| H7_unit_lgbm | v4 | 0.0227 | 0.1625 | 1.0000 | no |
+| H7_unit_enet_lr | v4 | 0.0255 | 0.1900 | 1.0000 | no |
+| H8_kl_ols | v5 (plan_v8) | -0.1523 | 0.9970 | 1.0000 | no |
+| H9_lgbm_all | v6 (plan_v8) | -0.0007 | 0.7050 | 1.0000 | no |
+| H9b_AB_lgbm_all | v6 (plan_v8) | -0.0031 | 0.9090 | 1.0000 | no |
+| H9b_AM_lgbm_all | v6 (plan_v8) | -0.0016 | 0.8200 | 1.0000 | no |
+| H9b_BM_lgbm_all | v6 (plan_v8) | 0.0026 | 0.0520 | 0.7800 | no |
+| H9_lr_all | v6 (plan_v8) | 0.0159 | 0.0003 | 0.0090 | yes |
+| H9b_AB_lr_all | v6 (plan_v8) | 0.0127 | 0.0030 | 0.0690 | no |
+| H9b_AM_lr_all | v6 (plan_v8) | 0.0055 | 0.0445 | 0.7120 | no |
+| H9b_BM_lr_all | v6 (plan_v8) | 0.0296 | 0.0003 | 0.0090 | yes |
+| H12_T1 | v7 (plan_v9) | -0.0122 | 0.9820 | 1.0000 | no |
+| H13_phys_T1 | v7 (plan_v9) | 0.0055 | 0.0805 | 1.0000 | no |
+| H13_rand_T1 | v7 (plan_v9) | 0.0026 | 0.1925 | 1.0000 | no |
+| H12_T2 | v7 (plan_v9) | -0.0065 | 0.9998 | 1.0000 | no |
+| H13_phys_T2 | v7 (plan_v9) | -0.0004 | 0.6950 | 1.0000 | no |
+| H13_rand_T2 | v7 (plan_v9) | -0.0014 | 0.9900 | 1.0000 | no |
+| H15_lgbm | v10 | 0.0187 | 0.0620 | 0.8680 | no |
+| H16_lgbm | v10 | 0.0668 | 0.0003 | 0.0090 | yes |
+| H15_lr | v10 | 0.0593 | 0.0005 | 0.0135 | yes |
+| H16_lr | v10 | 0.0062 | 0.4015 | 1.0000 | no |
+| H17 | v11 | 0.0626 | 0.0003 | 0.0090 | yes |
+| H18_lgbm | v11 | 0.0373 | 0.0005 | 0.0135 | yes |
+| H18_lr | v11 | 0.0440 | 0.0025 | 0.0600 | no |
+
+
 ## Leakage check (G8): PASS — results/leakage_check.json
 
 ## Compute
-Global 10.20 h of 120 h; per cycle: c1 1.21 h, c2 2.27 h, c3 6.72 h (state/budget.json)
+Global 10.58 h of 120 h; per cycle: c1 1.21 h, c2 2.27 h, c3 6.72 h, c4 0.38 h (state/budget.json)
 
 ## Gates, novelty score, limitations
 See HANDOFF.md (gate table) and state/novelty_ledger.json (scores); limitations in journal/ENTRIES.

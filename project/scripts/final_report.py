@@ -66,7 +66,9 @@ if G4:
     p = G4["published"]
     L += [f"| XGBoost (published) | A | {p['xgb_A_int']} | AtoB: {p['xgb_AtoB']} |", f"| XGBoost (published) | B | {p['xgb_B_int']} | BtoA: {p['xgb_BtoA']} |", ""]
 for tag, title in (("v4_confirm", "Static 12-h sepsis task (H7), confirmation"), ("v5_confirm", "Dose-response control (H8), confirmation"),
-                   ("v6_confirm", "Hypotension × 3 databases (H9–H10), confirmation"), ("v7_confirm", "SPRU few-label updating (H12–H14), confirmation")):
+                   ("v6_confirm", "Hypotension × 3 databases (H9–H10), confirmation"), ("v7_confirm", "SPRU few-label updating (H12–H14), confirmation"),
+                   ("v10_confirm", "Label censoring and operating metrics (H15–H16), confirmation"), ("v11_confirm", "LR encoding repairs and widened grids (H17–H18), confirmation"),
+                   ("global_holm", "Study-wide Holm sensitivity analysis")):
     t = ROOT / f"tables/{tag}.md"
     if t.exists():
         L += [f"## {title} — tables/{tag}.md (verbatim)\n", t.read_text(), ""]

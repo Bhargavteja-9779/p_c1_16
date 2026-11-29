@@ -1,15 +1,15 @@
-# Global Holm across all pre-registered confirmatory tests (m = 33; sensitivity analysis, D43; revised D44: one-sided p in the pre-registered direction)
+# Global Holm across all pre-registered confirmatory tests (m = 36; sensitivity analysis, D43; revised D44: one-sided p in the pre-registered direction)
 
 | test | plan | estimate | p (one-sided, raw) | p (Holm, global) | survives 0.05 |
 |---|---|---|---|---|---|
 | H1_lgbm_hour | v2 (E6) | 0.0264 | 0.0090 | 0.1800 | no |
-| H1_lr_hour | v2 (E6) | 0.0633 | 0.0003 | 0.0083 | yes |
+| H1_lr_hour | v2 (E6) | 0.0633 | 0.0003 | 0.0090 | yes |
 | H2_reduction | v2 (E6) | n/a | 0.0050 | 0.1100 | no |
-| H4_age_lgbm | v3 | 0.0579 | 0.0003 | 0.0083 | yes |
-| H4_age_lr | v3 | 0.0906 | 0.0003 | 0.0083 | yes |
-| H4_route_lr | v3 | 0.0808 | 0.0003 | 0.0083 | yes |
-| H6_matched_lr | v3 | 0.0619 | 0.0003 | 0.0083 | yes |
-| H4_route_lgbm | v3 | 0.0234 | 0.0010 | 0.0240 | yes |
+| H4_age_lgbm | v3 | 0.0579 | 0.0003 | 0.0090 | yes |
+| H4_age_lr | v3 | 0.0906 | 0.0003 | 0.0090 | yes |
+| H4_route_lr | v3 | 0.0808 | 0.0003 | 0.0090 | yes |
+| H6_matched_lr | v3 | 0.0619 | 0.0003 | 0.0090 | yes |
+| H4_route_lgbm | v3 | 0.0234 | 0.0010 | 0.0250 | yes |
 | H6_matched_lgbm | v3 | 0.0230 | 0.0160 | 0.3040 | no |
 | H5_Dall_minus_Dvitals | v3 | 0.0176 | 0.0295 | 0.5015 | no |
 | H7_route_enet_lr | v4 | 0.0537 | 0.0075 | 0.1575 | no |
@@ -21,10 +21,10 @@
 | H9b_AB_lgbm_all | v6 (plan_v8) | -0.0031 | 0.9090 | 1.0000 | no |
 | H9b_AM_lgbm_all | v6 (plan_v8) | -0.0016 | 0.8200 | 1.0000 | no |
 | H9b_BM_lgbm_all | v6 (plan_v8) | 0.0026 | 0.0520 | 0.7800 | no |
-| H9_lr_all | v6 (plan_v8) | 0.0159 | 0.0003 | 0.0083 | yes |
+| H9_lr_all | v6 (plan_v8) | 0.0159 | 0.0003 | 0.0090 | yes |
 | H9b_AB_lr_all | v6 (plan_v8) | 0.0127 | 0.0030 | 0.0690 | no |
 | H9b_AM_lr_all | v6 (plan_v8) | 0.0055 | 0.0445 | 0.7120 | no |
-| H9b_BM_lr_all | v6 (plan_v8) | 0.0296 | 0.0003 | 0.0083 | yes |
+| H9b_BM_lr_all | v6 (plan_v8) | 0.0296 | 0.0003 | 0.0090 | yes |
 | H12_T1 | v7 (plan_v9) | -0.0122 | 0.9820 | 1.0000 | no |
 | H13_phys_T1 | v7 (plan_v9) | 0.0055 | 0.0805 | 1.0000 | no |
 | H13_rand_T1 | v7 (plan_v9) | 0.0026 | 0.1925 | 1.0000 | no |
@@ -32,6 +32,9 @@
 | H13_phys_T2 | v7 (plan_v9) | -0.0004 | 0.6950 | 1.0000 | no |
 | H13_rand_T2 | v7 (plan_v9) | -0.0014 | 0.9900 | 1.0000 | no |
 | H15_lgbm | v10 | 0.0187 | 0.0620 | 0.8680 | no |
-| H16_lgbm | v10 | 0.0668 | 0.0003 | 0.0083 | yes |
-| H15_lr | v10 | 0.0593 | 0.0005 | 0.0125 | yes |
+| H16_lgbm | v10 | 0.0668 | 0.0003 | 0.0090 | yes |
+| H15_lr | v10 | 0.0593 | 0.0005 | 0.0135 | yes |
 | H16_lr | v10 | 0.0062 | 0.4015 | 1.0000 | no |
+| H17 | v11 | 0.0626 | 0.0003 | 0.0090 | yes |
+| H18_lgbm | v11 | 0.0373 | 0.0005 | 0.0135 | yes |
+| H18_lr | v11 | 0.0440 | 0.0025 | 0.0600 | no |

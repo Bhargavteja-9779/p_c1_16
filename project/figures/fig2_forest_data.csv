@@ -9,6 +9,9 @@ Hourly sepsis: size-matched training (H6),LightGBM,0.022967273419518736,0.001868
 Hourly sepsis: size-matched training (H6),Logistic regression,0.061888456417235005,0.030313591670929525,0.09453993707750204,v3_confirm.json
 Hourly sepsis: pre-onset hours only (H15),LightGBM,0.018684057908311513,-0.005265432908597596,0.04207987551282999,v10_confirm.json
 Hourly sepsis: pre-onset hours only (H15),Logistic regression,0.059265968207796615,0.02492754969445098,0.09280549382596964,v10_confirm.json
+Hourly sepsis: LR with encoding repairs (H17),Logistic regression,0.06257780786926517,0.02897332259807324,0.09649540018331326,v11_confirm.json
+Hourly sepsis: widened tuning grids (H18),LightGBM,0.03733839751453957,0.01683811994060418,0.06040678196919415,v11_confirm.json
+Hourly sepsis: widened tuning grids (H18),Logistic regression,0.04404299997694566,0.013063129387604212,0.07657308961665057,v11_confirm.json
 Static 12-h sepsis: unit control (H7),LightGBM,0.022673756229827785,-0.021356729596058513,0.0679201216030572,v4_confirm.json
 Static 12-h sepsis: unit control (H7),Logistic regression,0.025478270674034048,-0.031607603105029296,0.08101803232497114,v4_confirm.json
 Static 12-h sepsis: route control (H7),LightGBM,0.032065702083831055,-0.0005693928153956521,0.06412828417993358,v4_confirm.json
