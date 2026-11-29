@@ -1,9 +1,1 @@
-{
- "cycle": 3,
- "phase": "CYCLE3_RUN",
- "step": "session 6: queue relaunched (E12 rest, E13/E14, v7 explore)",
- "status": "RUNNING",
- "pivots": 0,
- "last_action": "fresh container rebuilt; launched 2 workers",
- "updated": "2026-11-28"
-}
+{"cycle": 4, "phase": "CYCLE4_RUN", "step": "plan_v11 explore running; manuscript revision for round 1", "status": "RUNNING", "pivots": 0, "last_action": "review round 1 triaged; v10 done; v11 launched", "updated": "2026-11-29"}

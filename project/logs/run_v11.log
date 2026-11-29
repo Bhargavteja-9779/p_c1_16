@@ -1,0 +1,2 @@
+E15_lrharm__lr__harm__A_MICU__s0__val rc=0 {"A_MICU": 0.723, "A_SICU": 0.751, "B_MICU": 0.641, "B_SICU": 0.691} {'C': 0.01, 'val_auroc': 0.7226981201741272} 11.1 s 
+E16_grid__lgbm__none__A_MICU__s0__val rc=0 {"A_MICU": 0.782, "A_SICU": 0.796, "B_MICU": 0.76, "B_SICU": 0.777} {'num_leaves': 7, 'best_iter': 120, 'val_auroc': 0.7819219474912724} 35.8 s 
