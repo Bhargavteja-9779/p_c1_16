@@ -7,7 +7,7 @@ as they were in the plans. Revision 2 (D44, after reviewer R1): (a) stored p-val
 each is converted to a ONE-SIDED p in the pre-registered direction (p/2 if the estimate is in that direction,
 else 1 - p/2), so a significant result in the wrong direction no longer "survives"; (b) only the H8 primary
 specification is kept (its three sensitivity specifications were never a Holm family); (c) the four plan_v10 tests
-and the three plan_v11 tests are added. H2 (a ratio with no sign hypothesis on the estimate stored here) keeps its stored p.
+and the three plan_v11 and five plan_v12 tests are added. H2 (a ratio with no sign hypothesis on the estimate stored here) keeps its stored p.
 Writes results/analysis/global_holm.json and tables/global_holm.md."""
 import json
 from pathlib import Path
@@ -38,6 +38,10 @@ v11 = R / "results/analysis/v11_confirm.json"
 if v11.exists():
     for k, v in json.loads(v11.read_text())["tests"].items():
         rows.append((k, "v11", v["D"]["estimate"], v["D"]["p_boot"]))
+v12 = R / "results/analysis/v12_confirm.json"
+if v12.exists():
+    for k, v in json.loads(v12.read_text())["tests"].items():
+        d = v["D"] if "D" in v else v; rows.append((k, "v12", d["estimate"], d["p_boot"]))
 def one_sided(e, p):
     if e is None: return p
     return p / 2 if e > 0 else 1 - p / 2

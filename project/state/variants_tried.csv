@@ -365,3 +365,13 @@ v11e_H18_lr,4,2026-11-29,"LR widened grid {1e-4..1}, D, exploration",E16_grid_lr
 v11c_H17,4,2026-11-29,"LR with encoding repairs (harm), D, confirmation",E15_lrharm,test,D,0.0626,confirmed (Holm 0.0015),tables/v11_confirm.md; journal 025
 v11c_H18_lgbm,4,2026-11-29,"LightGBM widened grid, D, confirmation",E16_grid_lgbm,test,D,0.0373,confirmed (Holm 0.002),tables/v11_confirm.md
 v11c_H18_lr,4,2026-11-29,"LR widened grid, D, confirmation",E16_grid_lr,test,D,0.0440,confirmed (Holm 0.005),tables/v11_confirm.md
+v12e_H19,5,2026-11-29,"LR D with train+test double bootstrap (20 train resamples), exploration",E17_lrboot,val,D,0.0562,not supported (explore; Holm 0.100),tables/v12_explore.md
+v12e_H20,5,2026-11-29,"spline-additive logistic model D, exploration",E18_spline,val,D,0.0279,supported (explore),tables/v12_explore.md
+v12e_H21,5,2026-11-29,"LR quantile-scaled per hospital D, exploration",E19_lrqnorm,val,D,0.0622,supported (explore),tables/v12_explore.md
+v12e_H22_lgbm,5,2026-11-29,"sensitivity W-X at 5% source alert rate, LightGBM, exploration",v12__H22_lgbm,val,dsens,0.0561,supported (explore),tables/v12_explore.md
+v12e_H22_lr,5,2026-11-29,"sensitivity W-X at 5% source alert rate, LR, exploration",v12__H22_lr,val,dsens,-0.0563,wrong direction (explore),tables/v12_explore.md
+v12c_H19,5,2026-11-29,"LR D with train+test double bootstrap (50 train resamples), confirmation",E17_lrboot,test,D,0.0565,confirmed (Holm 0.040),tables/v12_confirm.md; journal 026
+v12c_H20,5,2026-11-29,"spline-additive logistic model D, confirmation",E18_spline,test,D,0.0319,confirmed (Holm 0.024),tables/v12_confirm.md
+v12c_H21,5,2026-11-29,"LR quantile-scaled per hospital D, confirmation",E19_lrqnorm,test,D,0.0709,confirmed (Holm 0.0025),tables/v12_confirm.md
+v12c_H22_lgbm,5,2026-11-29,"sensitivity W-X at 5% source alert rate, LightGBM, confirmation",v12__H22_lgbm,test,dsens,0.0312,not confirmed (Holm 0.068),tables/v12_confirm.md
+v12c_H22_lr,5,2026-11-29,"sensitivity W-X at 5% source alert rate, LR, confirmation",v12__H22_lr,test,dsens,-0.0584,rejected: significant in wrong direction (site sources fire ~2x alerts),tables/v12_confirm.md

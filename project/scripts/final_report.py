@@ -68,7 +68,8 @@ if G4:
 for tag, title in (("v4_confirm", "Static 12-h sepsis task (H7), confirmation"), ("v5_confirm", "Dose-response control (H8), confirmation"),
                    ("v6_confirm", "Hypotension × 3 databases (H9–H10), confirmation"), ("v7_confirm", "SPRU few-label updating (H12–H14), confirmation"),
                    ("v10_confirm", "Label censoring and operating metrics (H15–H16), confirmation"), ("v11_confirm", "LR encoding repairs and widened grids (H17–H18), confirmation"),
-                   ("global_holm", "Study-wide Holm sensitivity analysis")):
+                   ("v12_confirm", "Training bootstrap, spline model, quantile scaling, fixed alert rate (H19–H22), confirmation"),
+                   ("descriptives", "Cohort descriptives"), ("global_holm", "Study-wide Holm sensitivity analysis")):
     t = ROOT / f"tables/{tag}.md"
     if t.exists():
         L += [f"## {title} — tables/{tag}.md (verbatim)\n", t.read_text(), ""]

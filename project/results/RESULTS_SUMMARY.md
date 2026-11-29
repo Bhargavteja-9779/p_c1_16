@@ -269,54 +269,130 @@ Chosen hyper-parameters (per training cell × seed):
 - H18_lr: 0.001, 0.001, 0.001, 0.01
 
 
+## Training bootstrap, spline model, quantile scaling, fixed alert rate (H19–H22), confirmation — tables/v12_confirm.md (verbatim)
+
+# plan_v12 confirm (test, nboot 2000)
+
+| test | estimate [95% CI] | p (boot) | p (Holm) | note |
+|---|---|---|---|---|
+| H19 | 0.0565 [0.0183, 0.0983] | 0.0200 | 0.0400 | LR, train+test double bootstrap (50 training resamples) |
+| H20 | 0.0319 [0.0094, 0.0551] | 0.0060 | 0.0240 | spline-additive logistic model |
+| H21 | 0.0709 [0.0403, 0.1009] | 0.0005 | 0.0025 | LR, per-hospital quantile-scaled features |
+| H22_lgbm | 0.0312 [-0.0022, 0.0642] | 0.0680 | 0.0680 | sensitivity W − X at 5% alert rate, LightGBM; W 0.3518, X 0.3206 |
+| H22_lr | -0.0584 [-0.1007, -0.0154] | 0.0100 | 0.0300 | sensitivity W − X at 5% alert rate, LR; W 0.2777, X 0.3361 |
+
+Descriptive:
+
+| quantity | estimate [95% CI] | W | X |
+|---|---|---|---|
+| ppv_lgbm | 0.0182 [0.0085, 0.0324] | 0.0997 | 0.0815 |
+| alerts_per_100h_lgbm | -0.1798 [-0.7206, 0.3774] | 6.0954 | 6.2752 |
+| interaction_lgbm | 0.0169 [-0.0060, 0.0412] | nan | nan |
+| ppv_lr | 0.0268 [0.0148, 0.0424] | 0.0850 | 0.0582 |
+| alerts_per_100h_lr | -5.4217 [-6.1568, -4.7135] | 5.6937 | 11.1154 |
+| interaction_lr | 0.0458 [0.0043, 0.0861] | nan | nan |
+
+H19 CI from training resampling only (no test resampling): [0.0316, 0.0934]
+
+
+## Cohort descriptives — tables/descriptives.md (verbatim)
+
+# Cohort descriptives (scripts/descriptives.py; PhysioNet 2019, task T1)
+
+## Flow
+
+| hospital | stays | ICU unit known (analysed) | unit unknown (excluded) | of which septic |
+|---|---|---|---|---|
+| A | 20336 | 10814 | 9522 | 992 |
+| B | 20000 | 13905 | 6095 | 324 |
+
+## Characteristics by cell (all splits)
+
+| cell | patients train/val/test | septic train/val/test | age median [IQR] | female % | hours of data, median | septic % |
+|---|---|---|---|---|---|---|
+| A_MICU | 3218/1070/1056 | 349/112/115 | 62 [48, 75] | 49.5 | 39 | 10.8 |
+| A_SICU | 3276/1106/1088 | 129/45/48 | 67 [58, 76] | 33.7 | 37 | 4.1 |
+| B_MICU | 4101/1422/1400 | 222/93/75 | 63 [50, 74] | 46.8 | 38 | 5.6 |
+| B_SICU | 4240/1358/1384 | 266/77/85 | 63 [52, 72] | 40.3 | 39 | 6.1 |
+
+## Hourly missingness (% of hours with no value), by cell
+
+| cell | Lactate | WBC | Creatinine | MAP | Temp | HR |
+|---|---|---|---|---|---|---|
+| A_MICU | 97.7 | 93.5 | 93.3 | 14.6 | 73.6 | 9.7 |
+| A_SICU | 95.5 | 91.7 | 93.4 | 4.4 | 49.7 | 3.6 |
+| B_MICU | 99.2 | 94.9 | 94.3 | 13.1 | 73.6 | 9.3 |
+| B_SICU | 96.0 | 94.0 | 94.1 | 10.4 | 50.9 | 9.0 |
+
+## Hour-level AUPRC on test (E6, mean over seeds), by source role
+
+| model | target | local | W (other unit, same hospital) | X (same unit, other hospital) |
+|---|---|---|---|---|
+| lgbm | A_MICU | 0.1263 | 0.0954 | 0.0716 |
+| lgbm | A_SICU | 0.0976 | 0.0806 | 0.0669 |
+| lgbm | B_MICU | 0.0618 | 0.0644 | 0.0568 |
+| lgbm | B_SICU | 0.1119 | 0.0884 | 0.0596 |
+| lgbm | mean | 0.0994 | 0.0822 | 0.0637 |
+| lr | A_MICU | 0.1327 | 0.1099 | 0.0699 |
+| lr | A_SICU | 0.0835 | 0.0570 | 0.0497 |
+| lr | B_MICU | 0.0511 | 0.0403 | 0.0326 |
+| lr | B_SICU | 0.0740 | 0.0758 | 0.0628 |
+| lr | mean | 0.0853 | 0.0708 | 0.0538 |
+
+
 ## Study-wide Holm sensitivity analysis — tables/global_holm.md (verbatim)
 
-# Global Holm across all pre-registered confirmatory tests (m = 36; sensitivity analysis, D43; revised D44: one-sided p in the pre-registered direction)
+# Global Holm across all pre-registered confirmatory tests (m = 41; sensitivity analysis, D43; revised D44: one-sided p in the pre-registered direction)
 
 | test | plan | estimate | p (one-sided, raw) | p (Holm, global) | survives 0.05 |
 |---|---|---|---|---|---|
-| H1_lgbm_hour | v2 (E6) | 0.0264 | 0.0090 | 0.1800 | no |
-| H1_lr_hour | v2 (E6) | 0.0633 | 0.0003 | 0.0090 | yes |
-| H2_reduction | v2 (E6) | n/a | 0.0050 | 0.1100 | no |
-| H4_age_lgbm | v3 | 0.0579 | 0.0003 | 0.0090 | yes |
-| H4_age_lr | v3 | 0.0906 | 0.0003 | 0.0090 | yes |
-| H4_route_lr | v3 | 0.0808 | 0.0003 | 0.0090 | yes |
-| H6_matched_lr | v3 | 0.0619 | 0.0003 | 0.0090 | yes |
-| H4_route_lgbm | v3 | 0.0234 | 0.0010 | 0.0250 | yes |
-| H6_matched_lgbm | v3 | 0.0230 | 0.0160 | 0.3040 | no |
-| H5_Dall_minus_Dvitals | v3 | 0.0176 | 0.0295 | 0.5015 | no |
-| H7_route_enet_lr | v4 | 0.0537 | 0.0075 | 0.1575 | no |
-| H7_route_lgbm | v4 | 0.0321 | 0.0265 | 0.4770 | no |
+| H1_lgbm_hour | v2 (E6) | 0.0264 | 0.0090 | 0.2070 | no |
+| H1_lr_hour | v2 (E6) | 0.0633 | 0.0003 | 0.0103 | yes |
+| H2_reduction | v2 (E6) | n/a | 0.0050 | 0.1250 | no |
+| H4_age_lgbm | v3 | 0.0579 | 0.0003 | 0.0103 | yes |
+| H4_age_lr | v3 | 0.0906 | 0.0003 | 0.0103 | yes |
+| H4_route_lr | v3 | 0.0808 | 0.0003 | 0.0103 | yes |
+| H6_matched_lr | v3 | 0.0619 | 0.0003 | 0.0103 | yes |
+| H4_route_lgbm | v3 | 0.0234 | 0.0010 | 0.0290 | yes |
+| H6_matched_lgbm | v3 | 0.0230 | 0.0160 | 0.3360 | no |
+| H5_Dall_minus_Dvitals | v3 | 0.0176 | 0.0295 | 0.5605 | no |
+| H7_route_enet_lr | v4 | 0.0537 | 0.0075 | 0.1800 | no |
+| H7_route_lgbm | v4 | 0.0321 | 0.0265 | 0.5300 | no |
 | H7_unit_lgbm | v4 | 0.0227 | 0.1625 | 1.0000 | no |
 | H7_unit_enet_lr | v4 | 0.0255 | 0.1900 | 1.0000 | no |
 | H8_kl_ols | v5 (plan_v8) | -0.1523 | 0.9970 | 1.0000 | no |
 | H9_lgbm_all | v6 (plan_v8) | -0.0007 | 0.7050 | 1.0000 | no |
 | H9b_AB_lgbm_all | v6 (plan_v8) | -0.0031 | 0.9090 | 1.0000 | no |
 | H9b_AM_lgbm_all | v6 (plan_v8) | -0.0016 | 0.8200 | 1.0000 | no |
-| H9b_BM_lgbm_all | v6 (plan_v8) | 0.0026 | 0.0520 | 0.7800 | no |
-| H9_lr_all | v6 (plan_v8) | 0.0159 | 0.0003 | 0.0090 | yes |
-| H9b_AB_lr_all | v6 (plan_v8) | 0.0127 | 0.0030 | 0.0690 | no |
-| H9b_AM_lr_all | v6 (plan_v8) | 0.0055 | 0.0445 | 0.7120 | no |
-| H9b_BM_lr_all | v6 (plan_v8) | 0.0296 | 0.0003 | 0.0090 | yes |
+| H9b_BM_lgbm_all | v6 (plan_v8) | 0.0026 | 0.0520 | 0.8320 | no |
+| H9_lr_all | v6 (plan_v8) | 0.0159 | 0.0003 | 0.0103 | yes |
+| H9b_AB_lr_all | v6 (plan_v8) | 0.0127 | 0.0030 | 0.0810 | no |
+| H9b_AM_lr_all | v6 (plan_v8) | 0.0055 | 0.0445 | 0.7565 | no |
+| H9b_BM_lr_all | v6 (plan_v8) | 0.0296 | 0.0003 | 0.0103 | yes |
 | H12_T1 | v7 (plan_v9) | -0.0122 | 0.9820 | 1.0000 | no |
 | H13_phys_T1 | v7 (plan_v9) | 0.0055 | 0.0805 | 1.0000 | no |
 | H13_rand_T1 | v7 (plan_v9) | 0.0026 | 0.1925 | 1.0000 | no |
 | H12_T2 | v7 (plan_v9) | -0.0065 | 0.9998 | 1.0000 | no |
 | H13_phys_T2 | v7 (plan_v9) | -0.0004 | 0.6950 | 1.0000 | no |
 | H13_rand_T2 | v7 (plan_v9) | -0.0014 | 0.9900 | 1.0000 | no |
-| H15_lgbm | v10 | 0.0187 | 0.0620 | 0.8680 | no |
-| H16_lgbm | v10 | 0.0668 | 0.0003 | 0.0090 | yes |
-| H15_lr | v10 | 0.0593 | 0.0005 | 0.0135 | yes |
+| H15_lgbm | v10 | 0.0187 | 0.0620 | 0.9300 | no |
+| H16_lgbm | v10 | 0.0668 | 0.0003 | 0.0103 | yes |
+| H15_lr | v10 | 0.0593 | 0.0005 | 0.0155 | yes |
 | H16_lr | v10 | 0.0062 | 0.4015 | 1.0000 | no |
-| H17 | v11 | 0.0626 | 0.0003 | 0.0090 | yes |
-| H18_lgbm | v11 | 0.0373 | 0.0005 | 0.0135 | yes |
-| H18_lr | v11 | 0.0440 | 0.0025 | 0.0600 | no |
+| H17 | v11 | 0.0626 | 0.0003 | 0.0103 | yes |
+| H18_lgbm | v11 | 0.0373 | 0.0005 | 0.0155 | yes |
+| H18_lr | v11 | 0.0440 | 0.0025 | 0.0700 | no |
+| H19 | v12 | 0.0565 | 0.0100 | 0.2200 | no |
+| H20 | v12 | 0.0319 | 0.0030 | 0.0810 | no |
+| H21 | v12 | 0.0709 | 0.0003 | 0.0103 | yes |
+| H22_lgbm | v12 | 0.0312 | 0.0340 | 0.6120 | no |
+| H22_lr | v12 | -0.0584 | 0.9950 | 1.0000 | no |
 
 
 ## Leakage check (G8): PASS — results/leakage_check.json
 
 ## Compute
-Global 10.58 h of 120 h; per cycle: c1 1.21 h, c2 2.27 h, c3 6.72 h, c4 0.38 h (state/budget.json)
+Global 11.68 h of 120 h; per cycle: c1 1.21 h, c2 2.27 h, c3 6.72 h, c4 0.38 h, c5 1.10 h (state/budget.json)
 
 ## Gates, novelty score, limitations
 See HANDOFF.md (gate table) and state/novelty_ledger.json (scores); limitations in journal/ENTRIES.
