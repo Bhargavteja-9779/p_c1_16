@@ -507,46 +507,57 @@ We set out to explain why sepsis early-warning models lose discrimination at a n
 
 ## References
 
-Only works whose DOI or arXiv identifier appears in the project's literature files or novelty ledger are listed. Details marked "title to be verified" were not recorded in those files.
+References were generated from Crossref and arXiv metadata for each identifier (scripts/format_refs.py). Preprints are marked.
 
-1. Reyna MA, et al. Early prediction of sepsis from clinical data: the PhysioNet/Computing in Cardiology Challenge 2019. Critical Care Medicine. 2020. doi:10.1097/ccm.0000000000004145
-2. When missingness identifies the hospital: bidirectional external validation of prediction and explanation transport in sepsis AI. Preprints.org. 2026. doi:10.20944/preprints202610.1449.v1
-3. Allyn J, Oliver M, Cerveau R, et al. Multi-source data integration through pooling and transfer learning improves generalizability and specialization of deep learning models for ICU mortality and length of stay prediction: a four-database external validation study. Critical Care. 2026. doi:10.1186/s13054-026-06034-5
-4. Guan C, Gong A, Zhao Y, et al. Interpretable machine learning model for new-onset atrial fibrillation prediction in critically ill patients. Critical Care. 2024. doi:10.1186/s13054-024-05138-0
-5. Lim L, Gim U, Cho K, et al. Real-time machine learning model to predict short-term mortality in critically ill patients: development and international validation. Critical Care. 2024. doi:10.1186/s13054-024-04866-7
-6. Chiang DH, Jiang Z, Tian C, et al. Development and validation of a dynamic early warning system with time-varying machine learning models. Critical Care. 2025. doi:10.1186/s13054-025-05553-x
-7. Vergouwe Y, et al. Case-mix-corrected benchmark for external validation (title to be verified). American Journal of Epidemiology. 2010. doi:10.1093/aje/kwq223
-8. Debray TPA, et al. A new framework to enhance the interpretation of external validation studies of clinical prediction models. Journal of Clinical Epidemiology. 2014. doi:10.1016/j.jclinepi.2014.06.018
-9. Propensity-based standardization to enhance the validation and interpretation of prediction model discrimination for a target population. Statistics in Medicine. 2023. doi:10.1002/sim.9817
-10. Diagnosing model performance under distribution shift (DISDE). Operations Research. 2025. doi:10.1287/opre.2023.0217
-11. "Why did the model fail?": attributing model performance changes to distribution shifts. ICML. 2023. arXiv:2210.10769
-12. Nonparametric aggregate and variable-level decomposition of performance gaps (title to be verified). 2024. arXiv:2402.14254
-13. The impact of multi-institution datasets on the generalizability of machine learning prediction models in the ICU. Critical Care Medicine. 2024. doi:10.1097/ccm.0000000000006359
-14. Generalization in clinical prediction models: the blessing and curse of measurement indicator variables. Critical Care Explorations. 2021. doi:10.1097/cce.0000000000000453
-15. Why do probabilistic clinical models fail to transport between sites. npj Digital Medicine. 2024. doi:10.1038/s41746-024-01037-4
-16. Observation-process features are associated with larger domain shift in sepsis mortality prediction: a cross-database evaluation using MIMIC-IV and eICU-CRD. medRxiv. 2026. doi:10.64898/2026.04.05.26350209
-17. Evaluation of domain generalization and adaptation on improving model robustness to temporal dataset shift in clinical medicine. Scientific Reports. 2022. doi:10.1038/s41598-022-06484-1
-18. An empirical framework for domain generalization in clinical settings. ACM CHIL. 2021. doi:10.1145/3450439.3451878
-19. Domain generalization and adaptation in intensive care with anchor regression. RSS Data Science and Artificial Intelligence. 2026. doi:10.1093/rssdat/udag001
-20. Average thresholded confidence (ATC) for predicting out-of-distribution performance (title to be verified). 2022. arXiv:2201.04234
-21. Label-free estimation of clinically relevant performance metrics under distribution shifts. 2025. arXiv:2507.22776
-22. Extensive benchmarking of a method that estimates external model performance from limited statistical characteristics. npj Digital Medicine. 2025. doi:10.1038/s41746-024-01414-z
-23. Prediction-powered inference. 2023. arXiv:2301.09633
-24. Active testing: sample-efficient model evaluation. 2021. arXiv:2103.05331
-25. Active surrogate estimators: an active learning approach to label-efficient model evaluation. 2022. arXiv:2202.06881
-26. Evaluating deep learning sepsis prediction models in ICUs under distribution shift: a multi-centre retrospective cohort study. npj Digital Medicine. 2026. doi:10.1038/s41746-026-02364-4
-27. Transferability and interpretability of the sepsis prediction models in the intensive care unit. BMC Medical Informatics and Decision Making. 2022. doi:10.1186/s12911-022-02090-3
-28. A review of statistical updating methods for clinical prediction models. Statistical Methods in Medical Research. 2016. doi:10.1177/0962280215626466
-29. Methodological guidance for the evaluation and updating of clinical prediction models: a systematic review. BMC Medical Research Methodology. 2022. doi:10.1186/s12874-022-01801-8
-30. Missingness-aware conformal prediction under cross-hospital distribution shift. 2026. arXiv:2609.30781
-31. Failing loudly: an empirical study of methods for detecting dataset shift. NeurIPS. 2019. arXiv:1810.11953
-32. Benchmarking distribution shift in tabular data with TableShift. NeurIPS Datasets and Benchmarks. 2023. doi:10.52202/075280-2324
-33. Retrospective evaluation of transportability and uncertainty in ICU mortality prediction across MIMIC-IV and eICU. Research Square. 2026. doi:10.21203/rs.3.rs-11173088/v1
-34. Biases in electronic health record data due to processes within the healthcare system: retrospective observational study. BMJ. 2018. doi:10.1136/bmj.k1479
-35. Domain generalization under sampling pattern shifts in irregular time series. 2026. arXiv:2609.33279
-36. Transportability of bacterial infection prediction models for critically ill patients. JAMIA. 2023. doi:10.1093/jamia/ocad174
-37. A transfer learning approach to correct the temporal performance drift of clinical prediction models: retrospective cohort study. JMIR Medical Informatics. 2022. doi:10.2196/38053
-38. Prediction of survival outcomes under clinical presence shift: a joint neural network architecture. 2025. arXiv:2508.05472
-39. Imputation and missing indicators for handling missing data in the development and deployment of clinical prediction models: a simulation study. Statistical Methods in Medical Research. 2023. doi:10.1177/09622802231165001
-40. Robust prediction under missingness shifts. 2024. arXiv:2406.16484
-41. Domain adaptation under missingness shift. 2022. arXiv:2211.02093
+1. Reyna MA, Josef CS, Jeter R, et al. Early Prediction of Sepsis From Clinical Data: The PhysioNet/Computing in Cardiology Challenge 2019. Critical Care Medicine. 2020;48(2):210-217. doi:10.1097/ccm.0000000000004145
+2. Aaron SA, Abir SH, Newaz A, et al. When Missingness Identifies the Hospital: Bidirectional External Validation of Prediction and Explanation Transport in Sepsis AI. Preprints.org [preprint]. 2026. doi:10.20944/preprints202610.1449.v1
+3. Allyn J, Oliver M, Cerveau R, et al. Multi-source data integration through pooling and transfer learning improves generalizability and specialization of deep learning models for ICU mortality and length of stay prediction: a four-database external validation study. Crit Care. 2026;30(1):364. doi:10.1186/s13054-026-06034-5
+4. Guan C, Gong A, Zhao Y, et al. Interpretable machine learning model for new-onset atrial fibrillation prediction in critically ill patients: a multi-center study. Crit Care. 2024;28(1):349. doi:10.1186/s13054-024-05138-0
+5. Lim L, Gim U, Cho K, et al. Real-time machine learning model to predict short-term mortality in critically ill patients: development and international validation. Crit Care. 2024;28(1):76. doi:10.1186/s13054-024-04866-7
+6. Chiang DH, Jiang Z, Tian C, et al. Development and validation of a dynamic early warning system with time-varying machine learning models for predicting hemodynamic instability in critical care: a multicohort study. Crit Care. 2025;29(1):318. doi:10.1186/s13054-025-05553-x
+7. Vergouwe Y, Moons KGM, Steyerberg EW. External Validity of Risk Models: Use of Benchmark Values to Disentangle a Case-Mix Effect From Incorrect Coefficients. American Journal of Epidemiology. 2010;172(8):971-980. doi:10.1093/aje/kwq223
+8. Debray TPA, Vergouwe Y, Koffijberg H, et al. A new framework to enhance the interpretation of external validation studies of clinical prediction models. Journal of Clinical Epidemiology. 2015;68(3):279-289. doi:10.1016/j.jclinepi.2014.06.018
+9. de Jong VMT, Hoogland J, Moons KGM, et al. Propensity-based standardization to enhance the validation and interpretation of prediction model discrimination for a target population. Statistics in Medicine. 2023;42(19):3508-3528. doi:10.1002/sim.9817
+10. Cai T, Namkoong H, Yadlowsky S. Diagnosing Model Performance Under Distribution Shift. Operations Research. 2026;74(2):898-916. doi:10.1287/opre.2023.0217
+11. Zhang H, Singh H, Ghassemi M, et al. "Why did the Model Fail?": Attributing Model Performance Changes to Distribution Shifts. arXiv [preprint]. 2022. arXiv:2210.10769
+12. Feng J, Singh H, Xia F, et al. A hierarchical decomposition for explaining ML performance discrepancies. arXiv [preprint]. 2024. arXiv:2402.14254
+13. Rockenschaub P, Hilbert A, Kossen T, et al. The Impact of Multi-Institution Datasets on the Generalizability of Machine Learning Prediction Models in the ICU. Critical Care Medicine. 2024;52(11):1710-1721. doi:10.1097/ccm.0000000000006359
+14. Futoma J, Simons M, Doshi-Velez F, et al. Generalization in Clinical Prediction Models: The Blessing and Curse of Measurement Indicator Variables. Critical Care Explorations. 2021;3(7):e0453. doi:10.1097/cce.0000000000000453
+15. Lasko TA, Strobl EV, Stead WW. Why do probabilistic clinical models fail to transport between sites. npj Digit. Med. 2024;7(1):53. doi:10.1038/s41746-024-01037-4
+16. Yamamoto R, Wu F, Sprehe LK, et al. Observation-process features are associated with larger domain shift in sepsis mortality prediction: a cross-database evaluation using MIMIC-IV and eICU-CRD. medRxiv [preprint]. 2026. doi:10.64898/2026.04.05.26350209
+17. Guo LL, Pfohl SR, Fries J, et al. Evaluation of domain generalization and adaptation on improving model robustness to temporal dataset shift in clinical medicine. Sci Rep. 2022;12(1):2726. doi:10.1038/s41598-022-06484-1
+18. Zhang H, Dullerud N, Seyyed-Kalantari L, et al. An empirical framework for domain generalization in clinical settings. Proceedings of the Conference on Health, Inference, and Learning. 2021:279-290. doi:10.1145/3450439.3451878
+19. Londschien M, Burger M, Rätsch G, et al. Domain generalization and adaptation in intensive care with anchor regression. RSS: Data Science and Artificial Intelligence. 2026;2(1):udag001. doi:10.1093/rssdat/udag001
+20. Garg S, Balakrishnan S, Lipton ZC, et al. Leveraging Unlabeled Data to Predict Out-of-Distribution Performance. arXiv [preprint]. 2022. arXiv:2201.04234
+21. Flühmann T, Bissoto A, Hoang T, et al. Label-free estimation of clinically relevant performance metrics under distribution shifts. arXiv [preprint]. 2025. arXiv:2507.22776
+22. El-Hay T, Reps JM, Yanover C. Extensive benchmarking of a method that estimates external model performance from limited statistical characteristics. npj Digit. Med. 2025;8(1):59. doi:10.1038/s41746-024-01414-z
+23. Angelopoulos AN, Bates S, Fannjiang C, et al. Prediction-Powered Inference. arXiv [preprint]. 2023. arXiv:2301.09633
+24. Kossen J, Farquhar S, Gal Y, et al. Active Testing: Sample-Efficient Model Evaluation. arXiv [preprint]. 2021. arXiv:2103.05331
+25. Kossen J, Farquhar S, Gal Y, et al. Active Surrogate Estimators: An Active Learning Approach to Label-Efficient Model Evaluation. arXiv [preprint]. 2022. arXiv:2202.06881
+26. Tranchellini F, Farag Y, Jutzeler C, et al. Evaluating deep learning sepsis prediction models in ICUs under distribution shift: a multi-centre retrospective cohort study. npj Digit. Med. 2026;9(1):306. doi:10.1038/s41746-026-02364-4
+27. Chen Q, Li R, Lin C, et al. Transferability and interpretability of the sepsis prediction models in the intensive care unit. BMC Med Inform Decis Mak. 2022;22(1):343. doi:10.1186/s12911-022-02090-3
+28. Su TL, Jaki T, Hickey GL, et al. A review of statistical updating methods for clinical prediction models. Stat Methods Med Res. 2018;27(1):185-197. doi:10.1177/0962280215626466
+29. Binuya MAE, Engelhardt EG, Schats W, et al. Methodological guidance for the evaluation and updating of clinical prediction models: a systematic review. BMC Med Res Methodol. 2022;22(1):316. doi:10.1186/s12874-022-01801-8
+30. You L, Ou D, Shi H, et al. Missingness-Aware Conformal Prediction Under Cross-Hospital Distribution Shift. arXiv [preprint]. 2026. arXiv:2609.30781
+31. Rabanser S, Günnemann S, Lipton ZC. Failing Loudly: An Empirical Study of Methods for Detecting Dataset Shift. arXiv [preprint]. 2018. arXiv:1810.11953
+32. Gardner J, Popovic Z, Schmidt L. Benchmarking Distribution Shift in Tabular Data with TableShift. Advances in Neural Information Processing Systems 36. 2023:53385-53432. doi:10.52202/075280-2324
+33. Yu T. Retrospective evaluation of transportability and uncertainty in ICU mortality prediction across MIMIC-IV and eICU. Research Square [preprint]. 2026. doi:10.21203/rs.3.rs-11173088/v1
+34. Agniel D, Kohane IS, Weber GM. Biases in electronic health record data due to processes within the healthcare system: retrospective observational study. BMJ. 2018:k1479. doi:10.1136/bmj.k1479
+35. Kim C, Lee J, Lee K, et al. Domain Generalization under Sampling Pattern Shifts in Irregular Time Series. arXiv [preprint]. 2026. arXiv:2609.33279
+36. Eickelberg G, Sanchez-Pinto LN, Kline AS, et al. Transportability of bacterial infection prediction models for critically ill patients. Journal of the American Medical Informatics Association. 2023;31(1):98-108. doi:10.1093/jamia/ocad174
+37. Zhang X, Xue Y, Su X, et al. A Transfer Learning Approach to Correct the Temporal Performance Drift of Clinical Prediction Models: Retrospective Cohort Study. JMIR Med Inform. 2022;10(11):e38053. doi:10.2196/38053
+38. Jeanselme V, Martin G, Sperrin M, et al. Prediction of Survival Outcomes under Clinical Presence Shift: A Joint Neural Network Architecture. arXiv [preprint]. 2025. arXiv:2508.05472
+39. Sisk R, Sperrin M, Peek N, et al. Imputation and missing indicators for handling missing data in the development and deployment of clinical prediction models: A simulation study. Stat Methods Med Res. 2023;32(8):1461-1477. doi:10.1177/09622802231165001
+40. Rockenschaub P, Xian Z, Zamanian A, et al. Robust prediction under missingness shifts. arXiv [preprint]. 2024. arXiv:2406.16484
+41. Zhou H, Balakrishnan S, Lipton ZC. Domain Adaptation under Missingness Shift. arXiv [preprint]. 2022. arXiv:2211.02093
+42. Wiens J, Guttag J, Horvitz E. A study in transfer learning: leveraging data from multiple hospitals to enhance hospital-specific predictions. Journal of the American Medical Informatics Association. 2014;21(4):699-706. doi:10.1136/amiajnl-2013-002162
+43. Yang J, Soltan AAS, Clifton DA. Machine learning generalizability across healthcare settings: insights from multi-site COVID-19 screening. npj Digit. Med. 2022;5(1):69. doi:10.1038/s41746-022-00614-9
+44. Moor M, Bennett N, Plečko D, et al. Predicting sepsis using deep learning across international sites: a retrospective development and validation study. eClinicalMedicine. 2023;62:102124. doi:10.1016/j.eclinm.2023.102124
+45. Janssen KJM, Moons KGM, Kalkman CJ, et al. Updating methods improved the performance of a clinical prediction model in new patients. Journal of Clinical Epidemiology. 2008;61(1):76-86. doi:10.1016/j.jclinepi.2007.04.018
+46. Singh H, Mhasawade V, Chunara R. Generalizability challenges of mortality risk prediction models: A retrospective analysis on a multi-center database. PLOS Digit Health. 2022;1(4):e0000023. doi:10.1371/journal.pdig.0000023
+47. Austin PC, van Klaveren D, Vergouwe Y, et al. Geographic and temporal validity of prediction models: different approaches were useful to examine model performance. Journal of Clinical Epidemiology. 2016;79:76-85. doi:10.1016/j.jclinepi.2016.05.007
+48. Nieboer D, van der Ploeg T, Steyerberg EW. Assessing Discriminative Performance at External Validation of Clinical Prediction Models. PLoS ONE. 2016;11(2):e0148820. doi:10.1371/journal.pone.0148820
+49. Pfeiffer RM, Chen Y, Gail MH, et al. Accommodating population differences when validating risk prediction models. Statistics in Medicine. 2022;41(24):4756-4780. doi:10.1002/sim.9447
+50. Gong JJ, Naumann T, Szolovits P, et al. Predicting Clinical Outcomes Across Changing Electronic Health Record Systems. Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. 2017:1497-1505. doi:10.1145/3097983.3098064
+51. Van Calster B, McLernon DJ, van Smeden M, et al. Calibration: the Achilles heel of predictive analytics. BMC Med. 2019;17(1):230. doi:10.1186/s12916-019-1466-7
+52. Saeed M, Villarroel M, Reisner AT, et al. Multiparameter Intelligent Monitoring in Intensive Care II: A public-access intensive care unit database*. Critical Care Medicine. 2011;39(5):952-960. doi:10.1097/CCM.0b013e31820a92c6

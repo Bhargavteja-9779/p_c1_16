@@ -1,0 +1,17 @@
+contrast,model,D,ci_lo,ci_hi,source_file
+"Hourly sepsis: ICU unit control (primary, H1)",LightGBM,0.026428734687743316,0.0049501013141668,0.04945928366653998,E6_confirm_test.json
+"Hourly sepsis: ICU unit control (primary, H1)",Logistic regression,0.0633121354914074,0.03056878418070961,0.09844498040627017,E6_confirm_test.json
+Hourly sepsis: age-band control (H4),LightGBM,0.05794359694801954,0.04544006722315666,0.07219675755566468,v3_confirm.json
+Hourly sepsis: age-band control (H4),Logistic regression,0.09058466215689162,0.06871008590144986,0.11273553172281316,v3_confirm.json
+Hourly sepsis: admission-route control (H4),LightGBM,0.023387013370106097,0.008215327184633784,0.03840946623713103,v3_confirm.json
+Hourly sepsis: admission-route control (H4),Logistic regression,0.08080281181682747,0.055914918628009014,0.10699533756650952,v3_confirm.json
+Hourly sepsis: size-matched training (H6),LightGBM,0.022967273419518736,0.0018680926719175262,0.04466410033487976,v3_confirm.json
+Hourly sepsis: size-matched training (H6),Logistic regression,0.061888456417235005,0.030313591670929525,0.09453993707750204,v3_confirm.json
+Hourly sepsis: pre-onset hours only (H15),LightGBM,0.018684057908311513,-0.005265432908597596,0.04207987551282999,v10_confirm.json
+Hourly sepsis: pre-onset hours only (H15),Logistic regression,0.059265968207796615,0.02492754969445098,0.09280549382596964,v10_confirm.json
+Static 12-h sepsis: unit control (H7),LightGBM,0.022673756229827785,-0.021356729596058513,0.0679201216030572,v4_confirm.json
+Static 12-h sepsis: unit control (H7),Logistic regression,0.025478270674034048,-0.031607603105029296,0.08101803232497114,v4_confirm.json
+Static 12-h sepsis: route control (H7),LightGBM,0.032065702083831055,-0.0005693928153956521,0.06412828417993358,v4_confirm.json
+Static 12-h sepsis: route control (H7),Logistic regression,0.05371375530497623,0.010134611988206026,0.09795498202681736,v4_confirm.json
+"Hypotension, 3 databases: unit control (H9)",LightGBM,-0.0007260957455103948,-0.0033609049576281617,0.002013326823146449,v6_confirm.json
+"Hypotension, 3 databases: unit control (H9)",Logistic regression,0.015915466573157344,0.011056846122428049,0.02071039669360246,v6_confirm.json
