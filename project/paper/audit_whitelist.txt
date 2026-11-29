@@ -41,3 +41,4 @@
 1065 | page number in reference list (Wong 2021, JAMA Intern Med 181:1065-1070; metadata from reviewer R2 round 1, to be verified with scripts/format_refs.py)
 5668 | article number of Song et al. Nat Commun 2020;11(1):5668 (Crossref metadata; reference list)
 632014 | postal PIN code of Vellore (author affiliation)
+361 | volume in reference list (Agniel 2018, BMJ 361:k1479; bibliographic citation of the article)

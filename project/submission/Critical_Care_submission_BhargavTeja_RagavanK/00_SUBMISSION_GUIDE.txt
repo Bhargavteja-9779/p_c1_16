@@ -10,6 +10,7 @@ Authors:       P. N. Bhargav Teja (first author)
                School of Computer Science and Engineering, Vellore Institute of Technology,
                Vellore 632014, Tamil Nadu, India
 Corresponding e-mail: ragavan.k@vit.ac.in
+First-author e-mail:  bhargavteja.pn2023@vitstudent.ac.in
 
 Keywords:      sepsis; early warning; external validation; transportability; dataset shift;
                calibration; machine learning; PhysioNet
