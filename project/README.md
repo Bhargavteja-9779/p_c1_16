@@ -1,9 +1,9 @@
-# Site vs population components of ICU early-warning transport loss
+# Hospital change vs within-hospital population change in ICU early-warning transport loss (two-hospital case study)
 
 The code, plans, results and research diary for one study. It asks two questions:
 
-- **Site vs population:** when an ICU early-warning model moves to another hospital, how much of the performance loss is due to the **site**, and how much to the different **patient population**?
-- **Few-label repair:** can a hospital repair the site component with a few local labels (SPRU)?
+- **Hospital vs population change:** does moving an ICU early-warning model to another hospital cost more discrimination than moving it to another ICU unit (or age band, or admission route) of the same hospital? The contrast D cannot separate a hospital effect from the larger size of between-hospital shift on these data.
+- **Few-label repair:** can a hospital repair the loss with a few local labels by updating only practice features (SPRU)? (Negative result.)
 
 The design crosses hospital (site) with ICU unit (MICU/SICU). The tasks and data are:
 
@@ -13,7 +13,7 @@ The design crosses hospital (site) with ICU unit (MICU/SICU). The tasks and data
 Everything runs on a CPU (4 cores, 15 GB RAM).
 
 - Status and next steps: `HANDOFF.md`
-- Pre-registered plans: `experiments/plan_v*.yaml` (never edited after jobs started; `CURRENT_PLAN` points to the active one)
+- Analysis plans: `experiments/plan_v*.yaml` (version-controlled, never edited after jobs started; only plan_v2's primary analysis was specified before any test result; v3–v12 are secondary analyses specified afterwards; the job runner's `CURRENT_PLAN` covers plans up to v9, plans v10–v12 run via `scripts/analyze_v10.py`, `run_v11.py`, `run_v12.py`)
 - Decisions: `state/decisions.md`
 - Every variant tried: `state/variants_tried.csv`
 - Research diary: `journal/ENTRIES/`
@@ -58,7 +58,9 @@ These read the committed prediction files, so no re-training is needed. Each fro
 | LR with encoding repairs, widened grids (H17–H18) | `python3 scripts/run_v11.py --phase explore\|confirm && python3 scripts/analyze_v11.py --phase explore\|confirm` |
 | Study-wide Holm sensitivity | `python3 scripts/global_holm.py` |
 | Figures 1–2 | `python3 scripts/make_figures.py` |
-| References (Crossref/arXiv) | `python3 scripts/format_refs.py ids.txt` |
+| References (Crossref/arXiv) | `python3 scripts/format_refs.py ids.txt` (ids.txt: one `doi:…` or `arXiv:…` per line) |
+| Training bootstrap, spline LR, quantile LR, fixed alert rate (H19–H22) | `python3 scripts/run_v12.py --phase explore\|confirm && python3 scripts/analyze_v12.py --phase explore\|confirm` |
+| Cohort descriptives (Table S14) | `python3 scripts/descriptives.py` |
 | Results summary | `python3 scripts/final_report.py` |
 | Leakage check (G8) | `python3 scripts/leakage_check.py` |
 | Integrity audit (G11) | `python3 scripts/audit_numbers.py` |
