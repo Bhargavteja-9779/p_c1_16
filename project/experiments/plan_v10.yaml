@@ -1,0 +1,31 @@
+# plan_v10 — ANALYSIS-ONLY plan (no new model fits). Written 2026-11-29 after round-1 review (review/round_1_R2.md, R3.md,
+# review/blind_score_cycle3.json) and BEFORE running scripts/analyze_v10.py on any data. Not referenced by CURRENT_PLAN
+# (run_all.py has no jobs to run). Uses the committed hourly predictions of E1_explore (val, seeds 0-2) and E6_confirm (test,
+# seeds 100-104), fixes = none, LightGBM and LR.
+version: 10
+kind: analysis_only
+motivation:
+  - "R3-4: hour-level AUROC pools pre-onset (early-warning) hours with post-onset hours; is D robust to censoring?"
+  - "R3-8 / R2-9 / blind reviewer: translate D into clinical operating metrics (sensitivity, PPV, alert rate, calibration)."
+hypotheses:
+  H15:
+    statement: "Site excess D (= AUROC_t(unit source) - AUROC_t(site source), mean over 4 target cells and seeds) > 0 when each
+      septic patient's rows are censored after the 6th positive hour (PhysioNet 2019 labels start 6 h before clinical onset, so
+      this keeps the pre-onset early-warning window only)."
+    test: "patient-cluster bootstrap within target cell, two-sided, per model (lgbm, lr)"
+  H16:
+    statement: "At a threshold fixed on the source model's own cell (80% hour-level sensitivity on its own evaluation split),
+      sensitivity in the target cell is lower when the source is the other hospital (same unit) than when it is the other unit
+      (same hospital): D_sens = sens(unit source) - sens(site source) > 0."
+    test: "same bootstrap, per model"
+  multiplicity: "Holm over the 4 tests {H15_lgbm, H15_lr, H16_lgbm, H16_lr}"
+descriptive:
+  - "PPV, alerts per 100 patient-hours, Brier score, calibration-in-the-large (mean p - mean y), calibration slope
+    (point estimate only), for unit vs site source; contrasts with bootstrap CIs (no test)"
+  - "number of rows/positives removed by censoring"
+phases:
+  explore: {experiment: E1_explore, split: val, seeds: [0, 1, 2], nboot: 500}
+  confirm: {experiment: E6_confirm, split: test, seeds: [100, 101, 102, 103, 104], nboot: 2000}
+rules:
+  - "scripts/analyze_v10.py is frozen after the explore run and before the confirm run (commit hash recorded in decisions.md)."
+  - "Confirm is run regardless of the explore outcome."
