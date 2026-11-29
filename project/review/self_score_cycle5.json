@@ -1,0 +1,3 @@
+{"cycle": 5, "date": "2026-11-29", "scorer": "lead (self), written BEFORE the cycle-5 blind re-score",
+ "differentiation": 3, "mechanism": 1, "evidence": 4, "breadth": 2, "significance": 2, "total": 12,
+ "rationale": "Cycle 5 answered round-2 evidence requests (training-patient bootstrap, spline-additive and quantile-scaled LR all confirm D > 0; fixed-alert-rate operating point mixed; LR interaction non-zero). Evidence robustness improved but construct (site vs shift size), mechanism and breadth unchanged; claims narrowed to a two-hospital case study."}
