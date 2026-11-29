@@ -20,8 +20,8 @@
 9,196 | cycle-3 compute seconds, state/budget.json per_cycle 9195.8
 240 | exploration rows in state/variants_tried.csv (row count)
 716 | completed queued jobs in state/queue.json at drafting time (count of status=done)
-186 | hospitals in eICU-CRD demo, journal 013 / plan_v3 header (dataset description)
-220 | approximate deaths in eICU-CRD demo, journal 013 / plan_v3 header (dataset description)
+# (removed 2026-11-29: 186 hospitals was wrong; PhysioNet says 20 hospitals — journal 028)
+# (removed 2026-11-29: unverified death count — journal 028)
 1,296 | total jobs in state/queue.json under plan_v9, all status=done (count)
 971 | page number in reference list (Vergouwe 2010, Am J Epidemiol 172:971-980; Crossref metadata)
 4756 | page number in reference list (Pfeiffer 2022, Stat Med 41:4756-4780; Crossref metadata)
