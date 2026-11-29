@@ -1,11 +1,12 @@
 {
-  "unit": "compute seconds (CPU; no GPU available on this machine)",
-  "per_cycle": {
-    "1": 4363.119889259338,
-    "2": 8154.763934373856,
-    "3": 24203.57133769989
-  },
-  "global_seconds": 36721.455161333084,
-  "cycle_ceiling_h": 15,
-  "global_ceiling_h": 120
+ "unit": "compute seconds (CPU; no GPU available on this machine)",
+ "per_cycle": {
+  "1": 4363.119889259338,
+  "2": 8154.763934373856,
+  "3": 24203.57133769989,
+  "4": 522.992422580719
+ },
+ "global_seconds": 37244.4475839138,
+ "cycle_ceiling_h": 15,
+ "global_ceiling_h": 120
 }
