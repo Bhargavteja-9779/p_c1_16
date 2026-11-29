@@ -19,6 +19,7 @@ Reference numbers refer to the reference list of the main article. "Exploration"
 - S11 Pre-onset censoring and operating metrics: details
 - S12 Study-wide Holm correction
 - S13 Verification against published numbers
+- S14 Cohort flow, characteristics, missingness and AUPRC
 
 ---
 

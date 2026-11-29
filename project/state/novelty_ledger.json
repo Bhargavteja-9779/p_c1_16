@@ -25622,6 +25622,89 @@
     "suggestion": "dose-response: many within-hospital partitions, gap vs domain AUC, test site gap as outlier"
    },
    "notes": "H4 confirmed for 3 control factors; process features localise the site excess descriptively (H5 contrast Holm 0.064); one dataset."
+  },
+  {
+   "cycle": 3,
+   "date": "2026-11-29",
+   "differentiation": 3,
+   "mechanism": 2,
+   "evidence": 4,
+   "breadth": 3,
+   "significance": 3,
+   "total": 15,
+   "blind_reviewer": {
+    "differentiation": 3,
+    "mechanism": 1,
+    "evidence": 3,
+    "breadth": 2,
+    "significance": 2,
+    "total": 11,
+    "major_concerns": [
+     "Construct validity of 'site' remains unresolved and the paper's own control made it worse: every within-hospital control is a much smaller shift (domain AUC 0.49-0.97, KL <= 8.4) than any cross-hospital shift (domain AUC >= 0.9993, KL 20-23). The pre-registered dose-response test (H8) failed on test data, with the primary residual significant in the WRONG direction (-0.152 [-1.621, -0.051]), and H8b failed. The headline D therefore cannot be told apart from 'a bigger shift costs more', and part of the hospital shift is known data-encoding artefact.",
+     "Only two hospitals carry the confirmed sepsis result. The patient-cluster bootstrap ignores between-hospital variance, so the CIs describe this one A/B pair, not hospitals in general. With 4 target cells, D is an average of 4 numbers drawn from one pair of hospitals.",
+     "The design matches 'same unit type' across hospitals, but MICU/SICU labels may not mean the same thing at BIDMC and Emory. Table 3b has cells where the other-site/other-unit (XX) source beats the other-site/same-unit (X) source (LR A_MICU: XX 0.696 vs X 0.627; LR B_MICU: XX 0.718 vs X 0.648). That pattern weakens the assumption that the unit factor is comparable across sites, and it inflates D for LR.",
+     "No mechanism test was confirmed: H5 (all minus vitals-only D) Holm p = 0.064; H9c null; the H13 practice-vs-physiology and practice-vs-random restrictions did not replicate on test; H8 failed. The 'measurement practice carries the site component' story rests only on descriptive feature-group estimates (process-only D = 0.046) and on prior work.",
+     "The effect is fragile across conditions: static 12-h sepsis task 0/4; LightGBM size-matched H6 failed under Holm; LightGBM shows no site excess on hypotension across three databases. Per-cell LightGBM D is small (0.016-0.036 AUROC), and the confirmed effect (0.026) is about 40% smaller than in exploration (0.043).",
+     "H2 'passed' its pre-registered test but is an artefact: the fixes degraded within-hospital transfer. The authors acknowledge this, but it shows the pre-registered estimands were not well chosen.",
+     "Several secondary contributions (label-free AUROC estimators failing under near-zero overlap; few-label AUROC being imprecise; pooled retraining as a strong baseline) are expected from known theory and prior work, so they add little novelty.",
+     "Closest qualitative precedent (Crit Care Explor 2021, doi:10.1097/cce.0000000000000453) already showed practice-driven features transfer within a hospital but not across hospitals. The novelty here is formalising a 2x2 contrast, which is a modest methodological step. The contrast itself is a simple difference of AUROCs, not a new estimator with identification guarantees.",
+     "Protocol and reporting problems: the variant ledger was backfilled after the fact; there is a split defect in B_MICU training between exploration and confirmation; Holm correction is per plan, not across roughly 9 plans of tests; and the manuscript has stale text (Section 4.1 calls T2 'exploration so far'; Section 8.4 says H8/H9/H12-14 are exploration results 'expected to change on confirmation'; it says 'plans v2-v8' in places although v9 exists). Calibration and clinical utility were not analysed."
+    ],
+    "what_would_raise_score": [
+     "Replicate the crossed design on a genuinely multi-hospital database with unit-type labels (eICU-CRD full version: hundreds of hospitals with unit type; or MIMIC-IV + eICU + HiRID/AmsterdamUMCdb/SICdb). Use a hierarchical / hospital-level random-effects model so that between-hospital variance enters the CI.",
+     "Build within-hospital controls whose shift size overlaps the cross-hospital range, or cross-hospital pairs with small shift. For example, compare eICU hospital pairs from the same health system or with similar charting software against within-hospital partitions of matched domain AUC, then test the site excess at matched shift size instead of by extrapolation.",
+     "Remove the encoding confound: harmonise variable resolution and units (round both sites to a common charting resolution, common unit conversion), re-run H1, and report how much of D survives at a matched domain-classifier AUC.",
+     "A pre-registered, adequately powered mechanism test: e.g., intervene on measurement process (simulate swapping the target site's measurement-timing pattern onto source data via resampling/thinning) and test whether D moves. Or test the task-practice-dependence hypothesis across >= 3 tasks with differing label practice-dependence (sepsis, hypotension, AKI by creatinine, vasopressor initiation).",
+     "Validate the unit-type matching assumption: show that MICU-to-MICU cross-site populations are more similar (domain AUC, case-mix summaries) than MICU-to-SICU cross-site ones, and report how often XX beats X.",
+     "Report calibration-in-the-large, calibration slope and alert burden at fixed sensitivity for W vs X transfers, so that the AUROC difference is translated into clinical consequences.",
+     "Apply a single multiplicity correction across all confirmatory families, and clean the stale exploration language from the manuscript."
+    ],
+    "one_paragraph_justification": "The study is carefully run and unusually honest: hypotheses were pre-registered, analysis code was frozen, confirmation used a held-out test split with five fresh seeds, a 2000-resample patient-cluster bootstrap and Holm correction, and failures are reported prominently. The key numbers in the manuscript match the result files. On these strengths, evidence earns a 3 rather than a 2. However, the confirmed core finding is narrow. On one task and one pair of US academic hospitals, cross-hospital transfer costs 0.026 (LightGBM) or 0.063 (LR) more AUROC than within-hospital unit transfer, and analogous results hold with age band and admission route as controls. The study's own most important control, the dose-response test, failed, with its primary statistic significant in the opposite direction. Cross-hospital shifts are far larger than any within-hospital shift, so the result cannot be separated from 'larger shift, larger loss', and some of the hospital shift is known encoding artefact. Uncertainty from the choice of hospitals is ignored. Every mechanism test failed or did not replicate (H5, H9c, H8, H13), so mechanism scores 1. Replication across conditions is weak: the static sepsis task failed 0/4, LightGBM showed no site excess on the three-database hypotension task, and LightGBM size-matched training failed. Breadth is therefore 2, counting only hourly sepsis on 2 hospitals plus LR-only hypotension. The complete 2x2 hospital x unit crossing is a real but modest formalisation of a qualitative result already shown in Crit Care Explor 2021 (differentiation 3). The practical recommendation ('validate locally with labels; pooled retraining is a strong baseline') is already standard advice. The negative results (unlabelled fixes, label-free estimators, SPRU) are useful but unsurprising (significance 2). As a Q1 submission (Critical Care / npj Digital Medicine), this reads as a rigorous but small-scale, two-site analysis whose central causal interpretation remains unresolved: total 11/25.",
+    "agreement": "difference 4 > 3; lower score (11) reported"
+   },
+   "reported_total": 11
+  },
+  {
+   "cycle": 4,
+   "date": "2026-11-29",
+   "differentiation": 3,
+   "mechanism": 1,
+   "evidence": 4,
+   "breadth": 2,
+   "significance": 2,
+   "total": 12,
+   "blind_reviewer": {
+    "differentiation": 3,
+    "mechanism": 1,
+    "evidence": 3,
+    "breadth": 2,
+    "significance": 2,
+    "total": 11,
+    "major_concerns": [
+     "The contrast D is not identified as a hospital effect: every cross-hospital pair has domain AUC >= 0.9993 versus 0.49-0.97 within hospitals, and the pre-specified dose-response control (H8) failed and is acknowledged as uninterpretable (bounded KL-type scale, pseudo-replication, extrapolation, uninformative H8b). The headline therefore reduces to 'a much larger shift costs more AUROC', which is close to expected.",
+     "Only two hospital systems (n = 2 at the level of inference); between-hospital variance cannot be estimated and the bootstrap resamples only target evaluation patients, ignoring training-set variability. LR seeds are identical (not replicates); LightGBM seeds vary only subsampling.",
+     "The primary LightGBM result is fragile: it fails study-wide Holm (0.180), fails pre-onset censoring (0.019, CI includes 0), fails size-matched training, and shrank from 0.043 (validation) to 0.026 (test). Most robust evidence comes from L2-logistic regression, a weaker model whose larger cross-hospital loss may partly reflect miscalibration/intercept shift (CITL 0.016 vs 0.003) rather than a discrimination-relevant hospital effect; widened-grid LR D also fails study-wide correction.",
+     "Mechanism tests are essentially all negative: H5 (feature-group contrast) not confirmed; H2 passed only as an artefact (D shrank because within-hospital AUROC fell, X-source AUROC unchanged); SPRU (H12-H13) worse than baselines; hypotension H9c null. Per-cell LR results are non-additive (XX > X in both MICU targets), unexplained.",
+     "Breadth is limited: the static 12-hour task replicated 0/4; the hypotension task replicated only for LR, LightGBM showed no transport loss at all, and site M shares an institution (BIDMC) with hospital A, so only A-B and B-M are cross-institution pairs (A-B fails study-wide Holm).",
+     "Prospective specification is internal only: plans were committed to the authors' own repository within a ~5-day window, not publicly registered; plan_v1 has no evidence of preceding exploration; H2 was rewritten after exploration; study-wide Holm is post hoc and was revised from two- to one-sided after review; the variant ledger was backfilled; the B_MICU training set differs slightly between exploration and confirmation.",
+     "Heavy selection: ~45% of hospital A stays (and 30% of B) excluded for missing unit indicator, differentially by hospital; this may itself create or inflate the site contrast. Admission-route control uses a model feature; age-band control is near-vacuous (within-hospital gap 0.003-0.004).",
+     "Internal inconsistency: the Limitations bullet states cohort flow, per-cell characteristics and missingness are 'not reported here', yet Methods cites Supplementary Table S14 and S14 reports them. Supplement contents list omits S14.",
+     "The practical conclusion (validate imported models locally, check calibration and alert burden) is already standard guidance; label-free estimation failure under zero overlap and the superiority of pooling are acknowledged replications of known results.",
+     "Primary endpoint (hour-level AUROC over all patient-hours, including post-onset hours of a truncated challenge label) is not the clinically relevant early-warning quantity; the pre-onset analysis weakens LightGBM's result."
+    ],
+    "what_would_raise_score": [
+     "Replicate the crossed hospital x unit design across many hospitals with unit labels (eICU-CRD full, MIMIC-IV + eICU, AmsterdamUMCdb/HiRID via ricu) so between-hospital variance and a random-effects estimate of D can be obtained.",
+     "Construct within-hospital shifts of comparable magnitude (e.g., EHR system change, temporal eras, or matched-shift partitions) or overlap-restricted subsamples to separate a hospital effect from shift magnitude; or use a properly calibrated unbounded shift measure with hospital-level clustering.",
+     "Account for training variability (repeated resampling of training patients / nested bootstrap) and replace floored percentile-bootstrap p-values with an analytic clustered test (e.g., DeLong with cluster adjustment).",
+     "Use a clinically aligned primary endpoint (pre-onset window, patient-level time-to-alert, utility score) and stronger, better-tuned models (unrestricted LightGBM grid, sequence models) to check whether the excess persists beyond LR.",
+     "Provide a confirmed mechanism: e.g., label-generation/charting-frequency analysis, conditional-shift tests showing which p(Y|X) components differ, or recalibration-only experiments showing how much of LR's excess is intercept/slope shift.",
+     "Analyse the effect of excluding stays without unit indicators (e.g., sensitivity with imputed unit or comparison of excluded vs included cohorts).",
+     "Public pre-registration (OSF) of any new confirmatory analyses and correction of the S14/Limitations inconsistency."
+    ],
+    "one_paragraph_justification": "The crossed hospital x ICU-unit contrast appears not to have been formally estimated before (closest work, Futoma et al. 2021, reports the qualitative within- vs across-hospital pattern in an incomplete 3-cell layout), and the study is transparently executed with held-out test confirmation, Holm correction, a study-wide sensitivity correction, many pre-specified robustness checks, and candid reporting of negatives; the reported numbers match tables/E6_confirm_test_transport.md, v10/v11 confirm tables and global_holm.md. However, with only two hospital systems the design cannot separate a hospital effect from the much larger shift magnitude (the dose-response control failed and is uninterpretable), so the core claim reduces to an expected result. The effect is robust only for logistic regression, whose excess may largely be calibration/intercept shift; the LightGBM excess fails study-wide correction, pre-onset censoring and size matching. Every mechanism test (feature-group contrast, unlabelled fixes, SPRU, H9c) failed or was an artefact, the static task replicated 0/4, and the hypotension replication holds only for LR with a non-independent third database. Pre-specification is repository-internal over a few days with documented deviations, and the bootstrap ignores training and hospital-level variance. The practical message (evaluate imported models locally) is already standard. For Critical Care or npj Digital Medicine this is a careful but incremental methods note: total 11/25.",
+    "agreement": "within 3 points; lower score (11) reported"
+   },
+   "reported_total": 11
   }
  ]
 }

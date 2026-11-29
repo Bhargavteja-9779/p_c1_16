@@ -308,7 +308,7 @@ A model that transfers acceptably between units of its developing hospital can s
 - **Tuning grids.** LightGBM's widened-grid optimum often sat at the new lower edge.
 - **Admission-route control.** Admission route is defined by a variable that is also a model feature.
 - **Outcome label.** The challenge label is derived from data that depend on local practice, the data are several years old, and the label may not match current Sepsis-3 operationalisations. The primary hour-level AUROC includes post-onset hours. The pre-onset analysis addresses this, and LightGBM's excess did not survive it.
-- **Unreported descriptive data.** Stays without a unit indicator were excluded, which may select differently in each hospital. Exclusion counts per hospital, patient characteristics per cell and missingness by variable and hospital are not reported here.
+- **Selective exclusion.** Stays without a unit indicator were excluded: 9,522 of 20,336 in hospital A and 6,095 of 20,000 in hospital B (Supplementary Table S14). The exclusion is larger in A and may select the analysed cohorts differently by hospital, which could inflate or deflate the site contrast; we did not test a sensitivity analysis with imputed units.
 - **Model coverage.** Only two model classes were studied. Deep sequence models were not tested, and subgroup performance by sex or age was not assessed.
 
 ---
