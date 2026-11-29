@@ -2580,3 +2580,74 @@
 [2026-11-29T01:42:27+00:00] started v7c__T2__M_MICU__M_SICU__s103__test (pid 7255, attempt 1)
 [2026-11-29T01:42:32+00:00] done v7c__T2__M_MICU__B_MICU__s103__test
 [2026-11-29T01:42:32+00:00] started v7c__T2__M_SICU__A_MICU__s103__test (pid 7263, attempt 1)
+[2026-11-29T01:44:17+00:00] done v7c__T2__M_MICU__M_SICU__s103__test
+[2026-11-29T01:44:17+00:00] done v7c__T2__M_SICU__A_MICU__s103__test
+[2026-11-29T01:44:17+00:00] started v7c__T2__M_SICU__A_SICU__s103__test (pid 7534, attempt 1)
+[2026-11-29T01:44:17+00:00] started v7c__T2__M_SICU__B_MICU__s103__test (pid 7535, attempt 1)
+[2026-11-29T01:45:32+00:00] done v7c__T2__M_SICU__A_SICU__s103__test
+[2026-11-29T01:45:32+00:00] started v7c__T2__M_SICU__B_SICU__s103__test (pid 7561, attempt 1)
+[2026-11-29T01:45:37+00:00] done v7c__T2__M_SICU__B_MICU__s103__test
+[2026-11-29T01:45:37+00:00] started v7c__T2__M_SICU__M_MICU__s103__test (pid 7569, attempt 1)
+[2026-11-29T01:46:52+00:00] done v7c__T2__M_SICU__B_SICU__s103__test
+[2026-11-29T01:46:52+00:00] started v7c__T2__A_MICU__A_SICU__s104__test (pid 7594, attempt 1)
+[2026-11-29T01:46:57+00:00] done v7c__T2__M_SICU__M_MICU__s103__test
+[2026-11-29T01:46:57+00:00] started v7c__T2__A_MICU__B_MICU__s104__test (pid 7602, attempt 1)
+[2026-11-29T01:47:47+00:00] done v7c__T2__A_MICU__A_SICU__s104__test
+[2026-11-29T01:47:47+00:00] done v7c__T2__A_MICU__B_MICU__s104__test
+[2026-11-29T01:47:47+00:00] started v7c__T2__A_MICU__B_SICU__s104__test (pid 7620, attempt 1)
+[2026-11-29T01:47:47+00:00] started v7c__T2__A_MICU__M_MICU__s104__test (pid 7621, attempt 1)
+[2026-11-29T01:48:37+00:00] done v7c__T2__A_MICU__B_SICU__s104__test
+[2026-11-29T01:48:37+00:00] done v7c__T2__A_MICU__M_MICU__s104__test
+[2026-11-29T01:48:38+00:00] started v7c__T2__A_MICU__M_SICU__s104__test (pid 7643, attempt 1)
+[2026-11-29T01:48:38+00:00] started v7c__T2__A_SICU__A_MICU__s104__test (pid 7644, attempt 1)
+[2026-11-29T01:49:23+00:00] done v7c__T2__A_MICU__M_SICU__s104__test
+[2026-11-29T01:49:23+00:00] started v7c__T2__A_SICU__B_MICU__s104__test (pid 7670, attempt 1)
+[2026-11-29T01:49:28+00:00] done v7c__T2__A_SICU__A_MICU__s104__test
+[2026-11-29T01:49:28+00:00] started v7c__T2__A_SICU__B_SICU__s104__test (pid 7680, attempt 1)
+[2026-11-29T01:50:08+00:00] done v7c__T2__A_SICU__B_MICU__s104__test
+[2026-11-29T01:50:08+00:00] started v7c__T2__A_SICU__M_MICU__s104__test (pid 7693, attempt 1)
+[2026-11-29T01:50:13+00:00] done v7c__T2__A_SICU__B_SICU__s104__test
+[2026-11-29T01:50:13+00:00] started v7c__T2__A_SICU__M_SICU__s104__test (pid 7706, attempt 1)
+[2026-11-29T01:50:58+00:00] done v7c__T2__A_SICU__M_MICU__s104__test
+[2026-11-29T01:50:58+00:00] done v7c__T2__A_SICU__M_SICU__s104__test
+[2026-11-29T01:50:58+00:00] started v7c__T2__B_MICU__A_MICU__s104__test (pid 7723, attempt 1)
+[2026-11-29T01:50:58+00:00] started v7c__T2__B_MICU__A_SICU__s104__test (pid 7724, attempt 1)
+[2026-11-29T01:51:53+00:00] done v7c__T2__B_MICU__A_MICU__s104__test
+[2026-11-29T01:51:53+00:00] done v7c__T2__B_MICU__A_SICU__s104__test
+[2026-11-29T01:51:53+00:00] started v7c__T2__B_MICU__B_SICU__s104__test (pid 7750, attempt 1)
+[2026-11-29T01:51:53+00:00] started v7c__T2__B_MICU__M_MICU__s104__test (pid 7751, attempt 1)
+[2026-11-29T01:52:38+00:00] done v7c__T2__B_MICU__M_MICU__s104__test
+[2026-11-29T01:52:38+00:00] started v7c__T2__B_MICU__M_SICU__s104__test (pid 7773, attempt 1)
+[2026-11-29T01:52:43+00:00] done v7c__T2__B_MICU__B_SICU__s104__test
+[2026-11-29T01:52:43+00:00] started v7c__T2__B_SICU__A_MICU__s104__test (pid 7787, attempt 1)
+[2026-11-29T01:53:28+00:00] done v7c__T2__B_MICU__M_SICU__s104__test
+[2026-11-29T01:53:28+00:00] started v7c__T2__B_SICU__A_SICU__s104__test (pid 7803, attempt 1)
+[2026-11-29T01:53:43+00:00] done v7c__T2__B_SICU__A_MICU__s104__test
+[2026-11-29T01:53:43+00:00] started v7c__T2__B_SICU__B_MICU__s104__test (pid 7816, attempt 1)
+[2026-11-29T01:54:23+00:00] done v7c__T2__B_SICU__A_SICU__s104__test
+[2026-11-29T01:54:23+00:00] started v7c__T2__B_SICU__M_MICU__s104__test (pid 7830, attempt 1)
+[2026-11-29T01:54:38+00:00] done v7c__T2__B_SICU__B_MICU__s104__test
+[2026-11-29T01:54:38+00:00] started v7c__T2__B_SICU__M_SICU__s104__test (pid 7838, attempt 1)
+[2026-11-29T01:55:23+00:00] done v7c__T2__B_SICU__M_MICU__s104__test
+[2026-11-29T01:55:23+00:00] started v7c__T2__M_MICU__A_MICU__s104__test (pid 7857, attempt 1)
+[2026-11-29T01:55:33+00:00] done v7c__T2__B_SICU__M_SICU__s104__test
+[2026-11-29T01:55:33+00:00] started v7c__T2__M_MICU__A_SICU__s104__test (pid 7865, attempt 1)
+[2026-11-29T01:56:59+00:00] done v7c__T2__M_MICU__A_MICU__s104__test
+[2026-11-29T01:56:59+00:00] started v7c__T2__M_MICU__B_MICU__s104__test (pid 7890, attempt 1)
+[2026-11-29T01:57:04+00:00] done v7c__T2__M_MICU__A_SICU__s104__test
+[2026-11-29T01:57:04+00:00] started v7c__T2__M_MICU__B_SICU__s104__test (pid 7898, attempt 1)
+[2026-11-29T01:58:14+00:00] done v7c__T2__M_MICU__B_MICU__s104__test
+[2026-11-29T01:58:14+00:00] started v7c__T2__M_MICU__M_SICU__s104__test (pid 7923, attempt 1)
+[2026-11-29T01:58:19+00:00] done v7c__T2__M_MICU__B_SICU__s104__test
+[2026-11-29T01:58:19+00:00] started v7c__T2__M_SICU__A_MICU__s104__test (pid 7931, attempt 1)
+[2026-11-29T01:59:29+00:00] done v7c__T2__M_MICU__M_SICU__s104__test
+[2026-11-29T01:59:29+00:00] started v7c__T2__M_SICU__A_SICU__s104__test (pid 7952, attempt 1)
+[2026-11-29T01:59:39+00:00] done v7c__T2__M_SICU__A_MICU__s104__test
+[2026-11-29T01:59:39+00:00] started v7c__T2__M_SICU__B_MICU__s104__test (pid 7960, attempt 1)
+[2026-11-29T02:00:39+00:00] done v7c__T2__M_SICU__A_SICU__s104__test
+[2026-11-29T02:00:39+00:00] started v7c__T2__M_SICU__B_SICU__s104__test (pid 7981, attempt 1)
+[2026-11-29T02:00:49+00:00] done v7c__T2__M_SICU__B_MICU__s104__test
+[2026-11-29T02:00:49+00:00] started v7c__T2__M_SICU__M_MICU__s104__test (pid 7994, attempt 1)
+[2026-11-29T02:01:54+00:00] done v7c__T2__M_SICU__B_SICU__s104__test
+[2026-11-29T02:02:04+00:00] done v7c__T2__M_SICU__M_MICU__s104__test
+[2026-11-29T02:02:04+00:00] queue drained: {'done': 1296}

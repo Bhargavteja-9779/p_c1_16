@@ -73,7 +73,7 @@ Our cohort under the published protocol: 30629 stays, 1837 events (published: 30
 ## Leakage check (G8): PASS — results/leakage_check.json
 
 ## Compute
-Global 7.76 h of 120 h; per cycle: c1 1.21 h, c2 2.27 h, c3 4.29 h (state/budget.json)
+Global 10.20 h of 120 h; per cycle: c1 1.21 h, c2 2.27 h, c3 6.72 h (state/budget.json)
 
 ## Gates, novelty score, limitations
 See HANDOFF.md (gate table) and state/novelty_ledger.json (scores); limitations in journal/ENTRIES.
