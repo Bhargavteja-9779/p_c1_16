@@ -348,7 +348,7 @@ Two limits of the design are visible in the data. First, shift sizes did not ove
 | rand2 | 0.007 | 0.069 |
 | rand3 | 0.005 | 0.067 |
 
-**Confirmation of H8 (plan_v8, test, seeds 100–104):** `[PENDING: v5 confirmation, results/analysis/v5_confirm.json]`. The pre-registered hypothesis is unchanged: H8, mean residual R of cross-hospital gaps above the OLS fit of within-hospital gaps on classifier-estimated symmetric KL > 0, bootstrap over partitions (2000), with the domain-AUC and isotonic sensitivity analyses and H8b as above.
+**Confirmation of H8 (plan_v8, test, seeds 100–104, 2000 partition resamples; tables/v5_confirm.md):** H8 was not supported. The primary residual was negative, −0.152 [−1.621, −0.051] (p = 0.006): cross-hospital gaps lay *below*, not above, the OLS extrapolation of within-hospital gaps on symmetric KL. Because the site shifts (KL 20.0–22.8; domain AUC ≥ 0.9993) lie far outside the within-hospital range (KL −0.02 to 8.40; domain AUC 0.49–0.97), this is an extrapolation of a linear fit and not evidence that sites cost less than their shift size predicts. The three sensitivity analyses were null (domain-AUC OLS 0.003 [−0.076, 0.049]; KL isotonic −0.036 [−0.139, 0.048]; domain-AUC isotonic 0.008 [−0.039, 0.049]). H8b also failed: the mean site gap (0.062) was smaller than the length-of-stay within-hospital gap (0.198). The dose-response control therefore cannot separate "a different hospital" from "a large shift" on these data.
 
 ### 6.7 Hypotension across three databases (H9–H10; exploration only, validation)
 
@@ -368,7 +368,7 @@ Two limits of the design are visible in the data. First, shift sizes did not ove
 | H9b B–M, LR | 0.0311 | [0.0240, 0.0380] | 0.0020 | 0.0120 |
 | H9c (LightGBM, all − noproc) | −0.0006 | [−0.0018, 0.0005] | 0.2920 | — |
 
-**Confirmation of H9–H10 (plan_v8, test, seeds 100–104, 2000 resamples):** `[PENDING: v6 confirmation, tables/v6_confirm.md]`. The pre-registered hypotheses are unchanged: H9, D9 > 0 per model class with Holm over two models and a non-trivial effect of D9 ≥ 0.01; H9b per site pair with Holm over six tests; H9c D9(all) − D9(noproc) > 0 for LightGBM; H10 descriptive.
+**Confirmation of H9–H10 (plan_v8, test, seeds 100–104, 2000 resamples; tables/v6_confirm.md).** The exploration pattern was reproduced. For LightGBM, H9 was not confirmed: D9 = −0.0007 [−0.0034, 0.0020] (Holm p = 0.59), and no site pair showed an excess (A–B −0.0031, A–M −0.0016, B–M 0.0026; all Holm p ≥ 0.356). For logistic regression, H9 was confirmed with an effect above the pre-specified 0.01: D9 = 0.0159 [0.0111, 0.0207] (Holm p = 0.001), carried by A–B (0.0127 [0.0034, 0.0217], Holm p = 0.030) and B–M (0.0296 [0.0230, 0.0361], Holm p = 0.003) but not A–M (0.0055 [−0.0008, 0.0116], Holm p = 0.356). H9c was null (0.0003 [−0.0007, 0.0012]). Descriptively (H10), A↔M gaps were smaller than B↔M gaps (LightGBM −0.0007 [−0.0051, 0.0037]; LR −0.0193 [−0.0285, −0.0104]). The site excess on this task is therefore model-dependent: a flexible model trained at one hospital lost almost nothing elsewhere (mean gaps W 0.0053, X 0.0045, XX 0.0067), while a linear model did.
 
 ### 6.8 Practice-restricted residual updating (SPRU; H12–H14; exploration only, validation)
 
