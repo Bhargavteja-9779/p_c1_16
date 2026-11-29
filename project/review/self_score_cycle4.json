@@ -1,0 +1,3 @@
+{"cycle": 4, "date": "2026-11-29", "scorer": "lead (self), written BEFORE the cycle-4 blind re-score",
+ "differentiation": 3, "mechanism": 1, "evidence": 4, "breadth": 2, "significance": 2, "total": 12,
+ "rationale": "Cycle 4 added robustness evidence (label censoring, encoding repairs for LR, widened grids, operating metrics, study-wide Holm) — evidence up one point; mechanism tests all failed or did not replicate; breadth unchanged (2 hospitals; site excess confirmed for hourly sepsis and LR-hypotension only); significance modest."}
