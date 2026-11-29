@@ -9,7 +9,7 @@ Plan written before any job; analyze_v12.py frozen at dcfba12 after the validati
 - **Descriptive interaction (XX − X − W + local):** LR 0.0458 [0.0043, 0.0861]; LightGBM 0.0169 [−0.0060, 0.0412]. For LR, hospital and unit effects are not additive, which is what R1 and R2 suspected.
 
 **Operating point (H22, 5% alert rate fixed in the source cell, label-free threshold).**
-- LightGBM: sensitivity W − X is 0.0312 [−0.0022, 0.0642], Holm 0.068. Not confirmed. PPV is lower for other-hospital sources (−0.0182 W − X sign: W 0.0997 vs X 0.0815).
+- LightGBM: sensitivity W − X is 0.0312 [−0.0022, 0.0642], Holm 0.068. Not confirmed. PPV is lower for other-hospital sources (W − X = 0.0182; W 0.0997 vs X 0.0815).
 - LR: sensitivity is *higher* for other-hospital sources (−0.0584, wrong direction). Those models fire about twice as many alerts in the target unit (11.1 vs 5.7 per 100 patient-hours), and their PPV is lower (0.0582 vs 0.0850).
 
 The clinically readable cost of a hospital change therefore depends on the threshold rule:
