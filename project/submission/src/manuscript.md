@@ -8,7 +8,7 @@
 
 \* Corresponding author: Ragavan K, School of Computer Science and Engineering, Vellore Institute of Technology, Vellore 632014, Tamil Nadu, India. E-mail: ragavan.k@vit.ac.in
 
-**Author e-mail addresses:** P. N. Bhargav Teja: bhargavteja.c1@gmail.com; Ragavan K: ragavan.k@vit.ac.in
+**Author e-mail addresses:** P. N. Bhargav Teja: bhargavteja.pn2023@vitstudent.ac.in; Ragavan K: ragavan.k@vit.ac.in
 
 ---
 
@@ -132,7 +132,7 @@ The 2 × 2 difference-in-differences is the interaction I = (AUROC_t(XX) − AUR
 
 **Status.** The primary hypothesis (D > 0 for each model class), and two tests in the same plan, were specified and their analysis code frozen before the test split was used (24 November 2026). Later analyses were specified after the primary result was known (plans v3–v9). Some (plans v10–v12, committed on 29 November 2026) were specified after internal review of interim results. Each later plan was committed before its own jobs ran, and its analysis script was frozen after a validation run (commits in Supplementary Table S2). All analyses reused the same test patients. They are therefore sensitivity and secondary analyses, not independent replications, and the choice of later analyses was informed by earlier results. The plans were not publicly registered.
 
-**Sensitivity analyses of the primary estimate (Table 3):**
+**Sensitivity analyses of the primary estimate:**
 - other within-hospital controls (age band; admission route);
 - size-matched training;
 - pre-onset hours only;
