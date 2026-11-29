@@ -39,7 +39,7 @@ def load_cells(fixes):
         cols = [c for c in cols if not c.startswith("EtCO2")]
     if fixes in ("harm_noproc", "harm_noproc_norm"):
         cols = [c for c in cols if c not in groups["process"]]
-    if fixes == "harm_noproc_norm":  # per-hospital quantile normalisation fitted on unlabelled train rows
+    if fixes in ("harm_noproc_norm", "harm_norm"):  # per-hospital quantile normalisation fitted on unlabelled train rows (harm_norm: plan_v12, keeps process features)
         for h in "AB":
             m = feat.hospital == h
             ref = feat.loc[m & (feat.split == "train")]
@@ -93,6 +93,30 @@ def fit_lr(tr, va, cols, seed):
     return (lambda d: m.predict_proba(mk(d))[:, 1]), dict(C=C, val_auroc=a)
 
 
+def fit_lr_spline(tr, va, cols, seed):
+    """plan_v12 H20: additive spline logistic model (GAM-like): cubic B-spline basis (4 knots) per standardized,
+    clipped feature + missingness indicators; C grid of 3 (equal budget)."""
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.preprocessing import SplineTransformer
+    med = tr[cols].median(); lo, hi = tr[cols].quantile(0.005), tr[cols].quantile(0.995)
+    def X(d):
+        x = d[cols].clip(lo, hi, axis=1); ind = x.isna().astype(np.float32).values
+        return x.fillna(med).fillna(0).values.astype(np.float32), ind
+    xt, it = X(tr); mu, sd = xt.mean(0), xt.std(0) + 1e-6; keep = it.std(0) > 0
+    var = sd > 1e-5
+    spl = SplineTransformer(n_knots=4, degree=3, extrapolation="constant").fit(((xt - mu) / sd)[:, var])
+    def mk(d):
+        x, i = X(d); z = ((x - mu) / sd)[:, var]
+        return np.hstack([spl.transform(z).astype(np.float32), i[:, keep]])
+    Xtr, Xva = mk(tr), mk(va); best = None
+    for C in (0.001, 0.01, 0.1):
+        m = LogisticRegression(C=C, max_iter=500, random_state=seed).fit(Xtr, tr.y)
+        a = S.auroc(va.y, m.predict_proba(Xva)[:, 1])
+        if best is None or a > best[0]: best = (a, C, m)
+    a, C, m = best
+    return (lambda d: m.predict_proba(mk(d))[:, 1]), dict(C=C, val_auroc=a, n_basis=int(Xtr.shape[1]))
+
+
 def metrics(y, p, pid):
     a, b, citl = S.calibration_slope_intercept(y, p)
     d = pd.DataFrame({"pid": pid, "y": y, "p": p}).groupby("pid").max()
@@ -103,10 +127,11 @@ def metrics(y, p, pid):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--job-id", required=True); ap.add_argument("--train-cell", required=True)
-    ap.add_argument("--model", choices=["lgbm", "lr"], required=True); ap.add_argument("--seed", type=int, required=True)
+    ap.add_argument("--model", choices=["lgbm", "lr", "lr_spline"], required=True); ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--eval-split", choices=["val", "test"], required=True)
     ap.add_argument("--fixes", default="none"); ap.add_argument("--experiment", default="E1"); ap.add_argument("--quick", action="store_true")
-    ap.add_argument("--grid", choices=["std", "ext"], default="std")  # plan_v11: 'ext' widens both grids (5 configs each); default unchanged
+    ap.add_argument("--grid", choices=["std", "ext"], default="std")
+    ap.add_argument("--train-boot", type=int, default=0)  # plan_v12 H19: >0 = resample training patients with this seed  # plan_v11: 'ext' widens both grids (5 configs each); default unchanged
     a = ap.parse_args()
     global LGBM_GRID, LR_GRID
     if a.grid == "ext":
@@ -122,9 +147,13 @@ def main():
         feat = feat[feat.pid.isin(pids)]
     tr = feat[(feat.cell == a.train_cell) & (feat.split == "train")]
     va = feat[(feat.cell == a.train_cell) & (feat.split == "val")]
-    predict, sel = (fit_lgbm if a.model == "lgbm" else fit_lr)(tr, va, cols, a.seed)
+    if a.train_boot > 0:  # cluster bootstrap of training patients (rows of a patient kept together)
+        rng = np.random.default_rng(a.train_boot); up = tr.pid.unique()
+        pick = rng.choice(up, len(up), replace=True); idx = tr.groupby("pid").indices
+        tr = tr.iloc[np.concatenate([idx[p] for p in pick])].reset_index(drop=True)
+    predict, sel = {"lgbm": fit_lgbm, "lr": fit_lr, "lr_spline": fit_lr_spline}[a.model](tr, va, cols, a.seed)
     res = dict(job_id=a.job_id, experiment=a.experiment, train_cell=a.train_cell, model=a.model, seed=a.seed,
-               eval_split=a.eval_split, fixes=a.fixes, grid=a.grid, n_features=len(cols), selection=sel, eval={})
+               eval_split=a.eval_split, fixes=a.fixes, grid=a.grid, train_boot=a.train_boot, n_features=len(cols), selection=sel, eval={})
     preds = {}
     for c in CELLS:
         ev = feat[(feat.cell == c) & (feat.split == a.eval_split)]

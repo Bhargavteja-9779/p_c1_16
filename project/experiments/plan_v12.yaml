@@ -1,0 +1,22 @@
+# plan_v12 — cycle 5. Written 2026-11-29 after review round 2 (review/round_2.md), BEFORE any v12 job or analysis.
+# Jobs: scripts/run_v12.py (direct src.train_eval calls; compute booked to cycle 5). Analysis: scripts/analyze_v12.py,
+# frozen after the validation run and before the test run. All on hourly sepsis (T1), 4 cells, fixes as stated.
+version: 12
+experiments:
+  E17_lrboot:  {model: lr, fixes: none, train_boot: "explore 1..20 (val); confirm 101..150 (test)"}   # H19 (R1-4)
+  E18_spline:  {model: lr_spline, fixes: none, C_grid: [0.001, 0.01, 0.1], seed: "explore 0, confirm 100"}  # H20 (R1-2)
+  E19_lrqnorm: {model: lr, fixes: harm_norm, seed: "explore 0, confirm 100"}   # H21 (R2-4): per-hospital quantile scaling of all features (unlabelled train rows of each hospital)
+hypotheses:
+  H19: "LR site excess D > 0 when uncertainty includes training-patient resampling: each replicate refits all 4 cell models on a
+        cluster-bootstrap resample of training patients AND resamples target test patients; CI = percentiles of D over replicates."
+  H20: "D > 0 for the additive spline logistic model (flexible, no interactions)."
+  H21: "D > 0 for LR with per-hospital quantile-normalised features."
+  H22: "At a fixed alert rate (threshold = 95th percentile of the source model's predictions in its own cell's evaluation split;
+        label-free), sensitivity is lower for X (other hospital, same unit) than W (other unit, same hospital) sources:
+        sens(W) - sens(X) > 0, per model (lgbm, lr; E6/E1 predictions)."
+  multiplicity: "Holm over {H19, H20, H21, H22_lgbm, H22_lr}"
+descriptive:
+  - "hospital x unit interaction per model: I = AUROC_t(XX) - AUROC_t(X) - AUROC_t(W) + AUROC_t(local), mean over cells, bootstrap CI (E6/E1 predictions)"
+  - "PPV and alerts per 100 patient-hours at the fixed alert rate"
+phases: {explore: {split: val, nboot: 500}, confirm: {split: test, nboot: 2000}}
+rules: ["confirm regardless of explore outcome", "analyze_v12.py frozen (commit in decisions) before confirm"]
