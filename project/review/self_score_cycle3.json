@@ -1,0 +1,7 @@
+{"cycle": 3, "date": "2026-11-29", "scorer": "lead (self), written BEFORE the blind re-score was launched",
+ "differentiation": 3, "mechanism": 2, "evidence": 4, "breadth": 3, "significance": 3, "total": 15,
+ "rationale": {"differentiation": "crossed site x unit design and dose-response control not found in prior art (P5); insight partly done (CCE 2021)",
+  "mechanism": "H5 mechanism contrast not confirmed (Holm 0.064); SPRU and its H13 restriction tests failed on test; H8 dose-response unresolved",
+  "evidence": "pre-registered, fresh test seeds, Holm, cluster bootstrap, equal tuning, G9 byte-identical reproduction",
+  "breadth": "2 tasks, 3 databases, 2 model classes; but site excess confirmed only for hourly sepsis (both models) and hypotension (LR only)",
+  "significance": "practical message (evaluate locally; pooled retraining with few labels) is useful but not new"}}
