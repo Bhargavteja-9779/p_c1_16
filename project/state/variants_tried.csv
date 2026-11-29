@@ -340,3 +340,18 @@ v4_static_lgbm_unit,2,2026-11-25,"static 12-h task factorial, lgbm, factor unit"
 v4_static_lgbm_route,2,2026-11-25,"static 12-h task factorial, lgbm, factor route",v4__lgbm__route,val+test,D,,logged retroactively (D40); H7 not confirmed (D30),"tables/v4_explore.md, tables/v4_confirm.md"
 v4_static_lr_unit,2,2026-11-25,"static 12-h task factorial, lr, factor unit",v4__lr__unit,val+test,D,,logged retroactively (D40); H7 not confirmed (D30),"tables/v4_explore.md, tables/v4_confirm.md"
 v4_static_lr_route,2,2026-11-25,"static 12-h task factorial, lr, factor route",v4__lr__route,val+test,D,,logged retroactively (D40); H7 not confirmed (D30),"tables/v4_explore.md, tables/v4_confirm.md"
+v7c_H12_T1,3,2026-11-29,plan_v7 confirmation test H12_T1,v7c__H12_T1,test,H12_T1,-0.0122,rejected: significant in wrong direction,tables/v7_confirm.md; journal 023
+v7c_H13_phys_T1,3,2026-11-29,plan_v7 confirmation test H13_phys_T1,v7c__H13_phys_T1,test,H13_phys_T1,0.0055,not confirmed,tables/v7_confirm.md; journal 023
+v7c_H13_rand_T1,3,2026-11-29,plan_v7 confirmation test H13_rand_T1,v7c__H13_rand_T1,test,H13_rand_T1,0.0026,not confirmed,tables/v7_confirm.md; journal 023
+v7c_H14_T1,3,2026-11-29,plan_v7 confirmation test H14_T1,v7c__H14_T1,test,H14_T1,0.0064,not confirmed,tables/v7_confirm.md; journal 023
+v7c_H12_T2,3,2026-11-29,plan_v7 confirmation test H12_T2,v7c__H12_T2,test,H12_T2,-0.0065,rejected: significant in wrong direction,tables/v7_confirm.md; journal 023
+v7c_H13_phys_T2,3,2026-11-29,plan_v7 confirmation test H13_phys_T2,v7c__H13_phys_T2,test,H13_phys_T2,-0.0004,not confirmed,tables/v7_confirm.md; journal 023
+v7c_H13_rand_T2,3,2026-11-29,plan_v7 confirmation test H13_rand_T2,v7c__H13_rand_T2,test,H13_rand_T2,-0.0014,not confirmed,tables/v7_confirm.md; journal 023
+v7c_H14_T2,3,2026-11-29,plan_v7 confirmation test H14_T2,v7c__H14_T2,test,H14_T2,0.0009,not confirmed,tables/v7_confirm.md; journal 023
+v5c_H8_kl_ols,3,2026-11-29,"v5 dose-response residual (KL, OLS), confirmation",H8_kl_ols,test,residual,-0.152,rejected: significant in wrong direction (extrapolation artefact),tables/v5_confirm.md; journal 022
+v5c_H8sens_auc_ols,3,2026-11-29,"v5 residual (domain AUC, OLS), confirmation",H8sens_auc_ols,test,residual,0.003,not supported,tables/v5_confirm.md
+v5c_H8sens_kl_iso,3,2026-11-29,"v5 residual (KL, isotonic), confirmation",H8sens_kl_iso,test,residual,-0.036,not supported,tables/v5_confirm.md
+v5c_H8sens_auc_iso,3,2026-11-29,"v5 residual (domain AUC, isotonic), confirmation",H8sens_auc_iso,test,residual,0.008,not supported,tables/v5_confirm.md
+v6c_H9_lgbm_all,3,2026-11-29,"v6 hypotension D9 LightGBM, confirmation",H9_lgbm_all,test,D9,-0.0007,not confirmed,tables/v6_confirm.md; journal 022
+v6c_H9_lr_all,3,2026-11-29,"v6 hypotension D9 LR, confirmation",H9_lr_all,test,D9,0.0159,confirmed (Holm 0.001),tables/v6_confirm.md; journal 022
+v6c_H9c,3,2026-11-29,"v6 mechanism D9(all)-D9(noproc) LightGBM, confirmation",H9c,test,diff,0.0003,not confirmed,tables/v6_confirm.md
