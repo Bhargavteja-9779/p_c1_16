@@ -21,10 +21,19 @@ T_OK=$(cmp -s tables/E6_confirm_test_transport.md "$W/E6_ref.md" && echo true ||
 J_OK=$(cmp -s results/analysis/E6_confirm_test.json "$W/E6_ref.json" && echo true || echo false)
 # extended (round-1 R3-9e): re-run two further frozen confirmation analyses and compare the tables byte for byte
 cp tables/v6_confirm.md "$W/v6_ref.md"; cp tables/v10_confirm.md "$W/v10_ref.md"
-python3 scripts/analyze_v6.py --phase confirm --nboot 2000 > "$W/v6.log" 2>&1 || true
-python3 scripts/analyze_v10.py --phase confirm > "$W/v10.log" 2>&1 || true
+python3 scripts/analyze_v6.py --phase confirm --nboot 2000 > "$W/v6.log" 2>&1
+python3 scripts/analyze_v10.py --phase confirm > "$W/v10.log" 2>&1
 V6_OK=$(cmp -s tables/v6_confirm.md "$W/v6_ref.md" && echo true || echo false)
 V10_OK=$(cmp -s tables/v10_confirm.md "$W/v10_ref.md" && echo true || echo false)
+cp tables/v11_confirm.md "$W/v11_ref.md"; python3 scripts/analyze_v11.py --phase confirm > "$W/v11.log" 2>&1
+V11_OK=$(cmp -s tables/v11_confirm.md "$W/v11_ref.md" && echo true || echo false)
+J2=E15_lrharm__lr__harm__A_MICU__s100__test   # re-train one v11 job (LR + encoding repairs) from raw data
+cp results/preds/$J2.npz "$W/ref2.npz"; rm -f results/$J2.json results/preds/$J2.npz
+python3 -m src.train_eval --job-id $J2 --train-cell A_MICU --model lr --seed 100 --eval-split test --fixes harm --experiment E15_lrharm > "$W/train2.log" 2>&1
+DP2=$(python3 -c "
+import numpy as np
+a=np.load('$W/ref2.npz',allow_pickle=True); b=np.load('results/preds/$J2.npz',allow_pickle=True)
+print(max(float(np.max(np.abs(a[k].astype(float)-b[k].astype(float)))) for k in a.files if k.endswith('__p')))")
 JID=E6_confirm__lgbm__none__A_MICU__s100__test
 cp results/preds/$JID.npz "$W/ref.npz"; rm -f results/$JID.json results/preds/$JID.npz
 python3 -m src.train_eval --job-id $JID --train-cell A_MICU --model lgbm --seed 100 --eval-split test --fixes none \
@@ -36,7 +45,7 @@ print(max(float(np.max(np.abs(a[k].astype(float)-b[k].astype(float)))) for k in 
 cat > "$PROJ/results/repro_check.json" <<EOF
 {"date": "$(date -u +%FT%TZ)", "branch": "$BR", "commit": "$COMMIT",
  "split_md5": "$MD5", "split_md5_ok": $([ "$MD5" = 0883ae5b4726bdc6fbe0c41bbc4f7d6d ] && echo true || echo false),
- "E6_table_identical": $T_OK, "E6_json_identical": $J_OK, "v6_table_identical": $V6_OK, "v10_table_identical": $V10_OK,
+ "E6_table_identical": $T_OK, "E6_json_identical": $J_OK, "v6_table_identical": $V6_OK, "v10_table_identical": $V10_OK, "v11_table_identical": $V11_OK, "retrain2_job": "$J2", "retrain2_max_abs_dpred": $DP2,
  "retrain_job": "$JID", "retrain_max_abs_dpred": $DP}
 EOF
 cat "$PROJ/results/repro_check.json"

@@ -1,0 +1,17 @@
+E18_spline__lr_spline__none__A_MICU__s0__val rc=0 {"A_MICU": 0.763, "A_SICU": 0.807, "B_MICU": 0.745, "B_SICU": 0.781} {'C': 0.01, 'val_auroc': 0.7627496811606619, 'n_basis': 880} 29.0 s 
+E19_lrqnorm__lr__harm_norm__A_MICU__s0__val rc=0 {"A_MICU": 0.718, "A_SICU": 0.752, "B_MICU": 0.637, "B_SICU": 0.711} {'C': 0.01, 'val_auroc': 0.7184290581680041} 31.3 s 
+E17_lrboot__lr__none__A_MICU__s0b1__val rc=0 {"A_MICU": 0.714, "A_SICU": 0.75, "B_MICU": 0.68, "B_SICU": 0.709} {'C': 0.01, 'val_auroc': 0.7142240000371975} 19.1 s 
+E17_lrboot__lr__none__A_MICU__s0b2__val rc=0 {"A_MICU": 0.693, "A_SICU": 0.728, "B_MICU": 0.642, "B_SICU": 0.65} {'C': 0.01, 'val_auroc': 0.6930896409557545} 19.0 s 
+E17_lrboot__lr__none__A_MICU__s0b4__val rc=0 {"A_MICU": 0.708, "A_SICU": 0.724, "B_MICU": 0.644, "B_SICU": 0.674} {'C': 0.01, 'val_auroc': 0.7076700079014434} 15.5 s 
+E17_lrboot__lr__none__A_MICU__s0b3__val rc=0 {"A_MICU": 0.722, "A_SICU": 0.76, "B_MICU": 0.655, "B_SICU": 0.684} {'C': 0.01, 'val_auroc': 0.7215583439530922} 17.6 s 
+E17_lrboot__lr__none__A_MICU__s0b5__val rc=0 {"A_MICU": 0.717, "A_SICU": 0.759, "B_MICU": 0.63, "B_SICU": 0.639} {'C': 0.01, 'val_auroc': 0.7167112979509203} 16.6 s 
+E17_lrboot__lr__none__A_MICU__s0b6__val rc=0 {"A_MICU": 0.69, "A_SICU": 0.722, "B_MICU": 0.66, "B_SICU": 0.701} {'C': 0.01, 'val_auroc': 0.6896689150332175} 16.4 s 
+E17_lrboot__lr__none__A_MICU__s0b8__val rc=0 {"A_MICU": 0.729, "A_SICU": 0.718, "B_MICU": 0.669, "B_SICU": 0.691} {'C': 0.01, 'val_auroc': 0.728560574566229} 17.8 s 
+E17_lrboot__lr__none__A_MICU__s0b7__val rc=0 {"A_MICU": 0.721, "A_SICU": 0.732, "B_MICU": 0.636, "B_SICU": 0.699} {'C': 0.01, 'val_auroc': 0.7207717808264023} 19.7 s 
+E17_lrboot__lr__none__A_MICU__s0b9__val rc=0 {"A_MICU": 0.702, "A_SICU": 0.713, "B_MICU": 0.642, "B_SICU": 0.676} {'C': 0.01, 'val_auroc': 0.7023187038861824} 20.9 s 
+E17_lrboot__lr__none__A_MICU__s0b10__val rc=0 {"A_MICU": 0.703, "A_SICU": 0.729, "B_MICU": 0.629, "B_SICU": 0.692} {'C': 0.01, 'val_auroc': 0.7026607506467492} 20.8 s 
+E17_lrboot__lr__none__A_MICU__s0b11__val rc=0 {"A_MICU": 0.729, "A_SICU": 0.725, "B_MICU": 0.63, "B_SICU": 0.673} {'C': 0.01, 'val_auroc': 0.7285371616644896} 14.6 s 
+E17_lrboot__lr__none__A_MICU__s0b12__val rc=0 {"A_MICU": 0.707, "A_SICU": 0.721, "B_MICU": 0.628, "B_SICU": 0.685} {'C': 0.01, 'val_auroc': 0.706948270567383} 14.3 s 
+E17_lrboot__lr__none__A_MICU__s0b13__val rc=0 {"A_MICU": 0.688, "A_SICU": 0.718, "B_MICU": 0.63, "B_SICU": 0.637} {'C': 0.01, 'val_auroc': 0.688130544140494} 10.6 s 
+E17_lrboot__lr__none__A_MICU__s0b14__val rc=0 {"A_MICU": 0.718, "A_SICU": 0.726, "B_MICU": 0.605, "B_SICU": 0.643} {'C': 0.01, 'val_auroc': 0.7177393990924952} 11.9 s 
+E17_lrboot__lr__none__A_MICU__s0b15__val rc=0 {"A_MICU": 0.711, "A_SICU": 0.685, "B_MICU": 0.632, "B_SICU": 0.677} {'C': 0.01, 'val_auroc': 0.7105675834543724} 9.9 s 
